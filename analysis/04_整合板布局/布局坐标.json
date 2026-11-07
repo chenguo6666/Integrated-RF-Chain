@@ -1,0 +1,559 @@
+{
+ "params": {
+  "XL": 6.0,
+  "EDGE": 6.0,
+  "ROW3": 6.0,
+  "D23": 28.5,
+  "D12": 24.5,
+  "U1_FROM_J1": 8.0,
+  "U3_FROM_U1": 13.0,
+  "U5_FROM_J4": 8.8,
+  "U4_FROM_U5": 21.8,
+  "J3_FROM_U4": 17.4,
+  "TOP_MARGIN": 1.9
+ },
+ "board_mm": [
+  59.995,
+  79.045
+ ],
+ "rows": {
+  "ROW1": 59.0,
+  "ROW2": 34.5,
+  "ROW3": 6.0
+ },
+ "chips": {
+  "U1": [
+   14.0,
+   59.0
+  ],
+  "U3": [
+   27.0,
+   59.0
+  ],
+  "U5": [
+   14.8,
+   34.5
+  ],
+  "U4": [
+   36.6,
+   33.75
+  ]
+ },
+ "via_counts": {
+  "源板": 705,
+  "屏蔽孔": 225,
+  "缝合孔": 839
+ },
+ "components": [
+  {
+   "ref": "C1",
+   "block": "lna",
+   "src": "C3",
+   "x": 29.01,
+   "y": 53.29,
+   "rot": 90.0,
+   "pattern": "CAP0402_EVB"
+  },
+  {
+   "ref": "C10",
+   "block": "pa",
+   "src": "C12",
+   "x": 12.8,
+   "y": 28.79,
+   "rot": 90.0,
+   "pattern": "CAP0402_EVB"
+  },
+  {
+   "ref": "C11",
+   "block": "pa",
+   "src": "C15",
+   "x": 12.67,
+   "y": 25.93,
+   "rot": 90.0,
+   "pattern": "CAP0603_EVB"
+  },
+  {
+   "ref": "C12",
+   "block": "pa",
+   "src": "C18",
+   "x": 12.79,
+   "y": 18.37,
+   "rot": 90.0,
+   "pattern": "CAP0805_EVB"
+  },
+  {
+   "ref": "C13",
+   "block": "phase",
+   "src": "C1",
+   "x": 34.1616,
+   "y": 29.8264,
+   "rot": 270.0,
+   "pattern": "1608[0603]"
+  },
+  {
+   "ref": "C14",
+   "block": "phase",
+   "src": "C2",
+   "x": 39.0384,
+   "y": 29.8264,
+   "rot": 90.0,
+   "pattern": "1608[0603]"
+  },
+  {
+   "ref": "C15",
+   "block": "phase",
+   "src": "C3",
+   "x": 30.6056,
+   "y": 30.2074,
+   "rot": 270.0,
+   "pattern": "CAP 0603_1608"
+  },
+  {
+   "ref": "C16",
+   "block": "phase",
+   "src": "C4",
+   "x": 41.807,
+   "y": 30.2074,
+   "rot": 270.0,
+   "pattern": "CAP 0603_1608"
+  },
+  {
+   "ref": "C17",
+   "block": "phase",
+   "src": "C7",
+   "x": 21.106,
+   "y": 27.8198,
+   "rot": 270.0,
+   "pattern": "CAP 0603_1608"
+  },
+  {
+   "ref": "C18",
+   "block": "phase",
+   "src": "C8",
+   "x": 51.8146,
+   "y": 27.8198,
+   "rot": 270.0,
+   "pattern": "CAP 0603_1608"
+  },
+  {
+   "ref": "C2",
+   "block": "lna",
+   "src": "C6",
+   "x": 29.14,
+   "y": 48.63,
+   "rot": 90.0,
+   "pattern": "CAP0603_EVB"
+  },
+  {
+   "ref": "C3",
+   "block": "lna",
+   "src": "C9",
+   "x": 29.0,
+   "y": 42.87,
+   "rot": 90.0,
+   "pattern": "CAP0805_EVB"
+  },
+  {
+   "ref": "C4",
+   "block": "lna",
+   "src": "C12",
+   "x": 29.0,
+   "y": 64.71,
+   "rot": 270.0,
+   "pattern": "CAP0402_EVB"
+  },
+  {
+   "ref": "C5",
+   "block": "lna",
+   "src": "C15",
+   "x": 29.13,
+   "y": 67.57,
+   "rot": 270.0,
+   "pattern": "CAP0603_EVB"
+  },
+  {
+   "ref": "C6",
+   "block": "lna",
+   "src": "C18",
+   "x": 29.01,
+   "y": 75.13,
+   "rot": 270.0,
+   "pattern": "CAP0805_EVB"
+  },
+  {
+   "ref": "C7",
+   "block": "pa",
+   "src": "C3",
+   "x": 12.79,
+   "y": 40.21,
+   "rot": 270.0,
+   "pattern": "CAP0402_EVB"
+  },
+  {
+   "ref": "C8",
+   "block": "pa",
+   "src": "C6",
+   "x": 12.66,
+   "y": 44.87,
+   "rot": 270.0,
+   "pattern": "CAP0603_EVB"
+  },
+  {
+   "ref": "C9",
+   "block": "pa",
+   "src": "C9",
+   "x": 12.8,
+   "y": 50.63,
+   "rot": 270.0,
+   "pattern": "CAP0805_EVB"
+  },
+  {
+   "ref": "J1",
+   "block": "filter",
+   "src": "J1",
+   "x": 6.0,
+   "y": 59.0,
+   "rot": 0.0,
+   "pattern": "SMA-TH_132134_PAD1.9"
+  },
+  {
+   "ref": "J10",
+   "block": "pa",
+   "src": "P1",
+   "x": 8.5693,
+   "y": 17.1,
+   "rot": 180.0,
+   "pattern": "HDR1X2"
+  },
+  {
+   "ref": "J11",
+   "block": "pa",
+   "src": "P2",
+   "x": 8.5693,
+   "y": 51.9,
+   "rot": 180.0,
+   "pattern": "HDR1X2"
+  },
+  {
+   "ref": "J12",
+   "block": "phase",
+   "src": "J6",
+   "x": 18.304,
+   "y": 27.62,
+   "rot": 0.0,
+   "pattern": "SOLDER_IN_2P254_H100_D200"
+  },
+  {
+   "ref": "J13",
+   "block": "phase",
+   "src": "J9",
+   "x": 54.904,
+   "y": 27.62,
+   "rot": 0.0,
+   "pattern": "SOLDER_IN_2P254_H100_D200"
+  },
+  {
+   "ref": "J14",
+   "block": "phase",
+   "src": "J7",
+   "x": 27.1004,
+   "y": 13.1132,
+   "rot": 0.0,
+   "pattern": "SMA-TH_132134"
+  },
+  {
+   "ref": "J15",
+   "block": "phase",
+   "src": "J8",
+   "x": 46.6076,
+   "y": 13.1132,
+   "rot": 0.0,
+   "pattern": "SMA-TH_132134"
+  },
+  {
+   "ref": "J2",
+   "block": "sma",
+   "src": "",
+   "x": 54.0,
+   "y": 59.0,
+   "rot": 0,
+   "pattern": "SMA-TH_132134_PAD1.9"
+  },
+  {
+   "ref": "J3",
+   "block": "sma",
+   "src": "",
+   "x": 54.0,
+   "y": 34.5,
+   "rot": 0,
+   "pattern": "SMA-TH_132134_PAD1.9"
+  },
+  {
+   "ref": "J4",
+   "block": "sma",
+   "src": "",
+   "x": 6.0,
+   "y": 34.5,
+   "rot": 0,
+   "pattern": "SMA-TH_132134_PAD1.9"
+  },
+  {
+   "ref": "J5",
+   "block": "sma",
+   "src": "",
+   "x": 6.0,
+   "y": 6.0,
+   "rot": 0,
+   "pattern": "SMA-TH_132134_PAD1.9"
+  },
+  {
+   "ref": "J6",
+   "block": "sma",
+   "src": "",
+   "x": 54.0,
+   "y": 6.0,
+   "rot": 0,
+   "pattern": "SMA-TH_132134_PAD1.9"
+  },
+  {
+   "ref": "J7",
+   "block": "phase",
+   "src": "J5",
+   "x": 25.297,
+   "y": 20.403,
+   "rot": 0.0,
+   "pattern": "HDR2X10"
+  },
+  {
+   "ref": "J8",
+   "block": "lna",
+   "src": "P1",
+   "x": 33.2307,
+   "y": 76.4,
+   "rot": 0.0,
+   "pattern": "HDR1X2"
+  },
+  {
+   "ref": "J9",
+   "block": "lna",
+   "src": "P2",
+   "x": 33.2307,
+   "y": 41.6,
+   "rot": 0.0,
+   "pattern": "HDR1X2"
+  },
+  {
+   "ref": "R1",
+   "block": "phase",
+   "src": "R1",
+   "x": 46.506,
+   "y": 29.928,
+   "rot": 180.0,
+   "pattern": "RES 0603_1608"
+  },
+  {
+   "ref": "R10",
+   "block": "phase",
+   "src": "R10",
+   "x": 23.7984,
+   "y": 30.8678,
+   "rot": 0.0,
+   "pattern": "RES 0603_1608"
+  },
+  {
+   "ref": "R11",
+   "block": "phase",
+   "src": "R11",
+   "x": 43.8136,
+   "y": 30.8678,
+   "rot": 180.0,
+   "pattern": "RES 0603_1608"
+  },
+  {
+   "ref": "R2",
+   "block": "phase",
+   "src": "R2",
+   "x": 42.188,
+   "y": 25.9656,
+   "rot": 270.0,
+   "pattern": "RES 0603_1608"
+  },
+  {
+   "ref": "R3",
+   "block": "phase",
+   "src": "R3",
+   "x": 39.521,
+   "y": 25.9656,
+   "rot": 270.0,
+   "pattern": "RES 0603_1608"
+  },
+  {
+   "ref": "R4",
+   "block": "phase",
+   "src": "R4",
+   "x": 36.6,
+   "y": 25.9656,
+   "rot": 270.0,
+   "pattern": "RES 0603_1608"
+  },
+  {
+   "ref": "R5",
+   "block": "phase",
+   "src": "R5",
+   "x": 34.441,
+   "y": 25.9656,
+   "rot": 270.0,
+   "pattern": "RES 0603_1608"
+  },
+  {
+   "ref": "R6",
+   "block": "phase",
+   "src": "R6",
+   "x": 27.837,
+   "y": 27.769,
+   "rot": 90.0,
+   "pattern": "RES 0603_1608"
+  },
+  {
+   "ref": "R7",
+   "block": "phase",
+   "src": "R7",
+   "x": 31.012,
+   "y": 17.99,
+   "rot": 0.0,
+   "pattern": "RES 0603_1608"
+  },
+  {
+   "ref": "TP1",
+   "block": "phase",
+   "src": "TP1",
+   "x": 32.917,
+   "y": 16.1104,
+   "rot": 0.0,
+   "pattern": "TP_SMD_D1.5_NoPaste"
+  },
+  {
+   "ref": "TP2",
+   "block": "phase",
+   "src": "TP2",
+   "x": 52.602,
+   "y": 18.8282,
+   "rot": 0.0,
+   "pattern": "TP_SMD_D1.5_NoPaste"
+  },
+  {
+   "ref": "TP3",
+   "block": "phase",
+   "src": "TP3",
+   "x": 37.3112,
+   "y": 13.6212,
+   "rot": 0.0,
+   "pattern": "TP_SMD_D1.5_NoPaste"
+  },
+  {
+   "ref": "U1",
+   "block": "filter",
+   "src": "U1",
+   "x": 14.0,
+   "y": 59.4,
+   "rot": 0.0,
+   "pattern": "HT-HFCW-6600"
+  },
+  {
+   "ref": "U2",
+   "block": "filter",
+   "src": "U2",
+   "x": 19.0,
+   "y": 59.0,
+   "rot": 0.0,
+   "pattern": "HT-LFCN-1282"
+  },
+  {
+   "ref": "U3",
+   "block": "lna",
+   "src": "U1",
+   "x": 27.0,
+   "y": 59.0,
+   "rot": 0.0,
+   "pattern": "QPA2609TR7_QOR"
+  },
+  {
+   "ref": "U4",
+   "block": "phase",
+   "src": "U2",
+   "x": 36.6,
+   "y": 33.75,
+   "rot": 180.0,
+   "pattern": "QFN50P400X400X100-25N-D"
+  },
+  {
+   "ref": "U5",
+   "block": "pa",
+   "src": "U1",
+   "x": 14.8,
+   "y": 34.5,
+   "rot": 180.0,
+   "pattern": "QPA2609TR7_QOR"
+  }
+ ],
+ "mounting_holes": [
+  [
+   "MH1",
+   3.0,
+   22.0
+  ],
+  [
+   "MH2",
+   56.9948,
+   18.0
+  ],
+  [
+   "MH3",
+   3.0,
+   76.0448
+  ],
+  [
+   "MH4",
+   56.9948,
+   76.0448
+  ]
+ ],
+ "rf_links": [
+  [
+   "BPF_TO_LNA",
+   20.815,
+   24.75,
+   59.0
+  ],
+  [
+   "ISO1_SEND",
+   29.25,
+   54.0,
+   59.0
+  ],
+  [
+   "ISO1_RETURN",
+   39.275,
+   54.0,
+   34.5
+  ],
+  [
+   "PHASE_TO_PA",
+   17.05,
+   33.925000000000004,
+   34.5
+  ],
+  [
+   "ISO2_SEND",
+   6.0,
+   12.55,
+   34.5
+  ],
+  [
+   "RF_OUT",
+   6.0,
+   54.0,
+   6.0
+  ]
+ ]
+}

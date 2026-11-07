@@ -1,0 +1,9 @@
+# Altium 设计文件按二进制处理（不做换行转换、不尝试文本合并）
+*.PcbDoc binary
+*.SchDoc binary
+*.PcbLib binary
+*.SchLib binary
+*.IntLib binary
+# HFSS 工程与 Touchstone 保持原样
+*.aedt -text
+*.s2p -text

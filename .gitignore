@@ -1,0 +1,16 @@
+# Altium 自动生成
+History/
+Project Logs*/
+Project Outputs*/
+__Previews/
+*.PrjPcbStructure
+*.SchDocPreview
+*.PcbDocPreview
+*.~*
+# HFSS
+*.aedtresults/
+*.aedt.lock
+*.aedt.auto
+# Python
+__pycache__/
+*.pyc

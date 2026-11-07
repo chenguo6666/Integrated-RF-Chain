@@ -1,0 +1,64 @@
+{
+  "tool": "obj_query",
+  "result": {
+    "objects": [
+      {
+        "ObjectId": "1",
+        "Layer": "TopOverlay",
+        "Net": "",
+        "Component": "U2",
+        "InPolygon": "false",
+        "XCenter": "644",
+        "YCenter": "185",
+        "Radius": "3",
+        "StartAngle": "0",
+        "EndAngle": "360",
+        "Width": "5.9055",
+        "IsKeepout": "false"
+      },
+      {
+        "ObjectId": "1",
+        "Layer": "TopOverlay",
+        "Net": "",
+        "Component": "U1",
+        "InPolygon": "false",
+        "XCenter": "485",
+        "YCenter": "198",
+        "Radius": "3",
+        "StartAngle": "0",
+        "EndAngle": "360",
+        "Width": "5.9055",
+        "IsKeepout": "false"
+      },
+      {
+        "ObjectId": "1",
+        "Layer": "Mechanical13",
+        "Net": "",
+        "Component": "U2",
+        "InPolygon": "false",
+        "XCenter": "654",
+        "YCenter": "213",
+        "Radius": "2",
+        "StartAngle": "0",
+        "EndAngle": "360",
+        "Width": "3.937",
+        "IsKeepout": "false"
+      },
+      {
+        "ObjectId": "1",
+        "Layer": "Mechanical13",
+        "Net": "",
+        "Component": "U1",
+        "InPolygon": "false",
+        "XCenter": "487",
+        "YCenter": "242",
+        "Radius": "2",
+        "StartAngle": "0",
+        "EndAngle": "360",
+        "Width": "3.937",
+        "IsKeepout": "false"
+      }
+    ],
+    "count": 4
+  }
+}

@@ -1,0 +1,464 @@
+{
+"rules": [
+{
+"name": "Tent_Vias",
+"rule_kind": 13,
+"enabled": true,
+"priority": 1,
+"scope_1": "IsVia",
+"scope_2": "All",
+"comment": "",
+"descriptor": "Solder Mask Expansion (Expansion =-5mil) (IsVia)"
+},
+{
+"name": "PolygonConnect_PhaseRelief",
+"rule_kind": 20,
+"enabled": true,
+"priority": 1,
+"scope_1": "IsPad And (InComponent('C13') Or InComponent('C14') Or InComponent('C15') Or InComponent('C16') Or InComponent('C17') Or InComponent('C18') Or InComponent('R1') Or InComponent('R2') Or InComponent('R3') Or InComponent('R4') Or InComponent('R5') Or InComponent('R6') Or InComponent('R7') Or InComponent('J7') Or InComponent('J14') Or InComponent('J15') Or InComponent('TP3'))",
+"scope_2": "All",
+"comment": "移相器板原规则：一般地焊盘十字花连接 0.254/0.254；过孔、U4 地焊盘、J12/J13 地为直连",
+"descriptor": "Polygon Connect Rule(Relief Connect )(Conductor Width=10mil) (Relief Angle=) (Entries=4) (Air Gap Width=10mil) (IsPad And (InComponent('C13') Or InComponent('C14') Or InComponent('C15') Or InComponent('C16') Or InComponent('C17') Or InComponent('C18') Or InComponent('R1') Or InComponent('R2') Or InComponent('R3') Or InComponent('R4') Or InComponent('R5') Or InComponent('R6') Or InComponent('R7') Or InComponent('J7') Or InComponent('J14') Or InComponent('J15') Or InComponent('TP3'))),(All)"
+},
+{
+"name": "QPA_U5_CORE",
+"rule_kind": 22,
+"enabled": true,
+"priority": 1,
+"scope_1": "InComponent('U5')",
+"scope_2": "False",
+"comment": "Room: QPA_U5_CORE",
+"descriptor": "Room QPA_U5_CORE (Bounding Region = (385mil, 1201mil, 781mil, 1516mil) (InComponent('U5'))"
+},
+{
+"name": "Clearance_RF_QPA",
+"rule_kind": 0,
+"enabled": true,
+"priority": 1,
+"scope_1": "IsTrack And (WithinRoom('QPA_U3_CORE') Or WithinRoom('QPA_U5_CORE')) And (InNet('BPF_TO_LNA') Or InNet('ISO1_SEND') Or InNet('PHASE_TO_PA') Or InNet('ISO2_SEND'))",
+"scope_2": "InPolygon And OnLayer('Top Layer')",
+"comment": "QPA v4.2 原规则：芯片 ±5 mm 核心区射频线到铺铜 1 mm",
+"descriptor": "Clearance Constraint (Gap=39.37mil) (IsTrack And (WithinRoom('QPA_U3_CORE') Or WithinRoom('QPA_U5_CORE')) And (InNet('BPF_TO_LNA') Or InNet('ISO1_SEND') Or InNet('PHASE_TO_PA') Or InNet('ISO2_SEND'))),(InPolygon And OnLayer('Top Layer'))",
+"gap_mm": 1.00000054
+},
+{
+"name": "Clearance_SMA_RF",
+"rule_kind": 0,
+"enabled": true,
+"priority": 2,
+"scope_1": "IsPad And (HoleSize > 50) And (InNet('RF_IN') Or InNet('ISO1_SEND') Or InNet('ISO1_RETURN') Or InNet('ISO2_SEND') Or InNet('RF_OUT'))",
+"scope_2": "InPolygon And OnLayer('Top Layer')",
+"comment": "SMA 中心焊盘到顶层铺铜 = 线中心 1.821 mm − 焊盘半径 0.95 mm，与地间隙带边缘对齐",
+"descriptor": "Clearance Constraint (Gap=34.291mil) (IsPad And (HoleSize > 50) And (InNet('RF_IN') Or InNet('ISO1_SEND') Or InNet('ISO1_RETURN') Or InNet('ISO2_SEND') Or InNet('RF_OUT'))),(InPolygon And OnLayer('Top Layer'))",
+"gap_mm": 0.87099902
+},
+{
+"name": "SMA_Antipad",
+"rule_kind": 0,
+"enabled": true,
+"priority": 3,
+"scope_1": "IsPad And (HoleSize > 50) And (InNet('RF_IN') Or InNet('ISO1_SEND') Or InNet('ISO1_RETURN') Or InNet('ISO2_SEND') Or InNet('RF_OUT') Or InNet('PS_D5') Or InNet('PS_D6'))",
+"scope_2": "OnLayer('Bottom Layer')",
+"comment": "滤波器板 HFSS 定稿：SMA 中心焊盘 Ø1.9，底层反焊盘 16 mil（Ø2.713）",
+"descriptor": "Clearance Constraint (Gap=16mil) (IsPad And (HoleSize > 50) And (InNet('RF_IN') Or InNet('ISO1_SEND') Or InNet('ISO1_RETURN') Or InNet('ISO2_SEND') Or InNet('RF_OUT') Or InNet('PS_D5') Or InNet('PS_D6'))),(OnLayer('Bottom Layer'))",
+"gap_mm": 0.4064
+},
+{
+"name": "Clearance_RF",
+"rule_kind": 0,
+"enabled": true,
+"priority": 4,
+"scope_1": "IsTrack And (InNet('RF_IN') Or InNet('BPF_MID') Or InNet('BPF_TO_LNA') Or InNet('ISO1_SEND') Or InNet('ISO1_RETURN') Or InNet('PHASE_TO_PA') Or InNet('ISO2_SEND') Or InNet('RF_OUT'))",
+"scope_2": "InPolygon And OnLayer('Top Layer')",
+"comment": "全组统一要求：射频线到两侧地铜 1.6 mm（滤波器板、移相器板同）",
+"descriptor": "Clearance Constraint (Gap=62.992mil) (IsTrack And (InNet('RF_IN') Or InNet('BPF_MID') Or InNet('BPF_TO_LNA') Or InNet('ISO1_SEND') Or InNet('ISO1_RETURN') Or InNet('PHASE_TO_PA') Or InNet('ISO2_SEND') Or InNet('RF_OUT'))),(InPolygon And OnLayer('Top Layer'))",
+"gap_mm": 1.59999934
+},
+{
+"name": "Clearance_Bias",
+"rule_kind": 0,
+"enabled": true,
+"priority": 5,
+"scope_1": "InNet('LNA_VD') Or InNet('LNA_VG') Or InNet('PA_VD') Or InNet('PA_VG')",
+"scope_2": "InPolygon",
+"comment": "QPA v4.2 原规则：偏置网到铺铜 14.3 mil",
+"descriptor": "Clearance Constraint (Gap=14.3mil) (InNet('LNA_VD') Or InNet('LNA_VG') Or InNet('PA_VD') Or InNet('PA_VG')),(InPolygon)",
+"gap_mm": 0.36322
+},
+{
+"name": "Clearance_Phase",
+"rule_kind": 0,
+"enabled": true,
+"priority": 6,
+"scope_1": "InComponent('U4') Or InNet('PS_VCC') Or InNet('PS_VEE') Or InNet('PS_P3V3_IN') Or InNet('PS_N5V_IN') Or InNet('PS_D1_SERIN') Or InNet('PS_D2_CLK') Or InNet('PS_D3_LE') Or InNet('PS_D4') Or InNet('PS_D5') Or InNet('PS_D6') Or InNet('PS_MODE_PS') Or InNet('PS_SER_OUT')",
+"scope_2": "InPolygon",
+"comment": "移相器板原规则：铺铜到移相器器件与控制/电源网 0.254 mm",
+"descriptor": "Clearance Constraint (Gap=10mil) (InComponent('U4') Or InNet('PS_VCC') Or InNet('PS_VEE') Or InNet('PS_P3V3_IN') Or InNet('PS_N5V_IN') Or InNet('PS_D1_SERIN') Or InNet('PS_D2_CLK') Or InNet('PS_D3_LE') Or InNet('PS_D4') Or InNet('PS_D5') Or InNet('PS_D6') Or InNet('PS_MODE_PS') Or InNet('PS_SER_OUT')),(InPolygon)",
+"gap_mm": 0.254
+},
+{
+"name": "PolygonConnect",
+"rule_kind": 20,
+"enabled": true,
+"priority": 2,
+"scope_1": "All",
+"scope_2": "All",
+"comment": "",
+"descriptor": "Polygon Connect Rule(Direct Connect )(Conductor Width=10mil) (Relief Angle=90 Angle) (Entries=4) (Air Gap Width=10mil) (All),(All)"
+},
+{
+"name": "SilkToSolderMaskClearance",
+"rule_kind": 54,
+"enabled": true,
+"priority": 1,
+"scope_1": "IsPad",
+"scope_2": "All",
+"comment": "",
+"descriptor": "Silk To Solder Mask (Clearance=2mil) (IsPad),(All)"
+},
+{
+"name": "MinimumSolderMaskSliver",
+"rule_kind": 53,
+"enabled": true,
+"priority": 1,
+"scope_1": "All",
+"scope_2": "All",
+"comment": "",
+"descriptor": "Minimum Solder Mask Sliver (Gap=5mil) (All),(All)"
+},
+{
+"name": "HoleToHoleClearance",
+"rule_kind": 52,
+"enabled": true,
+"priority": 1,
+"scope_1": "All",
+"scope_2": "All",
+"comment": "",
+"descriptor": "Hole To Hole Clearance (Gap=6mil) (All),(All)",
+"gap_mm": 0.1524
+},
+{
+"name": "RoutingVias",
+"rule_kind": 11,
+"enabled": true,
+"priority": 1,
+"scope_1": "All",
+"scope_2": "All",
+"comment": "",
+"descriptor": "Routing Via (MinHoleWidth=9mil) (MaxHoleWidth=10mil) (PreferredHoleWidth=9.843mil) (MinWidth=19mil) (MaxWidth=20mil) (PreferedWidth=19.685mil) (All)"
+},
+{
+"name": "Width",
+"rule_kind": 2,
+"enabled": true,
+"priority": 1,
+"scope_1": "All",
+"scope_2": "All",
+"comment": "",
+"descriptor": "Width Constraint (Min=9mil) (Max=18mil) (Preferred=9.843mil) (All)"
+},
+{
+"name": "Clearance",
+"rule_kind": 0,
+"enabled": true,
+"priority": 7,
+"scope_1": "All",
+"scope_2": "All",
+"comment": "全板默认 6 mil（QPA v4.2 芯片区最小值）",
+"descriptor": "Clearance Constraint (Gap=6mil) (All),(All)",
+"gap_mm": 0.1524
+},
+{
+"name": "QPA_U3_CORE",
+"rule_kind": 22,
+"enabled": true,
+"priority": 2,
+"scope_1": "InComponent('U3')",
+"scope_2": "False",
+"comment": "Room: QPA_U3_CORE",
+"descriptor": "Room QPA_U3_CORE (Bounding Region = (866mil, 2165mil, 1260mil, 2480mil) (InComponent('U3'))"
+},
+{
+"name": "UnpouredPolygon",
+"rule_kind": 62,
+"enabled": true,
+"priority": 1,
+"scope_1": "All",
+"scope_2": "All",
+"comment": "",
+"descriptor": "Modified Polygon (Allow modified: No), (Allow shelved: No)"
+},
+{
+"name": "NetAntennae",
+"rule_kind": 56,
+"enabled": true,
+"priority": 1,
+"scope_1": "All",
+"scope_2": "All",
+"comment": "",
+"descriptor": "Net Antennae (Tolerance=0mil) (All)"
+},
+{
+"name": "SilkToBoardRegionClearance",
+"rule_kind": 59,
+"enabled": true,
+"priority": 1,
+"scope_1": "All",
+"scope_2": "All",
+"comment": "",
+"descriptor": "Silk primitive without silk layer"
+},
+{
+"name": "SilkToSilkClearance",
+"rule_kind": 55,
+"enabled": true,
+"priority": 1,
+"scope_1": "All",
+"scope_2": "All",
+"comment": "",
+"descriptor": "Silk to Silk (Clearance=10mil) (All),(All)"
+},
+{
+"name": "DiffPairsRouting",
+"rule_kind": 51,
+"enabled": true,
+"priority": 1,
+"scope_1": "All",
+"scope_2": "All",
+"comment": "",
+"descriptor": "Differential Pairs Uncoupled Length using the Gap Constraints (Min=10mil) (Max=10mil) (Prefered=10mil)  and Width Constraints (Min=15mil) (Max=15mil) (Prefered=15mil) (All)"
+},
+{
+"name": "Fanout_BGA",
+"rule_kind": 49,
+"enabled": true,
+"priority": 1,
+"scope_1": "IsBGA",
+"scope_2": "All",
+"comment": "Fanout_BGA (Default Rule)",
+"descriptor": "Fanout Control Rule ( (IsBGA) )"
+},
+{
+"name": "Fanout_LCC",
+"rule_kind": 49,
+"enabled": true,
+"priority": 2,
+"scope_1": "IsLCC",
+"scope_2": "All",
+"comment": "Fanout_LCC (Default Rule)",
+"descriptor": "Fanout Control Rule ( (IsLCC) )"
+},
+{
+"name": "Fanout_SOIC",
+"rule_kind": 49,
+"enabled": true,
+"priority": 3,
+"scope_1": "IsSOIC",
+"scope_2": "All",
+"comment": "Fanout_SOIC (Default Rule)",
+"descriptor": "Fanout Control Rule ( (IsSOIC) )"
+},
+{
+"name": "Fanout_Small",
+"rule_kind": 49,
+"enabled": true,
+"priority": 4,
+"scope_1": "(CompPinCount < 5)",
+"scope_2": "All",
+"comment": "Fanout_Small (Default Rule)",
+"descriptor": "Fanout Control Rule ( ((CompPinCount < 5)) )"
+},
+{
+"name": "Fanout_Default",
+"rule_kind": 49,
+"enabled": true,
+"priority": 5,
+"scope_1": "All",
+"scope_2": "All",
+"comment": "Fanout_Default (Default Rule)",
+"descriptor": "Fanout Control Rule ( (All) )"
+},
+{
+"name": "HoleSize",
+"rule_kind": 42,
+"enabled": true,
+"priority": 1,
+"scope_1": "All",
+"scope_2": "All",
+"comment": "",
+"descriptor": "Hole Size Constraint (Min=1mil) (Max=100mil) (All)"
+},
+{
+"name": "LayerPairs",
+"rule_kind": 48,
+"enabled": true,
+"priority": 1,
+"scope_1": "All",
+"scope_2": "All",
+"comment": "",
+"descriptor": "Pads and Vias to follow the Drill pairs settings"
+},
+{
+"name": "Height",
+"rule_kind": 50,
+"enabled": true,
+"priority": 1,
+"scope_1": "All",
+"scope_2": "All",
+"comment": "",
+"descriptor": "Height Constraint (Min=0mil) (Max=1000mil) (Prefered=500mil) (All)"
+},
+{
+"name": "ComponentClearance",
+"rule_kind": 24,
+"enabled": true,
+"priority": 1,
+"scope_1": "All",
+"scope_2": "All",
+"comment": "",
+"descriptor": "Component Clearance Constraint ( Horizontal Gap = 10mil, Vertical Gap = 10mil ) (All),(All) ",
+"gap_mm": 0.254
+},
+{
+"name": "AssemblyTestpoint",
+"rule_kind": 57,
+"enabled": true,
+"priority": 1,
+"scope_1": "All",
+"scope_2": "All",
+"comment": "",
+"descriptor": "Assembly Testpoint Style (Under Component=Yes) (All)"
+},
+{
+"name": "AssemblyTestPointUsage",
+"rule_kind": 58,
+"enabled": true,
+"priority": 1,
+"scope_1": "All",
+"scope_2": "All",
+"comment": "",
+"descriptor": "Assembly Testpoint Usage (Valid =One Required, Allow multiple per net=No) (All)"
+},
+{
+"name": "FabricationTestpoint",
+"rule_kind": 43,
+"enabled": true,
+"priority": 1,
+"scope_1": "All",
+"scope_2": "All",
+"comment": "",
+"descriptor": "Fabrication Testpoint Style (Under Component=Yes) (All)"
+},
+{
+"name": "FabricationTestPointUsage",
+"rule_kind": 44,
+"enabled": true,
+"priority": 1,
+"scope_1": "All",
+"scope_2": "All",
+"comment": "",
+"descriptor": "Fabrication Testpoint Usage (Valid =One Required, Allow multiple per net=No) (All)"
+},
+{
+"name": "RoutingTopology",
+"rule_kind": 7,
+"enabled": true,
+"priority": 1,
+"scope_1": "All",
+"scope_2": "All",
+"comment": "",
+"descriptor": "Routing Topology Rule(Topology=Shortest) (All)"
+},
+{
+"name": "SolderMaskExpansion",
+"rule_kind": 13,
+"enabled": true,
+"priority": 2,
+"scope_1": "All",
+"scope_2": "All",
+"comment": "",
+"descriptor": "Solder Mask Expansion (Expansion =4mil) (All)"
+},
+{
+"name": "PasteMaskExpansion",
+"rule_kind": 14,
+"enabled": true,
+"priority": 1,
+"scope_1": "All",
+"scope_2": "All",
+"comment": "",
+"descriptor": "Paste Mask Expansion (Expansion =0mil) (All)"
+},
+{
+"name": "RoutingCorners",
+"rule_kind": 10,
+"enabled": true,
+"priority": 1,
+"scope_1": "All",
+"scope_2": "All",
+"comment": "",
+"descriptor": "Routing Corners (Style=45-Degree) (Min Setback=100mil) (Max Setback=100mil) (All)"
+},
+{
+"name": "RoutingLayers",
+"rule_kind": 9,
+"enabled": true,
+"priority": 1,
+"scope_1": "All",
+"scope_2": "All",
+"comment": "",
+"descriptor": "Routing Layers(All)"
+},
+{
+"name": "RoutingPriority",
+"rule_kind": 8,
+"enabled": true,
+"priority": 1,
+"scope_1": "All",
+"scope_2": "All",
+"comment": "",
+"descriptor": "TRoutingPriorityRule(Priority=0) (All)"
+},
+{
+"name": "PlaneClearance",
+"rule_kind": 12,
+"enabled": true,
+"priority": 1,
+"scope_1": "All",
+"scope_2": "All",
+"comment": "",
+"descriptor": "Power Plane Clearance (Clearance =20mil) (All)"
+},
+{
+"name": "PlaneConnect",
+"rule_kind": 6,
+"enabled": true,
+"priority": 1,
+"scope_1": "All",
+"scope_2": "All",
+"comment": "",
+"descriptor": "Power Plane Connect Rule(Relief Connect )(Expansion=20mil) (Conductor Width=10mil) (Air Gap=10mil) (Entries=4) (All)"
+},
+{
+"name": "UnRoutedNet",
+"rule_kind": 16,
+"enabled": true,
+"priority": 1,
+"scope_1": "All",
+"scope_2": "All",
+"comment": "",
+"descriptor": "Un-Routed Net Constraint ( (All) )"
+},
+{
+"name": "ShortCircuit",
+"rule_kind": 15,
+"enabled": true,
+"priority": 1,
+"scope_1": "All",
+"scope_2": "All",
+"comment": "",
+"descriptor": "Short-Circuit Constraint (Allowed=No) (All),(All)"
+}
+],
+"count": 45
+}

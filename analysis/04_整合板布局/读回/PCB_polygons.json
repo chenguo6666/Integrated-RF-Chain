@@ -1,0 +1,69 @@
+{
+"polygons": [
+{
+"index": 0,
+"name": "",
+"net": "GND",
+"layer": "TopLayer",
+"hatch_style": "Solid",
+"pour_over": true,
+"area_sqmils": 1924494,
+"area_mm2": 1241.60654904,
+"bbox_mm2": 1241.60654904,
+"poured": true,
+"copper_pieces": 1,
+"copper_area_mm2": 1048.2860222407,
+"copper_area_exact": true,
+"vertex_count": 4
+},
+{
+"index": 1,
+"name": "",
+"net": "GND",
+"layer": "TopLayer",
+"hatch_style": "Solid",
+"pour_over": true,
+"area_sqmils": 4606848,
+"area_mm2": 2972.15405568,
+"bbox_mm2": 2972.15405568,
+"poured": true,
+"copper_pieces": 4,
+"copper_area_mm2": 2288.59437312515,
+"copper_area_exact": true,
+"vertex_count": 4
+},
+{
+"index": 2,
+"name": "",
+"net": "GND",
+"layer": "TopLayer",
+"hatch_style": "Solid",
+"pour_over": true,
+"area_sqmils": 608322,
+"area_mm2": 392.46502152,
+"bbox_mm2": 392.46502152,
+"poured": true,
+"copper_pieces": 1,
+"copper_area_mm2": 392.46502152,
+"copper_area_exact": true,
+"vertex_count": 4
+},
+{
+"index": 3,
+"name": "",
+"net": "GND",
+"layer": "BottomLayer",
+"hatch_style": "Solid",
+"pour_over": true,
+"area_sqmils": 7263216,
+"area_mm2": 4685.93643456,
+"bbox_mm2": 4685.93643456,
+"poured": true,
+"copper_pieces": 2,
+"copper_area_mm2": 4439.84811920701,
+"copper_area_exact": true,
+"vertex_count": 4
+}
+],
+"count": 4
+}

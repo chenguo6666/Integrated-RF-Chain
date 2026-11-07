@@ -1,0 +1,22 @@
+{
+"layers": [
+{
+"name": "Top Layer",
+"order": 1,
+"copper_thickness_mils": 0.7087,
+"dielectric_type": "Core",
+"dielectric_height_mils": 7.9921,
+"dielectric_constant": 3.55
+},
+{
+"name": "Bottom Layer",
+"order": 2,
+"copper_thickness_mils": 0.7087,
+"dielectric_type": "none",
+"dielectric_height_mils": 0,
+"dielectric_constant": 0
+}
+],
+"layer_count": 2,
+"board_name": "Integrated_RF.PcbDoc"
+}

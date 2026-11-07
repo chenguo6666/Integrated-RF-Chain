@@ -1,0 +1,151 @@
+{
+  "tool": "obj_query",
+  "result": {
+    "objects": [
+      {
+        "ObjectId": "11",
+        "Layer": "MultiLayer",
+        "Net": "",
+        "Component": "",
+        "InPolygon": "false",
+        "Kind": "board_cutout",
+        "X": "",
+        "Y": "",
+        "IsKeepout": "false"
+      },
+      {
+        "ObjectId": "11",
+        "Layer": "TopLayer",
+        "Net": "",
+        "Component": "",
+        "InPolygon": "true",
+        "Kind": "copper",
+        "X": "",
+        "Y": "",
+        "IsKeepout": "false"
+      },
+      {
+        "ObjectId": "11",
+        "Layer": "TopLayer",
+        "Net": "",
+        "Component": "",
+        "InPolygon": "true",
+        "Kind": "copper",
+        "X": "",
+        "Y": "",
+        "IsKeepout": "false"
+      },
+      {
+        "ObjectId": "11",
+        "Layer": "TopLayer",
+        "Net": "GND",
+        "Component": "",
+        "InPolygon": "false",
+        "Kind": "copper",
+        "X": "",
+        "Y": "",
+        "IsKeepout": "false"
+      },
+      {
+        "ObjectId": "11",
+        "Layer": "TopLayer",
+        "Net": "GND",
+        "Component": "",
+        "InPolygon": "false",
+        "Kind": "copper",
+        "X": "",
+        "Y": "",
+        "IsKeepout": "false"
+      },
+      {
+        "ObjectId": "11",
+        "Layer": "TopLayer",
+        "Net": "GND",
+        "Component": "",
+        "InPolygon": "false",
+        "Kind": "copper",
+        "X": "",
+        "Y": "",
+        "IsKeepout": "false"
+      },
+      {
+        "ObjectId": "11",
+        "Layer": "TopLayer",
+        "Net": "GND",
+        "Component": "",
+        "InPolygon": "false",
+        "Kind": "copper",
+        "X": "",
+        "Y": "",
+        "IsKeepout": "false"
+      },
+      {
+        "ObjectId": "11",
+        "Layer": "TopSolder",
+        "Net": "",
+        "Component": "",
+        "InPolygon": "false",
+        "Kind": "copper",
+        "X": "",
+        "Y": "",
+        "IsKeepout": "false"
+      },
+      {
+        "ObjectId": "11",
+        "Layer": "TopSolder",
+        "Net": "",
+        "Component": "",
+        "InPolygon": "false",
+        "Kind": "copper",
+        "X": "",
+        "Y": "",
+        "IsKeepout": "false"
+      },
+      {
+        "ObjectId": "11",
+        "Layer": "TopSolder",
+        "Net": "",
+        "Component": "",
+        "InPolygon": "false",
+        "Kind": "copper",
+        "X": "",
+        "Y": "",
+        "IsKeepout": "false"
+      },
+      {
+        "ObjectId": "11",
+        "Layer": "TopSolder",
+        "Net": "",
+        "Component": "",
+        "InPolygon": "false",
+        "Kind": "copper",
+        "X": "",
+        "Y": "",
+        "IsKeepout": "false"
+      },
+      {
+        "ObjectId": "11",
+        "Layer": "TopSolder",
+        "Net": "",
+        "Component": "",
+        "InPolygon": "false",
+        "Kind": "copper",
+        "X": "",
+        "Y": "",
+        "IsKeepout": "false"
+      },
+      {
+        "ObjectId": "11",
+        "Layer": "BottomLayer",
+        "Net": "",
+        "Component": "",
+        "InPolygon": "true",
+        "Kind": "copper",
+        "X": "",
+        "Y": "",
+        "IsKeepout": "false"
+      }
+    ],
+    "count": 13
+  }
+}

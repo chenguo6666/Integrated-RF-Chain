@@ -1,0 +1,854 @@
+{
+ "parts": {
+  "U1": {
+   "lib_reference": "HT-HFCW-6600+",
+   "library": "Libraries/Filters.SchLib",
+   "footprint": "HT-HFCW-6600",
+   "value": "HT-HFCW-6600+"
+  },
+  "U2": {
+   "lib_reference": "HT-LFCN-1282+",
+   "library": "Libraries/Filters.SchLib",
+   "footprint": "HT-LFCN-1282",
+   "value": "HT-LFCN-1282+"
+  },
+  "U3": {
+   "lib_reference": "QPA2609TR7",
+   "library": "Libraries/QPA2609TR7.SchLib",
+   "footprint": "QPA2609TR7_QOR",
+   "value": "QPA2609TR7"
+  },
+  "U5": {
+   "lib_reference": "QPA2609TR7",
+   "library": "Libraries/QPA2609TR7.SchLib",
+   "footprint": "QPA2609TR7_QOR",
+   "value": "QPA2609TR7"
+  },
+  "U4": {
+   "lib_reference": "MAPS-010166-TR0500",
+   "library": "Libraries/MAPS-010166-TR0500.SchLib",
+   "footprint": "QFN50P400X400X100-25N-D",
+   "value": "MAPS-010166-TR0500"
+  },
+  "C1": {
+   "lib_reference": "Cap",
+   "library": "Libraries/Integrated_RF.SchLib",
+   "footprint": "CAP0402_EVB",
+   "value": "10nF"
+  },
+  "C2": {
+   "lib_reference": "Cap",
+   "library": "Libraries/Integrated_RF.SchLib",
+   "footprint": "CAP0603_EVB",
+   "value": "1uF"
+  },
+  "C3": {
+   "lib_reference": "Cap",
+   "library": "Libraries/Integrated_RF.SchLib",
+   "footprint": "CAP0805_EVB",
+   "value": "10uF"
+  },
+  "C4": {
+   "lib_reference": "Cap",
+   "library": "Libraries/Integrated_RF.SchLib",
+   "footprint": "CAP0402_EVB",
+   "value": "10nF"
+  },
+  "C5": {
+   "lib_reference": "Cap",
+   "library": "Libraries/Integrated_RF.SchLib",
+   "footprint": "CAP0603_EVB",
+   "value": "1uF"
+  },
+  "C6": {
+   "lib_reference": "Cap",
+   "library": "Libraries/Integrated_RF.SchLib",
+   "footprint": "CAP0805_EVB",
+   "value": "10uF"
+  },
+  "C7": {
+   "lib_reference": "Cap",
+   "library": "Libraries/Integrated_RF.SchLib",
+   "footprint": "CAP0402_EVB",
+   "value": "10nF"
+  },
+  "C8": {
+   "lib_reference": "Cap",
+   "library": "Libraries/Integrated_RF.SchLib",
+   "footprint": "CAP0603_EVB",
+   "value": "1uF"
+  },
+  "C9": {
+   "lib_reference": "Cap",
+   "library": "Libraries/Integrated_RF.SchLib",
+   "footprint": "CAP0805_EVB",
+   "value": "10uF"
+  },
+  "C10": {
+   "lib_reference": "Cap",
+   "library": "Libraries/Integrated_RF.SchLib",
+   "footprint": "CAP0402_EVB",
+   "value": "10nF"
+  },
+  "C11": {
+   "lib_reference": "Cap",
+   "library": "Libraries/Integrated_RF.SchLib",
+   "footprint": "CAP0603_EVB",
+   "value": "1uF"
+  },
+  "C12": {
+   "lib_reference": "Cap",
+   "library": "Libraries/Integrated_RF.SchLib",
+   "footprint": "CAP0805_EVB",
+   "value": "10uF"
+  },
+  "C13": {
+   "lib_reference": "Cap",
+   "library": "Libraries/Integrated_RF.SchLib",
+   "footprint": "1608[0603]",
+   "value": "100nF"
+  },
+  "C14": {
+   "lib_reference": "Cap",
+   "library": "Libraries/Integrated_RF.SchLib",
+   "footprint": "1608[0603]",
+   "value": "100nF"
+  },
+  "C15": {
+   "lib_reference": "Cap",
+   "library": "Libraries/Integrated_RF.SchLib",
+   "footprint": "CAP 0603_1608",
+   "value": "1uF"
+  },
+  "C16": {
+   "lib_reference": "Cap",
+   "library": "Libraries/Integrated_RF.SchLib",
+   "footprint": "CAP 0603_1608",
+   "value": "1uF"
+  },
+  "C17": {
+   "lib_reference": "Cap",
+   "library": "Libraries/Integrated_RF.SchLib",
+   "footprint": "CAP 0603_1608",
+   "value": "1uF"
+  },
+  "C18": {
+   "lib_reference": "Cap",
+   "library": "Libraries/Integrated_RF.SchLib",
+   "footprint": "CAP 0603_1608",
+   "value": "1uF"
+  },
+  "R1": {
+   "lib_reference": "Res2",
+   "library": "Libraries/Integrated_RF.SchLib",
+   "footprint": "RES 0603_1608",
+   "value": "10k"
+  },
+  "R2": {
+   "lib_reference": "Res2",
+   "library": "Libraries/Integrated_RF.SchLib",
+   "footprint": "RES 0603_1608",
+   "value": "10k"
+  },
+  "R3": {
+   "lib_reference": "Res2",
+   "library": "Libraries/Integrated_RF.SchLib",
+   "footprint": "RES 0603_1608",
+   "value": "10k"
+  },
+  "R4": {
+   "lib_reference": "Res2",
+   "library": "Libraries/Integrated_RF.SchLib",
+   "footprint": "RES 0603_1608",
+   "value": "10k"
+  },
+  "R5": {
+   "lib_reference": "Res2",
+   "library": "Libraries/Integrated_RF.SchLib",
+   "footprint": "RES 0603_1608",
+   "value": "10k"
+  },
+  "R6": {
+   "lib_reference": "Res2",
+   "library": "Libraries/Integrated_RF.SchLib",
+   "footprint": "RES 0603_1608",
+   "value": "10k"
+  },
+  "R7": {
+   "lib_reference": "Res2",
+   "library": "Libraries/Integrated_RF.SchLib",
+   "footprint": "RES 0603_1608",
+   "value": "10k"
+  },
+  "R10": {
+   "lib_reference": "Res2",
+   "library": "Libraries/Integrated_RF.SchLib",
+   "footprint": "RES 0603_1608",
+   "value": "0R"
+  },
+  "R11": {
+   "lib_reference": "Res2",
+   "library": "Libraries/Integrated_RF.SchLib",
+   "footprint": "RES 0603_1608",
+   "value": "0R"
+  },
+  "J1": {
+   "lib_reference": "132134",
+   "library": "Libraries/SMA_132134.SchLib",
+   "footprint": "SMA-TH_132134_PAD1.9",
+   "value": "Amphenol 132134"
+  },
+  "J2": {
+   "lib_reference": "132134",
+   "library": "Libraries/SMA_132134.SchLib",
+   "footprint": "SMA-TH_132134_PAD1.9",
+   "value": "Amphenol 132134"
+  },
+  "J3": {
+   "lib_reference": "132134",
+   "library": "Libraries/SMA_132134.SchLib",
+   "footprint": "SMA-TH_132134_PAD1.9",
+   "value": "Amphenol 132134"
+  },
+  "J4": {
+   "lib_reference": "132134",
+   "library": "Libraries/SMA_132134.SchLib",
+   "footprint": "SMA-TH_132134_PAD1.9",
+   "value": "Amphenol 132134"
+  },
+  "J5": {
+   "lib_reference": "132134",
+   "library": "Libraries/SMA_132134.SchLib",
+   "footprint": "SMA-TH_132134_PAD1.9",
+   "value": "Amphenol 132134"
+  },
+  "J6": {
+   "lib_reference": "132134",
+   "library": "Libraries/SMA_132134.SchLib",
+   "footprint": "SMA-TH_132134_PAD1.9",
+   "value": "Amphenol 132134"
+  },
+  "J14": {
+   "lib_reference": "132134",
+   "library": "Libraries/SMA_132134.SchLib",
+   "footprint": "SMA-TH_132134_PAD1.9",
+   "value": "Amphenol 132134"
+  },
+  "J15": {
+   "lib_reference": "132134",
+   "library": "Libraries/SMA_132134.SchLib",
+   "footprint": "SMA-TH_132134_PAD1.9",
+   "value": "Amphenol 132134"
+  },
+  "J8": {
+   "lib_reference": "Header 2",
+   "library": "Libraries/Integrated_RF.SchLib",
+   "footprint": "HDR1X2",
+   "value": "LNA_VD"
+  },
+  "J9": {
+   "lib_reference": "Header 2",
+   "library": "Libraries/Integrated_RF.SchLib",
+   "footprint": "HDR1X2",
+   "value": "LNA_VG"
+  },
+  "J10": {
+   "lib_reference": "Header 2",
+   "library": "Libraries/Integrated_RF.SchLib",
+   "footprint": "HDR1X2",
+   "value": "PA_VD"
+  },
+  "J11": {
+   "lib_reference": "Header 2",
+   "library": "Libraries/Integrated_RF.SchLib",
+   "footprint": "HDR1X2",
+   "value": "PA_VG"
+  },
+  "J7": {
+   "lib_reference": "Header 10X2",
+   "library": "Libraries/Integrated_RF.SchLib",
+   "footprint": "HDR2X10",
+   "value": "PHASE_CTRL"
+  },
+  "J12": {
+   "lib_reference": "SOLDER_WIRE_2",
+   "library": "Libraries/Integrated_RF.SchLib",
+   "footprint": "SOLDER_IN_2P254_H100_D200",
+   "value": "+3.3V_IN"
+  },
+  "J13": {
+   "lib_reference": "SOLDER_WIRE_2",
+   "library": "Libraries/Integrated_RF.SchLib",
+   "footprint": "SOLDER_IN_2P254_H100_D200",
+   "value": "-5V_IN"
+  },
+  "TP1": {
+   "lib_reference": "TestPoint",
+   "library": "Libraries/Integrated_RF.SchLib",
+   "footprint": "TP_SMD_D1.5_NoPaste",
+   "value": "TP_VCC"
+  },
+  "TP2": {
+   "lib_reference": "TestPoint",
+   "library": "Libraries/Integrated_RF.SchLib",
+   "footprint": "TP_SMD_D1.5_NoPaste",
+   "value": "TP_VEE"
+  },
+  "TP3": {
+   "lib_reference": "TestPoint",
+   "library": "Libraries/Integrated_RF.SchLib",
+   "footprint": "TP_SMD_D1.5_NoPaste",
+   "value": "TP_GND"
+  }
+ },
+ "pins": {
+  "U2": {
+   "4": "GND",
+   "3": "BPF_TO_LNA",
+   "2": "GND",
+   "1": "BPF_MID"
+  },
+  "U1": {
+   "1": "RF_IN",
+   "2": "GND",
+   "3": "BPF_MID",
+   "4": "GND",
+   "5": "GND",
+   "6": "GND"
+  },
+  "J1": {
+   "5": "RF_IN",
+   "4": "GND",
+   "3": "GND",
+   "2": "GND",
+   "1": "GND"
+  },
+  "U3": {
+   "1": "GND",
+   "2": "BPF_TO_LNA",
+   "3": "GND",
+   "4": "LNA_VG",
+   "5": "GND",
+   "6": "LNA_VG",
+   "7": "GND",
+   "8": "LNA_VG",
+   "9": "GND",
+   "10": "ISO1_SEND",
+   "11": "GND",
+   "12": "LNA_VD",
+   "13": "GND",
+   "14": "LNA_VD",
+   "15": "GND",
+   "16": "LNA_VD",
+   "17": "GND"
+  },
+  "C6": {
+   "2": "LNA_VD",
+   "1": "GND"
+  },
+  "C5": {
+   "2": "LNA_VD",
+   "1": "GND"
+  },
+  "C4": {
+   "2": "LNA_VD",
+   "1": "GND"
+  },
+  "C3": {
+   "2": "LNA_VG",
+   "1": "GND"
+  },
+  "C2": {
+   "2": "LNA_VG",
+   "1": "GND"
+  },
+  "C1": {
+   "2": "LNA_VG",
+   "1": "GND"
+  },
+  "J9": {
+   "2": "GND",
+   "1": "LNA_VG"
+  },
+  "J8": {
+   "2": "GND",
+   "1": "LNA_VD"
+  },
+  "U5": {
+   "1": "GND",
+   "2": "PHASE_TO_PA",
+   "3": "GND",
+   "4": "PA_VG",
+   "5": "GND",
+   "6": "PA_VG",
+   "7": "GND",
+   "8": "PA_VG",
+   "9": "GND",
+   "10": "ISO2_SEND",
+   "11": "GND",
+   "12": "PA_VD",
+   "13": "GND",
+   "14": "PA_VD",
+   "15": "GND",
+   "16": "PA_VD",
+   "17": "GND"
+  },
+  "C12": {
+   "2": "PA_VD",
+   "1": "GND"
+  },
+  "C11": {
+   "2": "PA_VD",
+   "1": "GND"
+  },
+  "C10": {
+   "2": "PA_VD",
+   "1": "GND"
+  },
+  "C9": {
+   "2": "PA_VG",
+   "1": "GND"
+  },
+  "C8": {
+   "2": "PA_VG",
+   "1": "GND"
+  },
+  "C7": {
+   "2": "PA_VG",
+   "1": "GND"
+  },
+  "J11": {
+   "2": "GND",
+   "1": "PA_VG"
+  },
+  "J10": {
+   "2": "GND",
+   "1": "PA_VD"
+  },
+  "R11": {
+   "2": "PS_VEE",
+   "1": "PS_N5V_IN"
+  },
+  "TP3": {
+   "1": "GND"
+  },
+  "TP2": {
+   "1": "PS_VEE"
+  },
+  "TP1": {
+   "1": "PS_VCC"
+  },
+  "C16": {
+   "2": "GND",
+   "1": "PS_VEE"
+  },
+  "C18": {
+   "1": "PS_N5V_IN",
+   "2": "GND"
+  },
+  "C15": {
+   "1": "PS_VCC",
+   "2": "GND"
+  },
+  "C17": {
+   "2": "GND",
+   "1": "PS_P3V3_IN"
+  },
+  "R10": {
+   "1": "PS_P3V3_IN",
+   "2": "PS_VCC"
+  },
+  "R5": {
+   "2": "GND",
+   "1": "PS_D4"
+  },
+  "R4": {
+   "2": "GND",
+   "1": "PS_D3_LE"
+  },
+  "R3": {
+   "2": "GND",
+   "1": "PS_D2_CLK"
+  },
+  "R2": {
+   "2": "GND",
+   "1": "PS_D1_SERIN"
+  },
+  "C14": {
+   "2": "PS_VEE",
+   "1": "GND"
+  },
+  "C13": {
+   "1": "PS_VCC",
+   "2": "GND"
+  },
+  "R1": {
+   "2": "PS_MODE_PS",
+   "1": "GND"
+  },
+  "R6": {
+   "2": "GND",
+   "1": "PS_D5"
+  },
+  "R7": {
+   "2": "GND",
+   "1": "PS_D6"
+  },
+  "U4": {
+   "25": "GND",
+   "24": "PS_D1_SERIN",
+   "23": "PS_D2_CLK",
+   "22": "PS_D3_LE",
+   "21": "PS_D4",
+   "20": "PS_D5",
+   "19": "PS_D6",
+   "18": "PS_VCC",
+   "17": "PS_SER_OUT",
+   "16": "GND",
+   "15": "GND",
+   "14": "PHASE_TO_PA",
+   "13": "GND",
+   "12": "GND",
+   "11": "GND",
+   "10": "GND",
+   "9": "GND",
+   "8": "GND",
+   "7": "GND",
+   "6": "GND",
+   "5": "ISO1_RETURN",
+   "4": "GND",
+   "3": "GND",
+   "2": "PS_MODE_PS",
+   "1": "PS_VEE"
+  },
+  "J13": {
+   "1": "PS_N5V_IN",
+   "2": "GND"
+  },
+  "J12": {
+   "1": "PS_P3V3_IN",
+   "2": "GND"
+  },
+  "J7": {
+   "20": "PS_D1_SERIN",
+   "19": "PS_VEE",
+   "18": "GND",
+   "17": "GND",
+   "16": "PS_D2_CLK",
+   "15": "PS_MODE_PS",
+   "14": "GND",
+   "13": "GND",
+   "12": "PS_D3_LE",
+   "11": "PS_SER_OUT",
+   "10": "GND",
+   "9": "GND",
+   "8": "PS_D4",
+   "7": "PS_VCC",
+   "6": "GND",
+   "5": "GND",
+   "4": "PS_D5",
+   "3": "PS_D6",
+   "2": "GND",
+   "1": "GND"
+  },
+  "J15": {
+   "5": "PS_D6",
+   "4": "GND",
+   "3": "GND",
+   "2": "GND",
+   "1": "GND"
+  },
+  "J14": {
+   "5": "PS_D5",
+   "4": "GND",
+   "3": "GND",
+   "2": "GND",
+   "1": "GND"
+  },
+  "J2": {
+   "1": "GND",
+   "2": "GND",
+   "3": "GND",
+   "4": "GND",
+   "5": "ISO1_SEND"
+  },
+  "J3": {
+   "1": "GND",
+   "2": "GND",
+   "3": "GND",
+   "4": "GND",
+   "5": "ISO1_RETURN"
+  },
+  "J4": {
+   "1": "GND",
+   "2": "GND",
+   "3": "GND",
+   "4": "GND",
+   "5": "ISO2_SEND"
+  },
+  "J5": {
+   "1": "GND",
+   "2": "GND",
+   "3": "GND",
+   "4": "GND",
+   "5": "RF_OUT"
+  },
+  "J6": {
+   "1": "GND",
+   "2": "GND",
+   "3": "GND",
+   "4": "GND",
+   "5": "RF_OUT"
+  }
+ },
+ "nets": {
+  "BPF_MID": [
+   "U1.3",
+   "U2.1"
+  ],
+  "BPF_TO_LNA": [
+   "U2.3",
+   "U3.2"
+  ],
+  "GND": [
+   "C1.1",
+   "C10.1",
+   "C11.1",
+   "C12.1",
+   "C13.2",
+   "C14.1",
+   "C15.2",
+   "C16.2",
+   "C17.2",
+   "C18.2",
+   "C2.1",
+   "C3.1",
+   "C4.1",
+   "C5.1",
+   "C6.1",
+   "C7.1",
+   "C8.1",
+   "C9.1",
+   "J1.1",
+   "J1.2",
+   "J1.3",
+   "J1.4",
+   "J10.2",
+   "J11.2",
+   "J12.2",
+   "J13.2",
+   "J14.1",
+   "J14.2",
+   "J14.3",
+   "J14.4",
+   "J15.1",
+   "J15.2",
+   "J15.3",
+   "J15.4",
+   "J2.1",
+   "J2.2",
+   "J2.3",
+   "J2.4",
+   "J3.1",
+   "J3.2",
+   "J3.3",
+   "J3.4",
+   "J4.1",
+   "J4.2",
+   "J4.3",
+   "J4.4",
+   "J5.1",
+   "J5.2",
+   "J5.3",
+   "J5.4",
+   "J6.1",
+   "J6.2",
+   "J6.3",
+   "J6.4",
+   "J7.1",
+   "J7.10",
+   "J7.13",
+   "J7.14",
+   "J7.17",
+   "J7.18",
+   "J7.2",
+   "J7.5",
+   "J7.6",
+   "J7.9",
+   "J8.2",
+   "J9.2",
+   "R1.1",
+   "R2.2",
+   "R3.2",
+   "R4.2",
+   "R5.2",
+   "R6.2",
+   "R7.2",
+   "TP3.1",
+   "U1.2",
+   "U1.4",
+   "U1.5",
+   "U1.6",
+   "U2.2",
+   "U2.4",
+   "U3.1",
+   "U3.11",
+   "U3.13",
+   "U3.15",
+   "U3.17",
+   "U3.3",
+   "U3.5",
+   "U3.7",
+   "U3.9",
+   "U4.10",
+   "U4.11",
+   "U4.12",
+   "U4.13",
+   "U4.15",
+   "U4.16",
+   "U4.25",
+   "U4.3",
+   "U4.4",
+   "U4.6",
+   "U4.7",
+   "U4.8",
+   "U4.9",
+   "U5.1",
+   "U5.11",
+   "U5.13",
+   "U5.15",
+   "U5.17",
+   "U5.3",
+   "U5.5",
+   "U5.7",
+   "U5.9"
+  ],
+  "ISO1_RETURN": [
+   "J3.5",
+   "U4.5"
+  ],
+  "ISO1_SEND": [
+   "J2.5",
+   "U3.10"
+  ],
+  "ISO2_SEND": [
+   "J4.5",
+   "U5.10"
+  ],
+  "LNA_VD": [
+   "C4.2",
+   "C5.2",
+   "C6.2",
+   "J8.1",
+   "U3.12",
+   "U3.14",
+   "U3.16"
+  ],
+  "LNA_VG": [
+   "C1.2",
+   "C2.2",
+   "C3.2",
+   "J9.1",
+   "U3.4",
+   "U3.6",
+   "U3.8"
+  ],
+  "PA_VD": [
+   "C10.2",
+   "C11.2",
+   "C12.2",
+   "J10.1",
+   "U5.12",
+   "U5.14",
+   "U5.16"
+  ],
+  "PA_VG": [
+   "C7.2",
+   "C8.2",
+   "C9.2",
+   "J11.1",
+   "U5.4",
+   "U5.6",
+   "U5.8"
+  ],
+  "PHASE_TO_PA": [
+   "U4.14",
+   "U5.2"
+  ],
+  "PS_D1_SERIN": [
+   "J7.20",
+   "R2.1",
+   "U4.24"
+  ],
+  "PS_D2_CLK": [
+   "J7.16",
+   "R3.1",
+   "U4.23"
+  ],
+  "PS_D3_LE": [
+   "J7.12",
+   "R4.1",
+   "U4.22"
+  ],
+  "PS_D4": [
+   "J7.8",
+   "R5.1",
+   "U4.21"
+  ],
+  "PS_D5": [
+   "J14.5",
+   "J7.4",
+   "R6.1",
+   "U4.20"
+  ],
+  "PS_D6": [
+   "J15.5",
+   "J7.3",
+   "R7.1",
+   "U4.19"
+  ],
+  "PS_MODE_PS": [
+   "J7.15",
+   "R1.2",
+   "U4.2"
+  ],
+  "PS_N5V_IN": [
+   "C18.1",
+   "J13.1",
+   "R11.1"
+  ],
+  "PS_P3V3_IN": [
+   "C17.1",
+   "J12.1",
+   "R10.1"
+  ],
+  "PS_SER_OUT": [
+   "J7.11",
+   "U4.17"
+  ],
+  "PS_VCC": [
+   "C13.1",
+   "C15.1",
+   "J7.7",
+   "R10.2",
+   "TP1.1",
+   "U4.18"
+  ],
+  "PS_VEE": [
+   "C14.2",
+   "C16.1",
+   "J7.19",
+   "R11.2",
+   "TP2.1",
+   "U4.1"
+  ],
+  "RF_IN": [
+   "J1.5",
+   "U1.1"
+  ],
+  "RF_OUT": [
+   "J5.5",
+   "J6.5"
+  ]
+ }
+}
