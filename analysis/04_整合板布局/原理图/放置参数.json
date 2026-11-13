@@ -1,7 +1,7 @@
 [
 {
 "lib_reference": "132134",
-"library_path": "E:\\project\\AltiumDesigner\\ad2\\Altium\\Integrated_PCB\\Libraries\\SMA_132134.SchLib",
+"library_path": "E:\\project\\AltiumDesigner\\Integrated-RF-Chain\\Altium\\Integrated_PCB\\Libraries\\SMA_132134.SchLib",
 "x": 1500,
 "y": 13000,
 "rotation": 0,
@@ -10,7 +10,7 @@
 },
 {
 "lib_reference": "HT-HFCW-6600+",
-"library_path": "E:\\project\\AltiumDesigner\\ad2\\Altium\\Integrated_PCB\\Libraries\\Filters.SchLib",
+"library_path": "E:\\project\\AltiumDesigner\\Integrated-RF-Chain\\Altium\\Integrated_PCB\\Libraries\\Filters.SchLib",
 "x": 2800,
 "y": 13000,
 "rotation": 0,
@@ -19,7 +19,7 @@
 },
 {
 "lib_reference": "HT-LFCN-1282+",
-"library_path": "E:\\project\\AltiumDesigner\\ad2\\Altium\\Integrated_PCB\\Libraries\\Filters.SchLib",
+"library_path": "E:\\project\\AltiumDesigner\\Integrated-RF-Chain\\Altium\\Integrated_PCB\\Libraries\\Filters.SchLib",
 "x": 5200,
 "y": 13000,
 "rotation": 0,
@@ -28,7 +28,7 @@
 },
 {
 "lib_reference": "QPA2609TR7",
-"library_path": "E:\\project\\AltiumDesigner\\ad2\\Altium\\Integrated_PCB\\Libraries\\QPA2609TR7.SchLib",
+"library_path": "E:\\project\\AltiumDesigner\\Integrated-RF-Chain\\Altium\\Integrated_PCB\\Libraries\\QPA2609TR7.SchLib",
 "x": 8000,
 "y": 13100,
 "rotation": 0,
@@ -37,7 +37,7 @@
 },
 {
 "lib_reference": "132134",
-"library_path": "E:\\project\\AltiumDesigner\\ad2\\Altium\\Integrated_PCB\\Libraries\\SMA_132134.SchLib",
+"library_path": "E:\\project\\AltiumDesigner\\Integrated-RF-Chain\\Altium\\Integrated_PCB\\Libraries\\SMA_132134.SchLib",
 "x": 12500,
 "y": 12400,
 "rotation": 180,
@@ -46,7 +46,7 @@
 },
 {
 "lib_reference": "Cap",
-"library_path": "E:\\project\\AltiumDesigner\\ad2\\Altium\\Integrated_PCB\\Libraries\\Integrated_RF.SchLib",
+"library_path": "E:\\project\\AltiumDesigner\\Integrated-RF-Chain\\Altium\\Integrated_PCB\\Libraries\\Integrated_RF.SchLib",
 "x": 5600,
 "y": 11000,
 "rotation": 90,
@@ -55,7 +55,7 @@
 },
 {
 "lib_reference": "Cap",
-"library_path": "E:\\project\\AltiumDesigner\\ad2\\Altium\\Integrated_PCB\\Libraries\\Integrated_RF.SchLib",
+"library_path": "E:\\project\\AltiumDesigner\\Integrated-RF-Chain\\Altium\\Integrated_PCB\\Libraries\\Integrated_RF.SchLib",
 "x": 6000,
 "y": 11000,
 "rotation": 90,
@@ -64,7 +64,7 @@
 },
 {
 "lib_reference": "Cap",
-"library_path": "E:\\project\\AltiumDesigner\\ad2\\Altium\\Integrated_PCB\\Libraries\\Integrated_RF.SchLib",
+"library_path": "E:\\project\\AltiumDesigner\\Integrated-RF-Chain\\Altium\\Integrated_PCB\\Libraries\\Integrated_RF.SchLib",
 "x": 6400,
 "y": 11000,
 "rotation": 90,
@@ -73,7 +73,7 @@
 },
 {
 "lib_reference": "Header 2",
-"library_path": "E:\\project\\AltiumDesigner\\ad2\\Altium\\Integrated_PCB\\Libraries\\Integrated_RF.SchLib",
+"library_path": "E:\\project\\AltiumDesigner\\Integrated-RF-Chain\\Altium\\Integrated_PCB\\Libraries\\Integrated_RF.SchLib",
 "x": 7000,
 "y": 11200,
 "rotation": 0,
@@ -82,7 +82,7 @@
 },
 {
 "lib_reference": "Cap",
-"library_path": "E:\\project\\AltiumDesigner\\ad2\\Altium\\Integrated_PCB\\Libraries\\Integrated_RF.SchLib",
+"library_path": "E:\\project\\AltiumDesigner\\Integrated-RF-Chain\\Altium\\Integrated_PCB\\Libraries\\Integrated_RF.SchLib",
 "x": 10800,
 "y": 11000,
 "rotation": 90,
@@ -91,7 +91,7 @@
 },
 {
 "lib_reference": "Cap",
-"library_path": "E:\\project\\AltiumDesigner\\ad2\\Altium\\Integrated_PCB\\Libraries\\Integrated_RF.SchLib",
+"library_path": "E:\\project\\AltiumDesigner\\Integrated-RF-Chain\\Altium\\Integrated_PCB\\Libraries\\Integrated_RF.SchLib",
 "x": 11200,
 "y": 11000,
 "rotation": 90,
@@ -100,7 +100,7 @@
 },
 {
 "lib_reference": "Cap",
-"library_path": "E:\\project\\AltiumDesigner\\ad2\\Altium\\Integrated_PCB\\Libraries\\Integrated_RF.SchLib",
+"library_path": "E:\\project\\AltiumDesigner\\Integrated-RF-Chain\\Altium\\Integrated_PCB\\Libraries\\Integrated_RF.SchLib",
 "x": 11600,
 "y": 11000,
 "rotation": 90,
@@ -109,7 +109,7 @@
 },
 {
 "lib_reference": "Header 2",
-"library_path": "E:\\project\\AltiumDesigner\\ad2\\Altium\\Integrated_PCB\\Libraries\\Integrated_RF.SchLib",
+"library_path": "E:\\project\\AltiumDesigner\\Integrated-RF-Chain\\Altium\\Integrated_PCB\\Libraries\\Integrated_RF.SchLib",
 "x": 12200,
 "y": 11200,
 "rotation": 0,
@@ -118,7 +118,7 @@
 },
 {
 "lib_reference": "132134",
-"library_path": "E:\\project\\AltiumDesigner\\ad2\\Altium\\Integrated_PCB\\Libraries\\SMA_132134.SchLib",
+"library_path": "E:\\project\\AltiumDesigner\\Integrated-RF-Chain\\Altium\\Integrated_PCB\\Libraries\\SMA_132134.SchLib",
 "x": 1500,
 "y": 8500,
 "rotation": 0,
@@ -127,7 +127,7 @@
 },
 {
 "lib_reference": "MAPS-010166-TR0500",
-"library_path": "E:\\project\\AltiumDesigner\\ad2\\Altium\\Integrated_PCB\\Libraries\\MAPS-010166-TR0500.SchLib",
+"library_path": "E:\\project\\AltiumDesigner\\Integrated-RF-Chain\\Altium\\Integrated_PCB\\Libraries\\MAPS-010166-TR0500.SchLib",
 "x": 3500,
 "y": 8900,
 "rotation": 0,
@@ -136,7 +136,7 @@
 },
 {
 "lib_reference": "QPA2609TR7",
-"library_path": "E:\\project\\AltiumDesigner\\ad2\\Altium\\Integrated_PCB\\Libraries\\QPA2609TR7.SchLib",
+"library_path": "E:\\project\\AltiumDesigner\\Integrated-RF-Chain\\Altium\\Integrated_PCB\\Libraries\\QPA2609TR7.SchLib",
 "x": 8000,
 "y": 8600,
 "rotation": 0,
@@ -145,7 +145,7 @@
 },
 {
 "lib_reference": "132134",
-"library_path": "E:\\project\\AltiumDesigner\\ad2\\Altium\\Integrated_PCB\\Libraries\\SMA_132134.SchLib",
+"library_path": "E:\\project\\AltiumDesigner\\Integrated-RF-Chain\\Altium\\Integrated_PCB\\Libraries\\SMA_132134.SchLib",
 "x": 12500,
 "y": 7900,
 "rotation": 180,
@@ -154,7 +154,7 @@
 },
 {
 "lib_reference": "Cap",
-"library_path": "E:\\project\\AltiumDesigner\\ad2\\Altium\\Integrated_PCB\\Libraries\\Integrated_RF.SchLib",
+"library_path": "E:\\project\\AltiumDesigner\\Integrated-RF-Chain\\Altium\\Integrated_PCB\\Libraries\\Integrated_RF.SchLib",
 "x": 5600,
 "y": 6500,
 "rotation": 90,
@@ -163,7 +163,7 @@
 },
 {
 "lib_reference": "Cap",
-"library_path": "E:\\project\\AltiumDesigner\\ad2\\Altium\\Integrated_PCB\\Libraries\\Integrated_RF.SchLib",
+"library_path": "E:\\project\\AltiumDesigner\\Integrated-RF-Chain\\Altium\\Integrated_PCB\\Libraries\\Integrated_RF.SchLib",
 "x": 6000,
 "y": 6500,
 "rotation": 90,
@@ -172,7 +172,7 @@
 },
 {
 "lib_reference": "Cap",
-"library_path": "E:\\project\\AltiumDesigner\\ad2\\Altium\\Integrated_PCB\\Libraries\\Integrated_RF.SchLib",
+"library_path": "E:\\project\\AltiumDesigner\\Integrated-RF-Chain\\Altium\\Integrated_PCB\\Libraries\\Integrated_RF.SchLib",
 "x": 6400,
 "y": 6500,
 "rotation": 90,
@@ -181,7 +181,7 @@
 },
 {
 "lib_reference": "Header 2",
-"library_path": "E:\\project\\AltiumDesigner\\ad2\\Altium\\Integrated_PCB\\Libraries\\Integrated_RF.SchLib",
+"library_path": "E:\\project\\AltiumDesigner\\Integrated-RF-Chain\\Altium\\Integrated_PCB\\Libraries\\Integrated_RF.SchLib",
 "x": 7000,
 "y": 6700,
 "rotation": 0,
@@ -190,7 +190,7 @@
 },
 {
 "lib_reference": "Cap",
-"library_path": "E:\\project\\AltiumDesigner\\ad2\\Altium\\Integrated_PCB\\Libraries\\Integrated_RF.SchLib",
+"library_path": "E:\\project\\AltiumDesigner\\Integrated-RF-Chain\\Altium\\Integrated_PCB\\Libraries\\Integrated_RF.SchLib",
 "x": 10800,
 "y": 6500,
 "rotation": 90,
@@ -199,7 +199,7 @@
 },
 {
 "lib_reference": "Cap",
-"library_path": "E:\\project\\AltiumDesigner\\ad2\\Altium\\Integrated_PCB\\Libraries\\Integrated_RF.SchLib",
+"library_path": "E:\\project\\AltiumDesigner\\Integrated-RF-Chain\\Altium\\Integrated_PCB\\Libraries\\Integrated_RF.SchLib",
 "x": 11200,
 "y": 6500,
 "rotation": 90,
@@ -208,7 +208,7 @@
 },
 {
 "lib_reference": "Cap",
-"library_path": "E:\\project\\AltiumDesigner\\ad2\\Altium\\Integrated_PCB\\Libraries\\Integrated_RF.SchLib",
+"library_path": "E:\\project\\AltiumDesigner\\Integrated-RF-Chain\\Altium\\Integrated_PCB\\Libraries\\Integrated_RF.SchLib",
 "x": 11600,
 "y": 6500,
 "rotation": 90,
@@ -217,7 +217,7 @@
 },
 {
 "lib_reference": "Header 2",
-"library_path": "E:\\project\\AltiumDesigner\\ad2\\Altium\\Integrated_PCB\\Libraries\\Integrated_RF.SchLib",
+"library_path": "E:\\project\\AltiumDesigner\\Integrated-RF-Chain\\Altium\\Integrated_PCB\\Libraries\\Integrated_RF.SchLib",
 "x": 12200,
 "y": 6700,
 "rotation": 0,
@@ -226,7 +226,7 @@
 },
 {
 "lib_reference": "132134",
-"library_path": "E:\\project\\AltiumDesigner\\ad2\\Altium\\Integrated_PCB\\Libraries\\SMA_132134.SchLib",
+"library_path": "E:\\project\\AltiumDesigner\\Integrated-RF-Chain\\Altium\\Integrated_PCB\\Libraries\\SMA_132134.SchLib",
 "x": 1500,
 "y": 4000,
 "rotation": 0,
@@ -235,7 +235,7 @@
 },
 {
 "lib_reference": "132134",
-"library_path": "E:\\project\\AltiumDesigner\\ad2\\Altium\\Integrated_PCB\\Libraries\\SMA_132134.SchLib",
+"library_path": "E:\\project\\AltiumDesigner\\Integrated-RF-Chain\\Altium\\Integrated_PCB\\Libraries\\SMA_132134.SchLib",
 "x": 12500,
 "y": 4000,
 "rotation": 180,
@@ -244,7 +244,7 @@
 },
 {
 "lib_reference": "Header 10X2",
-"library_path": "E:\\project\\AltiumDesigner\\ad2\\Altium\\Integrated_PCB\\Libraries\\Integrated_RF.SchLib",
+"library_path": "E:\\project\\AltiumDesigner\\Integrated-RF-Chain\\Altium\\Integrated_PCB\\Libraries\\Integrated_RF.SchLib",
 "x": 17200,
 "y": 12600,
 "rotation": 0,
@@ -253,7 +253,7 @@
 },
 {
 "lib_reference": "Res2",
-"library_path": "E:\\project\\AltiumDesigner\\ad2\\Altium\\Integrated_PCB\\Libraries\\Integrated_RF.SchLib",
+"library_path": "E:\\project\\AltiumDesigner\\Integrated-RF-Chain\\Altium\\Integrated_PCB\\Libraries\\Integrated_RF.SchLib",
 "x": 14600,
 "y": 10000,
 "rotation": 90,
@@ -262,7 +262,7 @@
 },
 {
 "lib_reference": "Res2",
-"library_path": "E:\\project\\AltiumDesigner\\ad2\\Altium\\Integrated_PCB\\Libraries\\Integrated_RF.SchLib",
+"library_path": "E:\\project\\AltiumDesigner\\Integrated-RF-Chain\\Altium\\Integrated_PCB\\Libraries\\Integrated_RF.SchLib",
 "x": 15000,
 "y": 10000,
 "rotation": 90,
@@ -271,7 +271,7 @@
 },
 {
 "lib_reference": "Res2",
-"library_path": "E:\\project\\AltiumDesigner\\ad2\\Altium\\Integrated_PCB\\Libraries\\Integrated_RF.SchLib",
+"library_path": "E:\\project\\AltiumDesigner\\Integrated-RF-Chain\\Altium\\Integrated_PCB\\Libraries\\Integrated_RF.SchLib",
 "x": 15400,
 "y": 10000,
 "rotation": 90,
@@ -280,16 +280,7 @@
 },
 {
 "lib_reference": "Res2",
-"library_path": "E:\\project\\AltiumDesigner\\ad2\\Altium\\Integrated_PCB\\Libraries\\Integrated_RF.SchLib",
-"x": 15800,
-"y": 10000,
-"rotation": 90,
-"designator": "R5",
-"footprint": "RES 0603_1608"
-},
-{
-"lib_reference": "Res2",
-"library_path": "E:\\project\\AltiumDesigner\\ad2\\Altium\\Integrated_PCB\\Libraries\\Integrated_RF.SchLib",
+"library_path": "E:\\project\\AltiumDesigner\\Integrated-RF-Chain\\Altium\\Integrated_PCB\\Libraries\\Integrated_RF.SchLib",
 "x": 16200,
 "y": 10000,
 "rotation": 90,
@@ -297,26 +288,8 @@
 "footprint": "RES 0603_1608"
 },
 {
-"lib_reference": "Res2",
-"library_path": "E:\\project\\AltiumDesigner\\ad2\\Altium\\Integrated_PCB\\Libraries\\Integrated_RF.SchLib",
-"x": 16600,
-"y": 10000,
-"rotation": 90,
-"designator": "R6",
-"footprint": "RES 0603_1608"
-},
-{
-"lib_reference": "Res2",
-"library_path": "E:\\project\\AltiumDesigner\\ad2\\Altium\\Integrated_PCB\\Libraries\\Integrated_RF.SchLib",
-"x": 17000,
-"y": 10000,
-"rotation": 90,
-"designator": "R7",
-"footprint": "RES 0603_1608"
-},
-{
 "lib_reference": "132134",
-"library_path": "E:\\project\\AltiumDesigner\\ad2\\Altium\\Integrated_PCB\\Libraries\\SMA_132134.SchLib",
+"library_path": "E:\\project\\AltiumDesigner\\Integrated-RF-Chain\\Altium\\Integrated_PCB\\Libraries\\SMA_132134.SchLib",
 "x": 19800,
 "y": 10200,
 "rotation": 180,
@@ -325,7 +298,7 @@
 },
 {
 "lib_reference": "132134",
-"library_path": "E:\\project\\AltiumDesigner\\ad2\\Altium\\Integrated_PCB\\Libraries\\SMA_132134.SchLib",
+"library_path": "E:\\project\\AltiumDesigner\\Integrated-RF-Chain\\Altium\\Integrated_PCB\\Libraries\\SMA_132134.SchLib",
 "x": 19800,
 "y": 8800,
 "rotation": 180,
@@ -334,7 +307,7 @@
 },
 {
 "lib_reference": "SOLDER_WIRE_2",
-"library_path": "E:\\project\\AltiumDesigner\\ad2\\Altium\\Integrated_PCB\\Libraries\\Integrated_RF.SchLib",
+"library_path": "E:\\project\\AltiumDesigner\\Integrated-RF-Chain\\Altium\\Integrated_PCB\\Libraries\\Integrated_RF.SchLib",
 "x": 14600,
 "y": 7200,
 "rotation": 0,
@@ -343,16 +316,16 @@
 },
 {
 "lib_reference": "Res2",
-"library_path": "E:\\project\\AltiumDesigner\\ad2\\Altium\\Integrated_PCB\\Libraries\\Integrated_RF.SchLib",
+"library_path": "E:\\project\\AltiumDesigner\\Integrated-RF-Chain\\Altium\\Integrated_PCB\\Libraries\\Integrated_RF.SchLib",
 "x": 15400,
 "y": 7100,
 "rotation": 0,
-"designator": "R10",
+"designator": "R5",
 "footprint": "RES 0603_1608"
 },
 {
 "lib_reference": "Cap",
-"library_path": "E:\\project\\AltiumDesigner\\ad2\\Altium\\Integrated_PCB\\Libraries\\Integrated_RF.SchLib",
+"library_path": "E:\\project\\AltiumDesigner\\Integrated-RF-Chain\\Altium\\Integrated_PCB\\Libraries\\Integrated_RF.SchLib",
 "x": 15100,
 "y": 6400,
 "rotation": 90,
@@ -361,7 +334,7 @@
 },
 {
 "lib_reference": "Cap",
-"library_path": "E:\\project\\AltiumDesigner\\ad2\\Altium\\Integrated_PCB\\Libraries\\Integrated_RF.SchLib",
+"library_path": "E:\\project\\AltiumDesigner\\Integrated-RF-Chain\\Altium\\Integrated_PCB\\Libraries\\Integrated_RF.SchLib",
 "x": 16200,
 "y": 6400,
 "rotation": 90,
@@ -370,7 +343,7 @@
 },
 {
 "lib_reference": "Cap",
-"library_path": "E:\\project\\AltiumDesigner\\ad2\\Altium\\Integrated_PCB\\Libraries\\Integrated_RF.SchLib",
+"library_path": "E:\\project\\AltiumDesigner\\Integrated-RF-Chain\\Altium\\Integrated_PCB\\Libraries\\Integrated_RF.SchLib",
 "x": 16700,
 "y": 6400,
 "rotation": 90,
@@ -378,17 +351,8 @@
 "footprint": "1608[0603]"
 },
 {
-"lib_reference": "TestPoint",
-"library_path": "E:\\project\\AltiumDesigner\\ad2\\Altium\\Integrated_PCB\\Libraries\\Integrated_RF.SchLib",
-"x": 17300,
-"y": 7400,
-"rotation": 0,
-"designator": "TP1",
-"footprint": "TP_SMD_D1.5_NoPaste"
-},
-{
 "lib_reference": "SOLDER_WIRE_2",
-"library_path": "E:\\project\\AltiumDesigner\\ad2\\Altium\\Integrated_PCB\\Libraries\\Integrated_RF.SchLib",
+"library_path": "E:\\project\\AltiumDesigner\\Integrated-RF-Chain\\Altium\\Integrated_PCB\\Libraries\\Integrated_RF.SchLib",
 "x": 14600,
 "y": 4600,
 "rotation": 0,
@@ -397,16 +361,16 @@
 },
 {
 "lib_reference": "Res2",
-"library_path": "E:\\project\\AltiumDesigner\\ad2\\Altium\\Integrated_PCB\\Libraries\\Integrated_RF.SchLib",
+"library_path": "E:\\project\\AltiumDesigner\\Integrated-RF-Chain\\Altium\\Integrated_PCB\\Libraries\\Integrated_RF.SchLib",
 "x": 15400,
 "y": 4500,
 "rotation": 0,
-"designator": "R11",
+"designator": "R6",
 "footprint": "RES 0603_1608"
 },
 {
 "lib_reference": "Cap",
-"library_path": "E:\\project\\AltiumDesigner\\ad2\\Altium\\Integrated_PCB\\Libraries\\Integrated_RF.SchLib",
+"library_path": "E:\\project\\AltiumDesigner\\Integrated-RF-Chain\\Altium\\Integrated_PCB\\Libraries\\Integrated_RF.SchLib",
 "x": 15100,
 "y": 3800,
 "rotation": 90,
@@ -415,7 +379,7 @@
 },
 {
 "lib_reference": "Cap",
-"library_path": "E:\\project\\AltiumDesigner\\ad2\\Altium\\Integrated_PCB\\Libraries\\Integrated_RF.SchLib",
+"library_path": "E:\\project\\AltiumDesigner\\Integrated-RF-Chain\\Altium\\Integrated_PCB\\Libraries\\Integrated_RF.SchLib",
 "x": 16200,
 "y": 3800,
 "rotation": 90,
@@ -424,29 +388,11 @@
 },
 {
 "lib_reference": "Cap",
-"library_path": "E:\\project\\AltiumDesigner\\ad2\\Altium\\Integrated_PCB\\Libraries\\Integrated_RF.SchLib",
+"library_path": "E:\\project\\AltiumDesigner\\Integrated-RF-Chain\\Altium\\Integrated_PCB\\Libraries\\Integrated_RF.SchLib",
 "x": 16700,
 "y": 3800,
 "rotation": 90,
 "designator": "C14",
 "footprint": "1608[0603]"
-},
-{
-"lib_reference": "TestPoint",
-"library_path": "E:\\project\\AltiumDesigner\\ad2\\Altium\\Integrated_PCB\\Libraries\\Integrated_RF.SchLib",
-"x": 17300,
-"y": 4800,
-"rotation": 0,
-"designator": "TP2",
-"footprint": "TP_SMD_D1.5_NoPaste"
-},
-{
-"lib_reference": "TestPoint",
-"library_path": "E:\\project\\AltiumDesigner\\ad2\\Altium\\Integrated_PCB\\Libraries\\Integrated_RF.SchLib",
-"x": 18500,
-"y": 7400,
-"rotation": 0,
-"designator": "TP3",
-"footprint": "TP_SMD_D1.5_NoPaste"
 }
 ]

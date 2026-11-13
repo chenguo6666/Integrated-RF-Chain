@@ -1,0 +1,534 @@
+{
+ "tool": "proj_get_nets",
+ "error": false,
+ "result": {
+  "pins": [
+   {
+    "component": "C1",
+    "pin": "1",
+    "pin_name": "1",
+    "net": "VCC_PS"
+   },
+   {
+    "component": "C1",
+    "pin": "2",
+    "pin_name": "2",
+    "net": "GND"
+   },
+   {
+    "component": "C2",
+    "pin": "1",
+    "pin_name": "1",
+    "net": "GND"
+   },
+   {
+    "component": "C2",
+    "pin": "2",
+    "pin_name": "2",
+    "net": "VEE_PS"
+   },
+   {
+    "component": "C3",
+    "pin": "1",
+    "pin_name": "1",
+    "net": "VCC_PS"
+   },
+   {
+    "component": "C3",
+    "pin": "2",
+    "pin_name": "2",
+    "net": "GND"
+   },
+   {
+    "component": "C4",
+    "pin": "1",
+    "pin_name": "1",
+    "net": "VEE_PS"
+   },
+   {
+    "component": "C4",
+    "pin": "2",
+    "pin_name": "2",
+    "net": "GND"
+   },
+   {
+    "component": "C7",
+    "pin": "1",
+    "pin_name": "1",
+    "net": "P3V3_IN"
+   },
+   {
+    "component": "C7",
+    "pin": "2",
+    "pin_name": "2",
+    "net": "GND"
+   },
+   {
+    "component": "C8",
+    "pin": "1",
+    "pin_name": "1",
+    "net": "N5V_IN"
+   },
+   {
+    "component": "C8",
+    "pin": "2",
+    "pin_name": "2",
+    "net": "GND"
+   },
+   {
+    "component": "J1",
+    "pin": "1",
+    "pin_name": "1",
+    "net": "RF_OUT"
+   },
+   {
+    "component": "J1",
+    "pin": "2",
+    "pin_name": "GND",
+    "net": "GND"
+   },
+   {
+    "component": "J2",
+    "pin": "1",
+    "pin_name": "1",
+    "net": "RF_IN"
+   },
+   {
+    "component": "J2",
+    "pin": "2",
+    "pin_name": "GND",
+    "net": "GND"
+   },
+   {
+    "component": "J5",
+    "pin": "1",
+    "pin_name": "1",
+    "net": "GND"
+   },
+   {
+    "component": "J5",
+    "pin": "2",
+    "pin_name": "2",
+    "net": "GND"
+   },
+   {
+    "component": "J5",
+    "pin": "3",
+    "pin_name": "3",
+    "net": "NetJ5_3"
+   },
+   {
+    "component": "J5",
+    "pin": "4",
+    "pin_name": "4",
+    "net": "NetJ5_4"
+   },
+   {
+    "component": "J5",
+    "pin": "5",
+    "pin_name": "5",
+    "net": "GND"
+   },
+   {
+    "component": "J5",
+    "pin": "6",
+    "pin_name": "6",
+    "net": "GND"
+   },
+   {
+    "component": "J5",
+    "pin": "7",
+    "pin_name": "7",
+    "net": "VCC_PS"
+   },
+   {
+    "component": "J5",
+    "pin": "8",
+    "pin_name": "8",
+    "net": "NetJ5_8"
+   },
+   {
+    "component": "J5",
+    "pin": "9",
+    "pin_name": "9",
+    "net": "GND"
+   },
+   {
+    "component": "J5",
+    "pin": "10",
+    "pin_name": "10",
+    "net": "GND"
+   },
+   {
+    "component": "J5",
+    "pin": "11",
+    "pin_name": "11",
+    "net": "SER_OUT"
+   },
+   {
+    "component": "J5",
+    "pin": "12",
+    "pin_name": "12",
+    "net": "NetJ5_12"
+   },
+   {
+    "component": "J5",
+    "pin": "13",
+    "pin_name": "13",
+    "net": "GND"
+   },
+   {
+    "component": "J5",
+    "pin": "14",
+    "pin_name": "14",
+    "net": "GND"
+   },
+   {
+    "component": "J5",
+    "pin": "15",
+    "pin_name": "15",
+    "net": "NetJ5_15"
+   },
+   {
+    "component": "J5",
+    "pin": "16",
+    "pin_name": "16",
+    "net": "NetJ5_16"
+   },
+   {
+    "component": "J5",
+    "pin": "17",
+    "pin_name": "17",
+    "net": "GND"
+   },
+   {
+    "component": "J5",
+    "pin": "18",
+    "pin_name": "18",
+    "net": "GND"
+   },
+   {
+    "component": "J5",
+    "pin": "19",
+    "pin_name": "19",
+    "net": "VEE_PS"
+   },
+   {
+    "component": "J5",
+    "pin": "20",
+    "pin_name": "20",
+    "net": "NetJ5_20"
+   },
+   {
+    "component": "J6",
+    "pin": "1",
+    "pin_name": "IN",
+    "net": "P3V3_IN"
+   },
+   {
+    "component": "J6",
+    "pin": "2",
+    "pin_name": "GND",
+    "net": "GND"
+   },
+   {
+    "component": "J7",
+    "pin": "1",
+    "pin_name": "1",
+    "net": "GND"
+   },
+   {
+    "component": "J7",
+    "pin": "2",
+    "pin_name": "2",
+    "net": "GND"
+   },
+   {
+    "component": "J7",
+    "pin": "3",
+    "pin_name": "3",
+    "net": "GND"
+   },
+   {
+    "component": "J7",
+    "pin": "4",
+    "pin_name": "4",
+    "net": "GND"
+   },
+   {
+    "component": "J7",
+    "pin": "5",
+    "pin_name": "5",
+    "net": "D5_IN"
+   },
+   {
+    "component": "J8",
+    "pin": "1",
+    "pin_name": "1",
+    "net": "GND"
+   },
+   {
+    "component": "J8",
+    "pin": "2",
+    "pin_name": "2",
+    "net": "GND"
+   },
+   {
+    "component": "J8",
+    "pin": "3",
+    "pin_name": "3",
+    "net": "GND"
+   },
+   {
+    "component": "J8",
+    "pin": "4",
+    "pin_name": "4",
+    "net": "GND"
+   },
+   {
+    "component": "J8",
+    "pin": "5",
+    "pin_name": "5",
+    "net": "D6_IN"
+   },
+   {
+    "component": "J9",
+    "pin": "1",
+    "pin_name": "IN",
+    "net": "N5V_IN"
+   },
+   {
+    "component": "J9",
+    "pin": "2",
+    "pin_name": "GND",
+    "net": "GND"
+   },
+   {
+    "component": "R1",
+    "pin": "1",
+    "pin_name": "1",
+    "net": "D5"
+   },
+   {
+    "component": "R1",
+    "pin": "2",
+    "pin_name": "2",
+    "net": "GND"
+   },
+   {
+    "component": "R2",
+    "pin": "1",
+    "pin_name": "1",
+    "net": "D6"
+   },
+   {
+    "component": "R2",
+    "pin": "2",
+    "pin_name": "2",
+    "net": "GND"
+   },
+   {
+    "component": "R3",
+    "pin": "1",
+    "pin_name": "1",
+    "net": "D5_IN"
+   },
+   {
+    "component": "R3",
+    "pin": "2",
+    "pin_name": "2",
+    "net": "D5"
+   },
+   {
+    "component": "R4",
+    "pin": "1",
+    "pin_name": "1",
+    "net": "D6_IN"
+   },
+   {
+    "component": "R4",
+    "pin": "2",
+    "pin_name": "2",
+    "net": "D6"
+   },
+   {
+    "component": "R5",
+    "pin": "1",
+    "pin_name": "1",
+    "net": "P3V3_IN"
+   },
+   {
+    "component": "R5",
+    "pin": "2",
+    "pin_name": "2",
+    "net": "VCC_PS"
+   },
+   {
+    "component": "R6",
+    "pin": "1",
+    "pin_name": "1",
+    "net": "N5V_IN"
+   },
+   {
+    "component": "R6",
+    "pin": "2",
+    "pin_name": "2",
+    "net": "VEE_PS"
+   },
+   {
+    "component": "U2",
+    "pin": "1",
+    "pin_name": "VEE",
+    "net": "VEE_PS"
+   },
+   {
+    "component": "U2",
+    "pin": "2",
+    "pin_name": "P/S",
+    "net": "GND"
+   },
+   {
+    "component": "U2",
+    "pin": "3",
+    "pin_name": "GND_1",
+    "net": "GND"
+   },
+   {
+    "component": "U2",
+    "pin": "4",
+    "pin_name": "GND_2",
+    "net": "GND"
+   },
+   {
+    "component": "U2",
+    "pin": "5",
+    "pin_name": "RF_IN",
+    "net": "RF_IN"
+   },
+   {
+    "component": "U2",
+    "pin": "6",
+    "pin_name": "GND_3",
+    "net": "GND"
+   },
+   {
+    "component": "U2",
+    "pin": "7",
+    "pin_name": "GND_4",
+    "net": "GND"
+   },
+   {
+    "component": "U2",
+    "pin": "8",
+    "pin_name": "GND_5",
+    "net": "GND"
+   },
+   {
+    "component": "U2",
+    "pin": "9",
+    "pin_name": "GND_6",
+    "net": "GND"
+   },
+   {
+    "component": "U2",
+    "pin": "10",
+    "pin_name": "GND_7",
+    "net": "GND"
+   },
+   {
+    "component": "U2",
+    "pin": "11",
+    "pin_name": "GND_8",
+    "net": "GND"
+   },
+   {
+    "component": "U2",
+    "pin": "12",
+    "pin_name": "GND_9",
+    "net": "GND"
+   },
+   {
+    "component": "U2",
+    "pin": "13",
+    "pin_name": "GND_10",
+    "net": "GND"
+   },
+   {
+    "component": "U2",
+    "pin": "14",
+    "pin_name": "RF_OUT",
+    "net": "RF_OUT"
+   },
+   {
+    "component": "U2",
+    "pin": "15",
+    "pin_name": "GND_11",
+    "net": "GND"
+   },
+   {
+    "component": "U2",
+    "pin": "16",
+    "pin_name": "GND_12",
+    "net": "GND"
+   },
+   {
+    "component": "U2",
+    "pin": "17",
+    "pin_name": "SER_OUT",
+    "net": "SER_OUT"
+   },
+   {
+    "component": "U2",
+    "pin": "18",
+    "pin_name": "VCC",
+    "net": "VCC_PS"
+   },
+   {
+    "component": "U2",
+    "pin": "19",
+    "pin_name": "D6",
+    "net": "D6"
+   },
+   {
+    "component": "U2",
+    "pin": "20",
+    "pin_name": "D5",
+    "net": "D5"
+   },
+   {
+    "component": "U2",
+    "pin": "21",
+    "pin_name": "D4",
+    "net": "GND"
+   },
+   {
+    "component": "U2",
+    "pin": "22",
+    "pin_name": "D3_OR_LE",
+    "net": "GND"
+   },
+   {
+    "component": "U2",
+    "pin": "23",
+    "pin_name": "D2_OR_CLK",
+    "net": "GND"
+   },
+   {
+    "component": "U2",
+    "pin": "24",
+    "pin_name": "D1_OR_SER_IN",
+    "net": "GND"
+   },
+   {
+    "component": "U2",
+    "pin": "25",
+    "pin_name": "EP",
+    "net": "GND"
+   }
+  ],
+  "count": 87,
+  "limit": 2000,
+  "limit_hit": false,
+  "skipped_nil": 0
+ }
+}

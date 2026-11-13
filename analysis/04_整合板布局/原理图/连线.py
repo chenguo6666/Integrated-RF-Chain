@@ -3,7 +3,8 @@
 按 放置参数.json 与符号引脚数据生成原理图连线：
 - 射频网络：引脚之间直连导线（同一水平线）；
 - GND：引脚向外引 100~200 mil 短线，接 GND 电源符号；
-- 其他网络：引脚向外引 200 mil 短线，端点放网络标签。
+- 其他网络：引脚向外引 200 mil 短线，端点放网络标签；
+- 无网络的引脚：不连线，端点放 No ERC 标记。
 引脚端点 = 根部 + 长度×方向（已用 AD 读回的 198 个端点核对）。
 输出 连线参数.json：wires / power / labels，以及 计算端点.json 供核对。
 """
@@ -55,7 +56,7 @@ for p in PL:
             ox, oy = -ox, -oy
         ends[(p["designator"], pin)] = (p["x"] + ex, p["y"] + ey, ox, oy, p["lib_reference"])
 
-wires, power, labels = [], [], []
+wires, power, labels, noerc = [], [], [], []
 done = set()
 # 射频网络：两端直连（同一 y）
 for net in RF:
@@ -77,6 +78,9 @@ for ref, pm in NET["pins"].items():
         if k in done:
             continue
         x, y, ox, oy, sym = ends[k]
+        if not net:
+            # 悬空引脚（11.12 版移相器 J7 排针上原 D1–D4/MODE 等 7 脚）：不连线，端点放 No ERC
+            noerc.append(dict(x=x, y=y)); continue
         if sym == "132134" and net == "GND":
             # 与滤波器板相同：从内侧端点竖直外引 500，再横向外引 200
             cx = next(p["x"] for p in PL if p["designator"] == ref); cy = next(p["y"] for p in PL if p["designator"] == ref)
@@ -93,10 +97,10 @@ for ref, pm in NET["pins"].items():
         else:
             labels.append(dict(text=net, x=x2, y=y2, ori=(1 if oy != 0 else 0)))
 
-json.dump(dict(wires=wires, power=power, labels=labels), io.open(os.path.join(HERE, "连线参数.json"), "w", encoding="utf-8"),
+json.dump(dict(wires=wires, power=power, labels=labels, noerc=noerc), io.open(os.path.join(HERE, "连线参数.json"), "w", encoding="utf-8"),
           ensure_ascii=False, indent=0)
 json.dump({f"{r}.{p}": v[:2] for (r, p), v in ends.items()}, io.open(os.path.join(HERE, "计算端点.json"), "w", encoding="utf-8"), indent=0)
-print("导线", len(wires), "GND 符号", len(power), "标签", len(labels))
+print("导线", len(wires), "GND 符号", len(power), "标签", len(labels), "No ERC", len(noerc))
 # 端点重合检查：两个不同网络的连接点不能落在同一坐标
 pt = {}
 for w in wires:

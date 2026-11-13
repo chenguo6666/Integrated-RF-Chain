@@ -1,6 +1,7 @@
 # -*- coding: utf-8 -*-
 """
 由三块源板的焊盘网络（AD 读回）生成整合板的元件表与引脚网络表。
+2026-11-13：移相器换成 11.12 新版（源数据在 源板读回_移相器11.12/）。
 输出：整合网表.json  {parts: {ref: {...}}, pins: {ref: {pin: net}}, nets: {net: [ref.pin]}}
 位号、网名映射与 布局预览.py 一致。
 """
@@ -8,10 +9,11 @@ import json, io, os, sys
 sys.stdout.reconfigure(encoding="utf-8")
 HERE = os.path.dirname(os.path.abspath(__file__))
 SRC = os.path.join(HERE, "源板读回_同门AD读回")
+SRCDIR = {"filter": SRC, "amp": SRC, "phase": os.path.join(HERE, "源板读回_移相器11.12")}
 
 
 def L(name):
-    d = json.load(io.open(os.path.join(SRC, name), encoding="utf-8"))
+    d = json.load(io.open(os.path.join(SRCDIR[name.split("_")[0]], name), encoding="utf-8"))
     r = d.get("result", d)
     return r.get("objects", r) if isinstance(r, dict) else r
 
@@ -21,8 +23,7 @@ REFMAP = {
     "lna": {"U1": "U3", "C3": "C1", "C6": "C2", "C9": "C3", "C12": "C4", "C15": "C5", "C18": "C6", "P1": "J8", "P2": "J9"},
     "pa": {"U1": "U5", "C3": "C7", "C6": "C8", "C9": "C9", "C12": "C10", "C15": "C11", "C18": "C12", "P1": "J10", "P2": "J11"},
     "phase": {"U2": "U4", "C1": "C13", "C2": "C14", "C3": "C15", "C4": "C16", "C7": "C17", "C8": "C18",
-              "R1": "R1", "R2": "R2", "R3": "R3", "R4": "R4", "R5": "R5", "R6": "R6", "R7": "R7",
-              "R10": "R10", "R11": "R11", "TP1": "TP1", "TP2": "TP2", "TP3": "TP3",
+              "R1": "R1", "R2": "R2", "R3": "R3", "R4": "R4", "R5": "R5", "R6": "R6",
               "J5": "J7", "J6": "J12", "J9": "J13", "J7": "J14", "J8": "J15"},
 }
 SRCFILE = {"filter": "filter", "lna": "amp", "pa": "amp", "phase": "phase"}
@@ -32,8 +33,7 @@ NETMAP = {
     "pa": {"RFIN": "PHASE_TO_PA", "RFOUT": "ISO2_SEND", "VD": "PA_VD", "VG": "PA_VG", "GND": "GND"},
     "phase": {"RF_IN": "ISO1_RETURN", "RF_OUT": "PHASE_TO_PA", "GND": "GND",
               "VCC_PS": "PS_VCC", "VEE_PS": "PS_VEE", "P3V3_IN": "PS_P3V3_IN", "N5V_IN": "PS_N5V_IN",
-              "D1_SERIN": "PS_D1_SERIN", "D2_CLK": "PS_D2_CLK", "D3_LE": "PS_D3_LE", "D4": "PS_D4",
-              "D5": "PS_D5", "D6": "PS_D6", "MODE_PS": "PS_MODE_PS", "SER_OUT": "PS_SER_OUT"},
+              "D5": "PS_D5", "D6": "PS_D6", "D5_IN": "PS_D5_IN", "D6_IN": "PS_D6_IN", "SER_OUT": "PS_SER_OUT"},
 }
 LIB = "Libraries/"
 # 符号、封装、值（值以源板/华秋 BOM 为准）
@@ -52,9 +52,10 @@ for r, v, fp in (("C1", "10nF", "CAP0402_EVB"), ("C2", "1uF", "CAP0603_EVB"), ("
                  ("C15", "1uF", "CAP 0603_1608"), ("C16", "1uF", "CAP 0603_1608"),
                  ("C17", "1uF", "CAP 0603_1608"), ("C18", "1uF", "CAP 0603_1608")):
     PARTINFO[r] = ("Cap", "Integrated_RF.SchLib", fp, v)
-for r in ("R1", "R2", "R3", "R4", "R5", "R6", "R7"):
+# 新版移相器：R1/R2 为 D5/D6 的 10 kΩ 下拉；R3/R4 为 SMA 输入到 D5/D6 的 0 Ω；R5/R6 为 +3.3 V/−5 V 输入的 0 Ω
+for r in ("R1", "R2"):
     PARTINFO[r] = ("Res2", "Integrated_RF.SchLib", "RES 0603_1608", "10k")
-for r in ("R10", "R11"):
+for r in ("R3", "R4", "R5", "R6"):
     PARTINFO[r] = ("Res2", "Integrated_RF.SchLib", "RES 0603_1608", "0R")
 for r in ("J1", "J2", "J3", "J4", "J5", "J6", "J14", "J15"):
     PARTINFO[r] = ("132134", "SMA_132134.SchLib", "SMA-TH_132134_PAD1.9", "Amphenol 132134")
@@ -63,8 +64,6 @@ for r, v in (("J8", "LNA_VD"), ("J9", "LNA_VG"), ("J10", "PA_VD"), ("J11", "PA_V
 PARTINFO["J7"] = ("Header 10X2", "Integrated_RF.SchLib", "HDR2X10", "PHASE_CTRL")
 PARTINFO["J12"] = ("SOLDER_WIRE_2", "Integrated_RF.SchLib", "SOLDER_IN_2P254_H100_D200", "+3.3V_IN")
 PARTINFO["J13"] = ("SOLDER_WIRE_2", "Integrated_RF.SchLib", "SOLDER_IN_2P254_H100_D200", "-5V_IN")
-for r, v in (("TP1", "TP_VCC"), ("TP2", "TP_VEE"), ("TP3", "TP_GND")):
-    PARTINFO[r] = ("TestPoint", "Integrated_RF.SchLib", "TP_SMD_D1.5_NoPaste", v)
 
 pins = {}
 for b, rm in REFMAP.items():

@@ -1,0 +1,41 @@
+{
+ "tool": "pcb_get_polygons",
+ "error": false,
+ "result": {
+  "polygons": [
+   {
+    "index": 0,
+    "name": "Bottom Layer-GND",
+    "net": "GND",
+    "layer": "BottomLayer",
+    "hatch_style": "Solid",
+    "pour_over": true,
+    "area_sqmils": 1916389,
+    "area_mm2": 1236.37816716256,
+    "bbox_mm2": 1236.37816716256,
+    "poured": true,
+    "copper_pieces": 1,
+    "copper_area_mm2": 1083.02787064078,
+    "copper_area_exact": true,
+    "vertex_count": 4
+   },
+   {
+    "index": 1,
+    "name": "Top Layer-GND",
+    "net": "GND",
+    "layer": "TopLayer",
+    "hatch_style": "Solid",
+    "pour_over": true,
+    "area_sqmils": 1916389,
+    "area_mm2": 1236.37816716256,
+    "bbox_mm2": 1236.37816716256,
+    "poured": true,
+    "copper_pieces": 1,
+    "copper_area_mm2": 830.218775406547,
+    "copper_area_exact": true,
+    "vertex_count": 4
+   }
+  ],
+  "count": 2
+ }
+}

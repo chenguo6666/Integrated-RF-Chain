@@ -1,12 +1,13 @@
 # -*- coding: utf-8 -*-
 """
 核对整合板与三块源板的一致性：源板块内的焊盘、走线、过孔、铜区按块变换后，在整合板读回中逐一找对应（容差 0.01 mil）。
-输入：源板读回_同门AD读回/（源板）、读回/PCB_*.json（整合板，AD 读回）、布局几何.json（块变换）。
+输入：源板读回_同门AD读回/（滤波器、QPA 源板）、源板读回_移相器11.12/（移相器 11.12 版）、读回/PCB_*.json（整合板，AD 读回）、布局几何.json（块变换）。
 """
 import json, io, os, sys, math
 sys.stdout.reconfigure(encoding="utf-8")
 HERE = os.path.dirname(os.path.abspath(__file__))
 SRC = os.path.join(HERE, "源板读回_同门AD读回")
+SRCDIR = {"filter": SRC, "amp": SRC, "phase": os.path.join(HERE, "源板读回_移相器11.12")}
 RB = os.path.join(HERE, "读回")
 G = json.load(io.open(os.path.join(HERE, "布局几何.json"), encoding="utf-8"))
 MIL = 0.0254
@@ -35,8 +36,7 @@ REFMAP = {
     "lna": {"U1": "U3", "C3": "C1", "C6": "C2", "C9": "C3", "C12": "C4", "C15": "C5", "C18": "C6", "P1": "J8", "P2": "J9"},
     "pa": {"U1": "U5", "C3": "C7", "C6": "C8", "C9": "C9", "C12": "C10", "C15": "C11", "C18": "C12", "P1": "J10", "P2": "J11"},
     "phase": {"U2": "U4", "C1": "C13", "C2": "C14", "C3": "C15", "C4": "C16", "C7": "C17", "C8": "C18",
-              "R1": "R1", "R2": "R2", "R3": "R3", "R4": "R4", "R5": "R5", "R6": "R6", "R7": "R7",
-              "R10": "R10", "R11": "R11", "TP1": "TP1", "TP2": "TP2", "TP3": "TP3",
+              "R1": "R1", "R2": "R2", "R3": "R3", "R4": "R4", "R5": "R5", "R6": "R6",
               "J5": "J7", "J6": "J12", "J9": "J13", "J7": "J14", "J8": "J15"},
 }
 SMA_SWAP = {("phase", "J7"), ("phase", "J8")}   # 移相器板 D5/D6 SMA：焊盘换成 PAD1.9 版本（中心焊盘尺寸不同，位置相同）
@@ -46,7 +46,7 @@ res = {}
 pp = {(p["Component"], p["Name"]): p for p in pcb_pads}
 bad = []; n = 0
 for b, rm in REFMAP.items():
-    for p in L(os.path.join(SRC, SRCF[b] + "_geom_pads.json")):
+    for p in L(os.path.join(SRCDIR[SRCF[b]], SRCF[b] + "_geom_pads.json")):
         if p["Component"] not in rm:
             continue
         n += 1

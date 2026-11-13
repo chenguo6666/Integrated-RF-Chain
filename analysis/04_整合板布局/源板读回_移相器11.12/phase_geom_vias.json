@@ -1,0 +1,3119 @@
+{
+ "tool": "obj_query",
+ "error": false,
+ "result": {
+  "objects": [
+   {
+    "X": "8208.6614",
+    "Y": "1948.8189",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8208.6614",
+    "Y": "1889.7638",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8149.6063",
+    "Y": "1889.7638",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8208.6614",
+    "Y": "1830.7086",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8149.6063",
+    "Y": "1830.7086",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8267.7165",
+    "Y": "1771.6535",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8208.6614",
+    "Y": "1771.6535",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8149.6063",
+    "Y": "1771.6535",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8326.7716",
+    "Y": "1712.5984",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8267.7165",
+    "Y": "1712.5984",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8149.6063",
+    "Y": "1712.5984",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8090.5512",
+    "Y": "1712.5984",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8326.7716",
+    "Y": "1653.5433",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8326.7716",
+    "Y": "1771.6535",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8257.874",
+    "Y": "1830.7086",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8064.8031",
+    "Y": "1867.6772",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8106",
+    "Y": "1783.9764",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8295",
+    "Y": "1783.9764",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8444.8819",
+    "Y": "1951.7716",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8388.7795",
+    "Y": "1954.7244",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8031.496",
+    "Y": "1963.5827",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8335.6299",
+    "Y": "1883.8583",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8740.1575",
+    "Y": "2362.2047",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8681.1023",
+    "Y": "2362.2047",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "7795.2756",
+    "Y": "2362.2047",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "7736.2204",
+    "Y": "2362.2047",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8740.1575",
+    "Y": "2066.9291",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8976.3779",
+    "Y": "2007.874",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8917.3228",
+    "Y": "2007.874",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8858.2677",
+    "Y": "2007.874",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8799.2126",
+    "Y": "2007.874",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8562.9921",
+    "Y": "2007.874",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "7618.1102",
+    "Y": "2007.874",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "7559.0551",
+    "Y": "2007.874",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "7500",
+    "Y": "2007.874",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8976.3779",
+    "Y": "1948.8189",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8917.3228",
+    "Y": "1948.8189",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8562.9921",
+    "Y": "1948.8189",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "7913.3858",
+    "Y": "1948.8189",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "7559.0551",
+    "Y": "1948.8189",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "7500",
+    "Y": "1948.8189",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8976.3779",
+    "Y": "1889.7638",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "7500",
+    "Y": "1889.7638",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8976.3779",
+    "Y": "1830.7086",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8681.1023",
+    "Y": "1830.7086",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "7500",
+    "Y": "1830.7086",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8681.1023",
+    "Y": "1771.6535",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8681.1023",
+    "Y": "1712.5984",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8208.6614",
+    "Y": "1712.5984",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8799.2126",
+    "Y": "1653.5433",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8681.1023",
+    "Y": "1653.5433",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8267.7165",
+    "Y": "1653.5433",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8208.6614",
+    "Y": "1653.5433",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8149.6063",
+    "Y": "1653.5433",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8090.5512",
+    "Y": "1653.5433",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8917.3228",
+    "Y": "1594.4882",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8858.2677",
+    "Y": "1594.4882",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8090.5512",
+    "Y": "1594.4882",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8858.2677",
+    "Y": "1535.4331",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8622.0472",
+    "Y": "1535.4331",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8562.9921",
+    "Y": "1535.4331",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8503.937",
+    "Y": "1535.4331",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8444.8819",
+    "Y": "1535.4331",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8385.8267",
+    "Y": "1535.4331",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8326.7716",
+    "Y": "1535.4331",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8267.7165",
+    "Y": "1535.4331",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8208.6614",
+    "Y": "1535.4331",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8149.6063",
+    "Y": "1535.4331",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8090.5512",
+    "Y": "1535.4331",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8031.496",
+    "Y": "1535.4331",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "7972.4409",
+    "Y": "1535.4331",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "7913.3858",
+    "Y": "1535.4331",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "7854.3307",
+    "Y": "1535.4331",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8799.2126",
+    "Y": "1476.3779",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8562.9921",
+    "Y": "1476.3779",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8503.937",
+    "Y": "1476.3779",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8267.7165",
+    "Y": "1476.3779",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8208.6614",
+    "Y": "1476.3779",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8149.6063",
+    "Y": "1476.3779",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8799.2126",
+    "Y": "1417.3228",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8740.1575",
+    "Y": "1417.3228",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8681.1023",
+    "Y": "1417.3228",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8799.2126",
+    "Y": "1358.2677",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8740.1575",
+    "Y": "1358.2677",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8681.1023",
+    "Y": "1358.2677",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8799.2126",
+    "Y": "1299.2126",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8740.1575",
+    "Y": "1299.2126",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8681.1023",
+    "Y": "1299.2126",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8799.2126",
+    "Y": "1240.1575",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8740.1575",
+    "Y": "1240.1575",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8681.1023",
+    "Y": "1240.1575",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8324.7441",
+    "Y": "2264.2362",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8155.2559",
+    "Y": "2264.2362",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8720.1417",
+    "Y": "2285.8268",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "7759.8582",
+    "Y": "2285.8268",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8720.1417",
+    "Y": "2114.1732",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "7759.8582",
+    "Y": "2114.1732",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8315.7874",
+    "Y": "2285.8268",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8698.3149",
+    "Y": "2285.8268",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8676.4921",
+    "Y": "2285.8268",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8654.6653",
+    "Y": "2285.8268",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8632.8386",
+    "Y": "2285.8268",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8611.0118",
+    "Y": "2285.8268",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8589.189",
+    "Y": "2285.8268",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8567.3622",
+    "Y": "2285.8268",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8545.5354",
+    "Y": "2285.8268",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8523.7086",
+    "Y": "2285.8268",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8501.8858",
+    "Y": "2285.8268",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8480.059",
+    "Y": "2285.8268",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8458.2323",
+    "Y": "2285.8268",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8436.4055",
+    "Y": "2285.8268",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8414.5827",
+    "Y": "2285.8268",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8065.4173",
+    "Y": "2285.8268",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8043.5945",
+    "Y": "2285.8268",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8021.7677",
+    "Y": "2285.8268",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "7999.9409",
+    "Y": "2285.8268",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "7978.1141",
+    "Y": "2285.8268",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "7956.2913",
+    "Y": "2285.8268",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "7934.4645",
+    "Y": "2285.8268",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "7912.6378",
+    "Y": "2285.8268",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "7890.811",
+    "Y": "2285.8268",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "7868.9842",
+    "Y": "2285.8268",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "7847.1614",
+    "Y": "2285.8268",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "7825.3346",
+    "Y": "2285.8268",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "7803.5078",
+    "Y": "2285.8268",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "7781.685",
+    "Y": "2285.8268",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8698.3149",
+    "Y": "2114.1732",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8676.4921",
+    "Y": "2114.1732",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8654.6653",
+    "Y": "2114.1732",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8632.8386",
+    "Y": "2114.1732",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8611.0118",
+    "Y": "2114.1732",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8589.189",
+    "Y": "2114.1732",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8567.3622",
+    "Y": "2114.1732",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8545.5354",
+    "Y": "2114.1732",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8523.7086",
+    "Y": "2114.1732",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8501.8858",
+    "Y": "2114.1732",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8480.059",
+    "Y": "2114.1732",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8458.2323",
+    "Y": "2114.1732",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8436.4055",
+    "Y": "2114.1732",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8414.5827",
+    "Y": "2114.1732",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8065.4173",
+    "Y": "2114.1732",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8043.5945",
+    "Y": "2114.1732",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8021.7677",
+    "Y": "2114.1732",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "7999.9409",
+    "Y": "2114.1732",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "7978.1141",
+    "Y": "2114.1732",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "7956.2913",
+    "Y": "2114.1732",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "7934.4645",
+    "Y": "2114.1732",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "7912.6378",
+    "Y": "2114.1732",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "7890.811",
+    "Y": "2114.1732",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "7868.9842",
+    "Y": "2114.1732",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "7847.1614",
+    "Y": "2114.1732",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "7825.3346",
+    "Y": "2114.1732",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "7803.5078",
+    "Y": "2114.1732",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "7781.685",
+    "Y": "2114.1732",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8294.1338",
+    "Y": "2285.8268",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8272.4803",
+    "Y": "2285.8268",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8250.8267",
+    "Y": "2285.8268",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8229.1732",
+    "Y": "2285.8268",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8207.5197",
+    "Y": "2285.8268",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8185.8661",
+    "Y": "2285.8268",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8164.2126",
+    "Y": "2285.8268",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8333.7008",
+    "Y": "2242.6394",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8353.3858",
+    "Y": "2254.6141",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8373.0708",
+    "Y": "2266.5887",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8392.7559",
+    "Y": "2278.5634",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8353.3858",
+    "Y": "2145.3859",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8373.0708",
+    "Y": "2133.4113",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8392.7559",
+    "Y": "2121.4366",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8781.3386",
+    "Y": "2258.5362",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8761.6535",
+    "Y": "2268.9106",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8741.9685",
+    "Y": "2279.2851",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8781.3386",
+    "Y": "2141.4638",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8761.6535",
+    "Y": "2131.0894",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8741.9685",
+    "Y": "2120.7149",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8146.2992",
+    "Y": "2242.6394",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8126.6141",
+    "Y": "2254.6141",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8106.9291",
+    "Y": "2266.5887",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8087.2441",
+    "Y": "2278.5634",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8087.2441",
+    "Y": "2121.4366",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "7698.6614",
+    "Y": "2258.5362",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "7718.3464",
+    "Y": "2268.9106",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "7738.0315",
+    "Y": "2279.2851",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "7698.6614",
+    "Y": "2141.4638",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "7718.3464",
+    "Y": "2131.0894",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "7738.0315",
+    "Y": "2120.7149",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8917.3228",
+    "Y": "1712.5984",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8917.3228",
+    "Y": "1653.5433",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8917.3228",
+    "Y": "1535.4331",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8917.3228",
+    "Y": "1476.378",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8917.3228",
+    "Y": "1417.3228",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8858.2677",
+    "Y": "1712.5984",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8858.2677",
+    "Y": "1653.5433",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8858.2677",
+    "Y": "1476.378",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8858.2677",
+    "Y": "1417.3228",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8799.2126",
+    "Y": "1771.6535",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8799.2126",
+    "Y": "1712.5984",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8799.2126",
+    "Y": "1594.4882",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8799.2126",
+    "Y": "1535.4331",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8681.1024",
+    "Y": "1889.7638",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8681.1024",
+    "Y": "1594.4882",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8681.1024",
+    "Y": "1535.4331",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8444.8819",
+    "Y": "1476.378",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8385.8268",
+    "Y": "1476.378",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8326.7717",
+    "Y": "1594.4882",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8326.7717",
+    "Y": "1476.378",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8267.7165",
+    "Y": "1594.4882",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8208.6614",
+    "Y": "1594.4882",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8149.6063",
+    "Y": "1594.4882",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "7913.3858",
+    "Y": "2007.874",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "7795.2756",
+    "Y": "1535.4331",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "7618.1102",
+    "Y": "1712.5984",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "7618.1102",
+    "Y": "1653.5433",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "7618.1102",
+    "Y": "1594.4882",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "7618.1102",
+    "Y": "1535.4331",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "7618.1102",
+    "Y": "1476.378",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "7559.0551",
+    "Y": "1712.5984",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "7559.0551",
+    "Y": "1653.5433",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "7559.0551",
+    "Y": "1594.4882",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "7559.0551",
+    "Y": "1535.4331",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "7559.0551",
+    "Y": "1476.378",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "7559.0551",
+    "Y": "1417.3228",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8289.2126",
+    "Y": "2017.2835",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8249.8425",
+    "Y": "2017.2835",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8818.874",
+    "Y": "1822.4016",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "7661.126",
+    "Y": "1822.4016",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8508",
+    "Y": "1954.9606",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "7972",
+    "Y": "1954.9606",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8425.37",
+    "Y": "2007.441",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8054.63",
+    "Y": "2007.4409",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "7500",
+    "Y": "1181.1024",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "7500",
+    "Y": "1240.1575",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "7500",
+    "Y": "1299.2126",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "7500",
+    "Y": "1358.2677",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "7500",
+    "Y": "1417.3228",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "7500",
+    "Y": "1476.378",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "7500",
+    "Y": "1535.4331",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "7500",
+    "Y": "1594.4882",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "7500",
+    "Y": "1653.5433",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "7500",
+    "Y": "1712.5984",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "7500",
+    "Y": "1771.6535",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "7559.0551",
+    "Y": "1181.1024",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "7559.0551",
+    "Y": "1240.1575",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "7559.0551",
+    "Y": "1299.2126",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "7559.0551",
+    "Y": "1358.2677",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "7618.1102",
+    "Y": "1181.1024",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "7618.1102",
+    "Y": "1240.1575",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "7618.1102",
+    "Y": "1299.2126",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "7618.1102",
+    "Y": "1358.2677",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "7677.1654",
+    "Y": "1181.1024",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "7677.1654",
+    "Y": "1240.1575",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "7736.2205",
+    "Y": "1181.1024",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "7795.2756",
+    "Y": "1181.1024",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "7854.3307",
+    "Y": "1181.1024",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "7854.3307",
+    "Y": "2362.2047",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "7913.3858",
+    "Y": "1181.1024",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "7913.3858",
+    "Y": "2362.2047",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "7972.4409",
+    "Y": "1181.1024",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "7972.4409",
+    "Y": "2362.2047",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8031.4961",
+    "Y": "1181.1024",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8031.4961",
+    "Y": "2362.2047",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8090.5512",
+    "Y": "1181.1024",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8090.5512",
+    "Y": "1240.1575",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8090.5512",
+    "Y": "2362.2047",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8149.6063",
+    "Y": "1181.1024",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8149.6063",
+    "Y": "1240.1575",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8149.6063",
+    "Y": "2362.2047",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8208.6614",
+    "Y": "1181.1024",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8208.6614",
+    "Y": "1240.1575",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8208.6614",
+    "Y": "2362.2047",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8267.7165",
+    "Y": "1181.1024",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8267.7165",
+    "Y": "1240.1575",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8267.7165",
+    "Y": "2362.2047",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8326.7717",
+    "Y": "1181.1024",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8326.7717",
+    "Y": "1240.1575",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8326.7717",
+    "Y": "2362.2047",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8385.8268",
+    "Y": "1181.1024",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8385.8268",
+    "Y": "1240.1575",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8385.8268",
+    "Y": "2362.2047",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8444.8819",
+    "Y": "1181.1024",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8444.8819",
+    "Y": "1240.1575",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8444.8819",
+    "Y": "1358.2677",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8444.8819",
+    "Y": "2362.2047",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8503.937",
+    "Y": "1181.1024",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8503.937",
+    "Y": "2362.2047",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8562.9921",
+    "Y": "1181.1024",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8562.9921",
+    "Y": "2362.2047",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8622.0472",
+    "Y": "1181.1024",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8622.0472",
+    "Y": "2362.2047",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8681.1024",
+    "Y": "1181.1024",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8740.1575",
+    "Y": "1181.1024",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8799.2126",
+    "Y": "1181.1024",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8858.2677",
+    "Y": "1181.1024",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8858.2677",
+    "Y": "1240.1575",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8858.2677",
+    "Y": "1299.2126",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8858.2677",
+    "Y": "1358.2677",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8917.3228",
+    "Y": "1181.1024",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8917.3228",
+    "Y": "1240.1575",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8917.3228",
+    "Y": "1299.2126",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8917.3228",
+    "Y": "1358.2677",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8976.378",
+    "Y": "1181.1024",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8976.378",
+    "Y": "1240.1575",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8976.378",
+    "Y": "1299.2126",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8976.378",
+    "Y": "1358.2677",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8976.378",
+    "Y": "1417.3228",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8976.378",
+    "Y": "1476.378",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8976.378",
+    "Y": "1535.4331",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8976.378",
+    "Y": "1594.4882",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8976.378",
+    "Y": "1653.5433",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8976.378",
+    "Y": "1712.5984",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8976.378",
+    "Y": "1771.6535",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "GND",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   },
+   {
+    "X": "8127.6378",
+    "Y": "2101.5748",
+    "Layer1": "",
+    "Layer2": "",
+    "Net": "SER_OUT",
+    "HoleSize": "9.8425",
+    "Size": "19.685",
+    "IsKeepout": "false"
+   }
+  ],
+  "count": 311
+ }
+}

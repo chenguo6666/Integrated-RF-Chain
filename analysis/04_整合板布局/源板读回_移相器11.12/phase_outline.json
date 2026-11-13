@@ -1,0 +1,44 @@
+{
+ "tool": "pcb_get_board_outline",
+ "error": false,
+ "result": {
+  "point_count": 4,
+  "closing": {
+   "x": 7453,
+   "y": 1141
+  },
+  "closed": true,
+  "vertices": [
+   {
+    "index": 0,
+    "kind": "line",
+    "x": 7453,
+    "y": 1141
+   },
+   {
+    "index": 1,
+    "kind": "line",
+    "x": 9027,
+    "y": 1141
+   },
+   {
+    "index": 2,
+    "kind": "line",
+    "x": 9027,
+    "y": 2429
+   },
+   {
+    "index": 3,
+    "kind": "line",
+    "x": 7453,
+    "y": 2429
+   }
+  ],
+  "bounding_rect": {
+   "left": 7453,
+   "bottom": 1141,
+   "right": 9027,
+   "top": 2429
+  }
+ }
+}

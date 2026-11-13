@@ -1,6 +1,89 @@
 {
 "rules": [
 {
+"name": "Clearance_RF",
+"rule_kind": 0,
+"enabled": true,
+"priority": 1,
+"scope_1": "IsTrack And Not WithinRoom('PHASE_U4_CORE') And Not WithinRoom('QPA_U3_CORE') And Not WithinRoom('QPA_U5_CORE') And (InNet('RF_IN') Or InNet('BPF_MID') Or InNet('BPF_TO_LNA') Or InNet('ISO1_SEND') Or InNet('ISO1_RETURN') Or InNet('PHASE_TO_PA') Or InNet('ISO2_SEND') Or InNet('RF_OUT'))",
+"scope_2": "InPolygon And OnLayer('Top Layer')",
+"comment": "与 Clearance_RF_QPA、Clearance_Phase 的范围互斥（规则优先级脚本改不了，11-13 新建房间后被重排）",
+"descriptor": "Clearance Constraint (Gap=62.992mil) (IsTrack And Not WithinRoom('PHASE_U4_CORE') And Not WithinRoom('QPA_U3_CORE') And Not WithinRoom('QPA_U5_CORE') And (InNet('RF_IN') Or InNet('BPF_MID') Or InNet('BPF_TO_LNA') Or InNet('ISO1_SEND') Or InNet('ISO1_RETURN') Or InNet('PHASE_TO_PA') Or InNet('ISO2_SEND') Or InNet('RF_OUT'))),(InPolygon And OnLayer('Top Layer'))",
+"gap_mm": 1.59999934
+},
+{
+"name": "Width_Phase",
+"rule_kind": 2,
+"enabled": true,
+"priority": 1,
+"scope_1": "WithinRoom('PHASE_BLOCK')",
+"scope_2": "All",
+"comment": "移相器块内线宽按 11.12 源板规则（最细 0.19 mm，U2_Local_Fanout）",
+"descriptor": "Width Constraint (Min=7.48mil) (Max=18mil) (Preferred=9.843mil) (WithinRoom('PHASE_BLOCK'))"
+},
+{
+"name": "Width",
+"rule_kind": 2,
+"enabled": true,
+"priority": 2,
+"scope_1": "Not WithinRoom('PHASE_BLOCK')",
+"scope_2": "All",
+"comment": "",
+"descriptor": "Width Constraint (Min=9mil) (Max=18mil) (Preferred=9.843mil) (Not WithinRoom('PHASE_BLOCK'))"
+},
+{
+"name": "SMA_Antipad",
+"rule_kind": 0,
+"enabled": true,
+"priority": 2,
+"scope_1": "IsPad And (HoleSize > 50) And (InNet('RF_IN') Or InNet('ISO1_SEND') Or InNet('ISO1_RETURN') Or InNet('ISO2_SEND') Or InNet('RF_OUT') Or InNet('PS_D5_IN') Or InNet('PS_D6_IN'))",
+"scope_2": "OnLayer('Bottom Layer')",
+"comment": "滤波器板 HFSS 定稿：SMA 中心焊盘 Ø1.9，底层反焊盘 16 mil（Ø2.713）",
+"descriptor": "Clearance Constraint (Gap=16mil) (IsPad And (HoleSize > 50) And (InNet('RF_IN') Or InNet('ISO1_SEND') Or InNet('ISO1_RETURN') Or InNet('ISO2_SEND') Or InNet('RF_OUT') Or InNet('PS_D5_IN') Or InNet('PS_D6_IN'))),(OnLayer('Bottom Layer'))",
+"gap_mm": 0.4064
+},
+{
+"name": "PolygonConnect_PhaseRelief",
+"rule_kind": 20,
+"enabled": true,
+"priority": 1,
+"scope_1": "IsPad And (InComponent('C13') Or InComponent('C14') Or InComponent('C15') Or InComponent('C16') Or InComponent('C17') Or InComponent('C18') Or InComponent('R1') Or InComponent('R2') Or InComponent('R3') Or InComponent('R4') Or InComponent('R5') Or InComponent('R6') Or InComponent('J7') Or InComponent('J14') Or InComponent('J15') Or (InComponent('U4') And ((Name = 'U4-21') Or (Name = 'U4-22') Or (Name = 'U4-23') Or (Name = 'U4-24'))))",
+"scope_2": "All",
+"comment": "移相器板原规则：一般地焊盘十字花连接 0.254/0.254；过孔、U4 地焊盘、J12/J13 地为直连",
+"descriptor": "Polygon Connect Rule(Relief Connect )(Conductor Width=10mil) (Relief Angle=45 Angle) (Entries=4) (Air Gap Width=10mil) (IsPad And (InComponent('C13') Or InComponent('C14') Or InComponent('C15') Or InComponent('C16') Or InComponent('C17') Or InComponent('C18') Or InComponent('R1') Or InComponent('R2') Or InComponent('R3') Or InComponent('R4') Or InComponent('R5') Or InComponent('R6') Or InComponent('J7') Or InComponent('J14') Or InComponent('J15') Or (InComponent('U4') And ((Name = 'U4-21') Or (Name = 'U4-22') Or (Name = 'U4-23') Or (Name = 'U4-24'))))),(All)"
+},
+{
+"name": "Clearance_Phase",
+"rule_kind": 0,
+"enabled": true,
+"priority": 3,
+"scope_1": "InComponent('U4') Or InNet('PS_VCC') Or InNet('PS_VEE') Or InNet('PS_P3V3_IN') Or InNet('PS_N5V_IN') Or InNet('PS_D5') Or InNet('PS_D6') Or InNet('PS_D5_IN') Or InNet('PS_D6_IN') Or InNet('PS_SER_OUT') Or (IsTrack And WithinRoom('PHASE_U4_CORE'))",
+"scope_2": "InPolygon",
+"comment": "移相器板原规则：铺铜到移相器器件与控制/电源网 0.254 mm",
+"descriptor": "Clearance Constraint (Gap=10mil) (InComponent('U4') Or InNet('PS_VCC') Or InNet('PS_VEE') Or InNet('PS_P3V3_IN') Or InNet('PS_N5V_IN') Or InNet('PS_D5') Or InNet('PS_D6') Or InNet('PS_D5_IN') Or InNet('PS_D6_IN') Or InNet('PS_SER_OUT') Or (IsTrack And WithinRoom('PHASE_U4_CORE'))),(InPolygon)",
+"gap_mm": 0.254
+},
+{
+"name": "PHASE_BLOCK",
+"rule_kind": 22,
+"enabled": true,
+"priority": 1,
+"scope_1": "False",
+"scope_2": "False",
+"comment": "移相器整块（仅作区域，不约束元件），供 Width / Width_Phase 引用",
+"descriptor": "Room PHASE_BLOCK (Bounding Region = (654mil, 300mil, 2228mil, 1587mil) (False)"
+},
+{
+"name": "PHASE_U4_CORE",
+"rule_kind": 22,
+"enabled": true,
+"priority": 2,
+"scope_1": "False",
+"scope_2": "False",
+"comment": "移相器芯片两侧渐变地间隙段（仅作区域，不约束元件），供 Clearance_RF / Clearance_Phase 引用",
+"descriptor": "Room PHASE_U4_CORE (Bounding Region = (1195mil, 1319mil, 1687mil, 1398mil) (False)"
+},
+{
 "name": "Tent_Vias",
 "rule_kind": 13,
 "enabled": true,
@@ -11,20 +94,10 @@
 "descriptor": "Solder Mask Expansion (Expansion =-5mil) (IsVia)"
 },
 {
-"name": "PolygonConnect_PhaseRelief",
-"rule_kind": 20,
-"enabled": true,
-"priority": 1,
-"scope_1": "IsPad And (InComponent('C13') Or InComponent('C14') Or InComponent('C15') Or InComponent('C16') Or InComponent('C17') Or InComponent('C18') Or InComponent('R1') Or InComponent('R2') Or InComponent('R3') Or InComponent('R4') Or InComponent('R5') Or InComponent('R6') Or InComponent('R7') Or InComponent('J7') Or InComponent('J14') Or InComponent('J15') Or InComponent('TP3'))",
-"scope_2": "All",
-"comment": "移相器板原规则：一般地焊盘十字花连接 0.254/0.254；过孔、U4 地焊盘、J12/J13 地为直连",
-"descriptor": "Polygon Connect Rule(Relief Connect )(Conductor Width=10mil) (Relief Angle=) (Entries=4) (Air Gap Width=10mil) (IsPad And (InComponent('C13') Or InComponent('C14') Or InComponent('C15') Or InComponent('C16') Or InComponent('C17') Or InComponent('C18') Or InComponent('R1') Or InComponent('R2') Or InComponent('R3') Or InComponent('R4') Or InComponent('R5') Or InComponent('R6') Or InComponent('R7') Or InComponent('J7') Or InComponent('J14') Or InComponent('J15') Or InComponent('TP3'))),(All)"
-},
-{
 "name": "QPA_U5_CORE",
 "rule_kind": 22,
 "enabled": true,
-"priority": 1,
+"priority": 3,
 "scope_1": "InComponent('U5')",
 "scope_2": "False",
 "comment": "Room: QPA_U5_CORE",
@@ -34,7 +107,7 @@
 "name": "Clearance_RF_QPA",
 "rule_kind": 0,
 "enabled": true,
-"priority": 1,
+"priority": 4,
 "scope_1": "IsTrack And (WithinRoom('QPA_U3_CORE') Or WithinRoom('QPA_U5_CORE')) And (InNet('BPF_TO_LNA') Or InNet('ISO1_SEND') Or InNet('PHASE_TO_PA') Or InNet('ISO2_SEND'))",
 "scope_2": "InPolygon And OnLayer('Top Layer')",
 "comment": "QPA v4.2 原规则：芯片 ±5 mm 核心区射频线到铺铜 1 mm",
@@ -45,7 +118,7 @@
 "name": "Clearance_SMA_RF",
 "rule_kind": 0,
 "enabled": true,
-"priority": 2,
+"priority": 5,
 "scope_1": "IsPad And (HoleSize > 50) And (InNet('RF_IN') Or InNet('ISO1_SEND') Or InNet('ISO1_RETURN') Or InNet('ISO2_SEND') Or InNet('RF_OUT'))",
 "scope_2": "InPolygon And OnLayer('Top Layer')",
 "comment": "SMA 中心焊盘到顶层铺铜 = 线中心 1.821 mm − 焊盘半径 0.95 mm，与地间隙带边缘对齐",
@@ -53,48 +126,15 @@
 "gap_mm": 0.87099902
 },
 {
-"name": "SMA_Antipad",
-"rule_kind": 0,
-"enabled": true,
-"priority": 3,
-"scope_1": "IsPad And (HoleSize > 50) And (InNet('RF_IN') Or InNet('ISO1_SEND') Or InNet('ISO1_RETURN') Or InNet('ISO2_SEND') Or InNet('RF_OUT') Or InNet('PS_D5') Or InNet('PS_D6'))",
-"scope_2": "OnLayer('Bottom Layer')",
-"comment": "滤波器板 HFSS 定稿：SMA 中心焊盘 Ø1.9，底层反焊盘 16 mil（Ø2.713）",
-"descriptor": "Clearance Constraint (Gap=16mil) (IsPad And (HoleSize > 50) And (InNet('RF_IN') Or InNet('ISO1_SEND') Or InNet('ISO1_RETURN') Or InNet('ISO2_SEND') Or InNet('RF_OUT') Or InNet('PS_D5') Or InNet('PS_D6'))),(OnLayer('Bottom Layer'))",
-"gap_mm": 0.4064
-},
-{
-"name": "Clearance_RF",
-"rule_kind": 0,
-"enabled": true,
-"priority": 4,
-"scope_1": "IsTrack And (InNet('RF_IN') Or InNet('BPF_MID') Or InNet('BPF_TO_LNA') Or InNet('ISO1_SEND') Or InNet('ISO1_RETURN') Or InNet('PHASE_TO_PA') Or InNet('ISO2_SEND') Or InNet('RF_OUT'))",
-"scope_2": "InPolygon And OnLayer('Top Layer')",
-"comment": "全组统一要求：射频线到两侧地铜 1.6 mm（滤波器板、移相器板同）",
-"descriptor": "Clearance Constraint (Gap=62.992mil) (IsTrack And (InNet('RF_IN') Or InNet('BPF_MID') Or InNet('BPF_TO_LNA') Or InNet('ISO1_SEND') Or InNet('ISO1_RETURN') Or InNet('PHASE_TO_PA') Or InNet('ISO2_SEND') Or InNet('RF_OUT'))),(InPolygon And OnLayer('Top Layer'))",
-"gap_mm": 1.59999934
-},
-{
 "name": "Clearance_Bias",
 "rule_kind": 0,
 "enabled": true,
-"priority": 5,
+"priority": 6,
 "scope_1": "InNet('LNA_VD') Or InNet('LNA_VG') Or InNet('PA_VD') Or InNet('PA_VG')",
 "scope_2": "InPolygon",
 "comment": "QPA v4.2 原规则：偏置网到铺铜 14.3 mil",
 "descriptor": "Clearance Constraint (Gap=14.3mil) (InNet('LNA_VD') Or InNet('LNA_VG') Or InNet('PA_VD') Or InNet('PA_VG')),(InPolygon)",
 "gap_mm": 0.36322
-},
-{
-"name": "Clearance_Phase",
-"rule_kind": 0,
-"enabled": true,
-"priority": 6,
-"scope_1": "InComponent('U4') Or InNet('PS_VCC') Or InNet('PS_VEE') Or InNet('PS_P3V3_IN') Or InNet('PS_N5V_IN') Or InNet('PS_D1_SERIN') Or InNet('PS_D2_CLK') Or InNet('PS_D3_LE') Or InNet('PS_D4') Or InNet('PS_D5') Or InNet('PS_D6') Or InNet('PS_MODE_PS') Or InNet('PS_SER_OUT')",
-"scope_2": "InPolygon",
-"comment": "移相器板原规则：铺铜到移相器器件与控制/电源网 0.254 mm",
-"descriptor": "Clearance Constraint (Gap=10mil) (InComponent('U4') Or InNet('PS_VCC') Or InNet('PS_VEE') Or InNet('PS_P3V3_IN') Or InNet('PS_N5V_IN') Or InNet('PS_D1_SERIN') Or InNet('PS_D2_CLK') Or InNet('PS_D3_LE') Or InNet('PS_D4') Or InNet('PS_D5') Or InNet('PS_D6') Or InNet('PS_MODE_PS') Or InNet('PS_SER_OUT')),(InPolygon)",
-"gap_mm": 0.254
 },
 {
 "name": "PolygonConnect",
@@ -148,16 +188,6 @@
 "descriptor": "Routing Via (MinHoleWidth=9mil) (MaxHoleWidth=10mil) (PreferredHoleWidth=9.843mil) (MinWidth=19mil) (MaxWidth=20mil) (PreferedWidth=19.685mil) (All)"
 },
 {
-"name": "Width",
-"rule_kind": 2,
-"enabled": true,
-"priority": 1,
-"scope_1": "All",
-"scope_2": "All",
-"comment": "",
-"descriptor": "Width Constraint (Min=9mil) (Max=18mil) (Preferred=9.843mil) (All)"
-},
-{
 "name": "Clearance",
 "rule_kind": 0,
 "enabled": true,
@@ -172,7 +202,7 @@
 "name": "QPA_U3_CORE",
 "rule_kind": 22,
 "enabled": true,
-"priority": 2,
+"priority": 4,
 "scope_1": "InComponent('U3')",
 "scope_2": "False",
 "comment": "Room: QPA_U3_CORE",
@@ -460,5 +490,5 @@
 "descriptor": "Short-Circuit Constraint (Allowed=No) (All),(All)"
 }
 ],
-"count": 45
+"count": 48
 }

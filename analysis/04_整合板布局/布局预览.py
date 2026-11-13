@@ -2,9 +2,10 @@
 """
 整合板布局预览（离线计算，不改 AD）。
 
-做法：三块测试板的几何（同门在 AD 里的读回，见 源板读回_同门AD读回/）按块平移/旋转到整合板坐标；
+做法：三块测试板的几何（AD 读回，见 源板读回_同门AD读回/ 与 源板读回_移相器11.12/）按块平移/旋转到整合板坐标；
 块间用统一标准线（0.442 mm，两侧地间隙 1.6 mm，屏蔽孔两排 ±2.18 mm、间距 0.55 mm）连接；
 空地补 1.5 mm 网格缝合孔。最后做跨块间距、SMA 工具空间检查，并出图。
+2026-11-13：移相器块换成同门 11.12 新版（只留 D5/D6 两位控制；芯片两侧地间隙改为渐变）。
 
 单位 mm，整合板原点在左下角。源板数据单位 mil。
 """
@@ -17,6 +18,10 @@ from matplotlib.patches import Rectangle, Circle, Polygon
 sys.stdout.reconfigure(encoding="utf-8")
 HERE = os.path.dirname(os.path.abspath(__file__))
 SRC = os.path.join(HERE, "源板读回_同门AD读回")
+SRC_PHASE = os.path.join(HERE, "源板读回_移相器11.12")   # 移相器 11.12 新版（本机 AD 读回）
+SRCDIR = {"filter": SRC, "amp": SRC, "phase": SRC_PHASE}
+PHASE_CORE = 6.2   # 移相器芯片两侧 ±6.2 mm：源板渐变地间隙段（±4.3 mm 渐变到全宽，再留 1.9 mm 余量，使段外连线的 1.6 mm 间距圆角不切进渐变区）；
+                   # 段内用源板挖空形状和源板过孔，不加屏蔽孔
 MIL = 0.0254
 
 plt.rcParams["font.sans-serif"] = ["Microsoft YaHei", "SimHei"]
@@ -54,7 +59,7 @@ VIA_HOLE = 0.25; VIA_PAD = 0.5
 
 
 def L(name):
-    d = json.load(io.open(os.path.join(SRC, name), encoding="utf-8"))
+    d = json.load(io.open(os.path.join(SRCDIR[name.split("_")[0]], name), encoding="utf-8"))
     r = d.get("result", d)
     return r.get("objects", r) if isinstance(r, dict) else r
 
@@ -72,8 +77,7 @@ BLOCKS = {
                        "P1": "J10", "P2": "J11"}),
     "phase": dict(src="phase", origin=(8240, 2170.4724), target=(XU4, ROW2 - 0.75), rot=0,
                   refmap={"U2": "U4", "C1": "C13", "C2": "C14", "C3": "C15", "C4": "C16", "C7": "C17", "C8": "C18",
-                          "R1": "R1", "R2": "R2", "R3": "R3", "R4": "R4", "R5": "R5", "R6": "R6", "R7": "R7",
-                          "R10": "R10", "R11": "R11", "TP1": "TP1", "TP2": "TP2", "TP3": "TP3",
+                          "R1": "R1", "R2": "R2", "R3": "R3", "R4": "R4", "R5": "R5", "R6": "R6",
                           "J5": "J7", "J6": "J12", "J9": "J13", "J7": "J14", "J8": "J15"}),
 }
 
@@ -138,8 +142,7 @@ NETMAP = {  # 源网名 → 整合板网名
     "pa": {"RFIN": "PHASE_TO_PA", "RFOUT": "ISO2_SEND", "VD": "PA_VD", "VG": "PA_VG", "GND": "GND"},
     "phase": {"RF_IN": "ISO1_RETURN", "RF_OUT": "PHASE_TO_PA", "GND": "GND",
               "VCC_PS": "PS_VCC", "VEE_PS": "PS_VEE", "P3V3_IN": "PS_P3V3_IN", "N5V_IN": "PS_N5V_IN",
-              "D1_SERIN": "PS_D1_SERIN", "D2_CLK": "PS_D2_CLK", "D3_LE": "PS_D3_LE", "D4": "PS_D4",
-              "D5": "PS_D5", "D6": "PS_D6", "MODE_PS": "PS_MODE_PS", "SER_OUT": "PS_SER_OUT"},
+              "D5": "PS_D5", "D6": "PS_D6", "D5_IN": "PS_D5_IN", "D6_IN": "PS_D6_IN", "SER_OUT": "PS_SER_OUT"},
 }
 
 pads, tracks, vias, comps = [], [], [], []
@@ -190,6 +193,14 @@ for ref, x, y, net in SMA_DEF:
         pads.append(dict(block="sma", comp=ref, name=str(i + 1), net="GND", x=x + dx, y=y + dy, sx=2.5, sy=2.5,
                          hole=1.7, layer="MultiLayer"))
 
+# 源板过孔压到其他块焊盘（SMA 支脚）或净距不足 0.1 mm 的，删去。
+# 11-07 版是建板后人工删的 4 个；11-13 起由脚本判定（新版移相器为 5 个：J3 支脚旁 2 个、J6 支脚处 3 个）
+def _pad_r(p):
+    return math.hypot(p["sx"], p["sy"]) / 2 if p["sx"] != p["sy"] else p["sx"] / 2
+DROPPED_SRC_VIAS = [v for v in vias if v["kind"] == "源板" and any(
+    p["block"] != v["block"] and math.hypot(p["x"] - v["x"], p["y"] - v["y"]) - _pad_r(p) - VIA_PAD / 2 < 0.1 for p in pads)]
+vias = [v for v in vias if v not in DROPPED_SRC_VIAS]
+
 # 块间连线：(网名, x 起, x 止, y)；QPA 芯片 ±5 mm 内为测试板核心区（1 mm 地间隙）
 RF_LINKS = [
     ("BPF_TO_LNA", XU1 + 6.815, XU3 - 2.25, ROW1),
@@ -200,9 +211,10 @@ RF_LINKS = [
     ("RF_OUT", XL, XR, ROW3),
 ]
 QPA_CORE = [(XU3, ROW1), (XU5, ROW2)]   # QPA 芯片 ±5 mm 核心区：块间线在此断开，便于按房间设 1 mm 间隙规则
+# 移相器芯片 ±PHASE_CORE 处同样断开：段内按房间设 0.254 mm 铺铜间距，地间隙形状由源板挖空决定
+CUT_PTS = [(cx + d, cy) for cx, cy in QPA_CORE for d in (-5.0, 5.0)] + [(XU4 + d, ROW2) for d in (-PHASE_CORE, PHASE_CORE)]
 for net, xa, xb, y in RF_LINKS:
-    cuts = sorted({xa, xb} | {cx + d for cx, cy in QPA_CORE if abs(cy - y) < 1e-6 for d in (-5.0, 5.0)
-                               if min(xa, xb) < cx + d < max(xa, xb)})
+    cuts = sorted({xa, xb} | {cx for cx, cy in CUT_PTS if abs(cy - y) < 1e-6 and min(xa, xb) < cx < max(xa, xb)})
     for a, b in zip(cuts[:-1], cuts[1:]):
         tracks.append(dict(block="link", net=net, layer="TopLayer", x1=a, y1=y, x2=b, y2=y, w=RF_W))
 
@@ -212,8 +224,17 @@ def add_band(x0, x1, y, gap):
     GAP_BANDS.append((min(x0, x1), max(x0, x1), y, RF_W / 2 + gap))
 # 第 1 行：滤波器段（测试板 1.6 mm）、QPA 核心 ±5（1 mm）、其余 1.6
 add_band(XL, XU3 - 5.0, ROW1, GAP); add_band(XU3 - 5.0, XU3 + 5.0, ROW1, 1.0); add_band(XU3 + 5.0, XR, ROW1, GAP)
-add_band(XL, XU5 - 5.0, ROW2, GAP); add_band(XU5 - 5.0, XU5 + 5.0, ROW2, 1.0); add_band(XU5 + 5.0, XR, ROW2, GAP)
+add_band(XL, XU5 - 5.0, ROW2, GAP); add_band(XU5 - 5.0, XU5 + 5.0, ROW2, 1.0); add_band(XU5 + 5.0, XU4 - PHASE_CORE, ROW2, GAP)
+# 移相器芯片 ±PHASE_CORE：源板渐变段（半宽由 0.82 渐变到 1.821 mm），按最大半宽记入，但半宽略加 1 µm 以免在此补屏蔽孔
+GAP_BANDS.append((XU4 - PHASE_CORE, XU4 + PHASE_CORE, ROW2, RF_W / 2 + GAP + 0.001))
+add_band(XU4 + PHASE_CORE, XR, ROW2, GAP)
 add_band(XL, XR, ROW3, GAP)
+# 移相器源板过孔压进块间连线的 1.6 mm 地间隙（含开窗）的删去：这些是新版移相器板两端板边接头收窄处的过孔，
+# 整合板上那里是标准连线，它们或只连底层（天线孔），或与开窗形成阻焊细条。共 10 个（11-13 DRC 发现）
+DROPPED_GAP_VIAS = [v for v in vias if v["kind"] == "源板" and v["block"] == "phase" and abs(v["x"] - XU4) > PHASE_CORE
+                    and abs(v["y"] - ROW2) - VIA_PAD / 2 < RF_W / 2 + GAP]
+vias = [v for v in vias if v not in DROPPED_GAP_VIAS]
+DROPPED_SRC_VIAS += DROPPED_GAP_VIAS
 
 
 def in_band(x, y, extra=0.0):
@@ -296,6 +317,11 @@ while gx < W - 0.6:
             vias.append(dict(block="grid", x=gx, y=gy, kind="缝合孔")); new_stitch += 1
         gy += 1.5
     gx += 1.5
+# 11-07 建板后人工删去的 7 个网格缝合孔（6 个只连一侧的天线孔，1 个离 J8 偏置焊盘太近），在此同样去掉，使施工数据与板一致
+MANUAL_DROP = [(0.9, 57.9), (0.9, 59.4), (2.4, 57.9), (2.4, 59.4), (3.9, 59.4), (33.9, 77.4), (54.9, 57.9)]
+_n0 = len(vias)
+vias = [v for v in vias if not (v["kind"] == "缝合孔" and any(abs(v["x"] - a) < 1e-6 and abs(v["y"] - b) < 1e-6 for a, b in MANUAL_DROP))]
+new_stitch -= _n0 - len(vias)
 
 
 # ---------------- 检查 ----------------
@@ -376,12 +402,13 @@ summary = dict(params=P, board_mm=[round(W, 3), round(H, 3)], rows=dict(ROW1=ROW
 json.dump(summary, io.open(os.path.join(HERE, "布局坐标.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 json.dump(dict(comps=comps, pads=pads, tracks=tracks, vias=vias, gap_bands=GAP_BANDS, mh=MH,
                blocks={k: dict(origin=v["origin"], target=v["target"], rot=v["rot"]) for k, v in BLOCKS.items()},
-               qpa_core=QPA_CORE, board_mm=[W, H]),
+               qpa_core=QPA_CORE, phase_core=PHASE_CORE, board_mm=[W, H]),
           io.open(os.path.join(HERE, "布局几何.json"), "w", encoding="utf-8"), ensure_ascii=False)
 
 print(f"板框 {W:.2f} × {H:.2f} mm；行 y = {ROW1:.2f} / {ROW2:.2f} / {ROW3:.2f}")
 print(f"芯片 U1 {XU1:.2f}  U3 {XU3:.2f}  U5 {XU5:.2f}  U4 {XU4:.2f}；右侧 SMA x = {XR:.2f}")
 print("过孔：", summary["via_counts"])
+print("删去的源板过孔（压 SMA 支脚，或压进连线地间隙）：", [(v["block"], round(v["x"], 3), round(v["y"], 3)) for v in DROPPED_SRC_VIAS])
 print("\n".join(report))
 
 # ---------------- 出图 ----------------
