@@ -6,6 +6,7 @@
 块间用统一标准线（0.442 mm，两侧地间隙 1.6 mm，屏蔽孔两排 ±2.18 mm、间距 0.55 mm）连接；
 空地补 1.5 mm 网格缝合孔。最后做跨块间距、SMA 工具空间检查，并出图。
 2026-11-13：移相器块换成同门 11.12 新版（只留 D5/D6 两位控制；芯片两侧地间隙改为渐变）。
+2026-12-16（strip-no-isolator 分支）：条状支线版，去掉隔离器接口，各块排成一行，信号从左到右。
 
 单位 mm，整合板原点在左下角。源板数据单位 mil。
 """
@@ -28,31 +29,27 @@ plt.rcParams["font.sans-serif"] = ["Microsoft YaHei", "SimHei"]
 plt.rcParams["axes.unicode_minus"] = False
 
 # ---------------- 布局参数 ----------------
+# 2026-12-16 条状支线版（strip-no-isolator）：去掉隔离器接口 J2–J5，全部块排成一行，信号从左到右：
+# J1 → U1 → U2 → U3 → U4 → U5 → J6。移相器块转 180°（U4 的 5 脚 RF IN 在源板右侧，转后在左侧），控制部分在射频线上方。
 P = dict(
-    XL=6.0,        # 左侧 SMA（J1/J4/J5）中心 x
-    EDGE=6.0,      # 右侧 SMA 中心到右板边
-    ROW3=6.0,      # J5→J6 线 y
-    D23=28.5,      # 第 2 行与第 3 行间距（受移相器块 D5/D6 SMA 限制）
-    D12=24.5,      # 第 1 行与第 2 行间距（受两只 QPA 偏置列限制）
+    XL=6.0,           # J1 中心 x
+    ROW=19.9,         # 射频轴 y：下方受两只 QPA 偏置列（−19.0 mm）限制，上方受移相器控制部分（+26.1 mm）限制
     U1_FROM_J1=8.0,   # 与滤波器测试板相同
     U3_FROM_U1=13.0,  # 滤波器块与 QPA 块紧挨
-    U5_FROM_J4=8.8,   # 与 QPA 测试板 SMA→芯片 相同
-    U4_FROM_U5=21.8,
-    J3_FROM_U4=17.4,  # 与移相器测试板接头位置相同
-    TOP_MARGIN=1.9,
+    U4_FROM_U3=30.0,  # U3 偏置列（右侧 +9.8 mm）与移相器块左缘（−18.8 mm）之间留约 1.4 mm
+    U5_FROM_U4=25.0,  # 移相器块右缘（+18.8 mm）与 U5 核心区（−4.9 mm）之间留约 1.3 mm
+    J6_FROM_U5=12.0,  # J6 支脚避开 U5 偏置列
+    EDGE=6.0,         # J6 中心到右板边
 )
 if len(sys.argv) > 1:
     P.update(json.loads(sys.argv[1]))
 
-XL = P["XL"]
-ROW3 = P["ROW3"]; ROW2 = ROW3 + P["D23"]; ROW1 = ROW2 + P["D12"]
+XL = P["XL"]; ROW = P["ROW"]
 XU1 = XL + P["U1_FROM_J1"]; XU3 = XU1 + P["U3_FROM_U1"]
-XU5 = XL + P["U5_FROM_J4"]; XU4 = XU5 + P["U4_FROM_U5"]
-XR = XU4 + P["J3_FROM_U4"]
-W = XR + P["EDGE"]
-H = ROW1 + 18.15 + P["TOP_MARGIN"]
-# AD 板框接口只收整数 mil：取 2362 × 3112 mil
-W = 2362 * 0.0254; H = 3112 * 0.0254
+XU4 = XU3 + P["U4_FROM_U3"]; XU5 = XU4 + P["U5_FROM_U4"]
+XR = XU5 + P["J6_FROM_U5"]   # J6 中心
+# AD 板框接口只收整数 mil：3937 × 1843 mil（100.0 × 46.8 mm）
+W = 3937 * 0.0254; H = 1843 * 0.0254
 
 RF_W = 0.442; GAP = 1.6; FENCE_OFF = 2.18; FENCE_PITCH = 0.55
 VIA_HOLE = 0.25; VIA_PAD = 0.5
@@ -67,15 +64,16 @@ def L(name):
 # ---------------- 块定义 ----------------
 # origin: 源板上的参考点（mil）；target: 整合板上的位置（mm）；rot: 旋转角
 BLOCKS = {
-    "filter": dict(src="filter", origin=(511.811, 236.2205), target=(XU1, ROW1), rot=0,
+    "filter": dict(src="filter", origin=(511.811, 236.2205), target=(XU1, ROW), rot=0,
                    refmap={"U1": "U1", "U2": "U2", "J1": "J1"}),
-    "lna": dict(src="amp", origin=(5000, 5000), target=(XU3, ROW1), rot=0,
+    "lna": dict(src="amp", origin=(5000, 5000), target=(XU3, ROW), rot=0,
                 refmap={"U1": "U3", "C3": "C1", "C6": "C2", "C9": "C3", "C12": "C4", "C15": "C5", "C18": "C6",
                         "P1": "J8", "P2": "J9"}),
-    "pa": dict(src="amp", origin=(5000, 5000), target=(XU5, ROW2), rot=180,
+    "pa": dict(src="amp", origin=(5000, 5000), target=(XU5, ROW), rot=0,
                refmap={"U1": "U5", "C3": "C7", "C6": "C8", "C9": "C9", "C12": "C10", "C15": "C11", "C18": "C12",
                        "P1": "J10", "P2": "J11"}),
-    "phase": dict(src="phase", origin=(8240, 2170.4724), target=(XU4, ROW2 - 0.75), rot=0,
+    # 移相器源板上 U4 中心在射频线下方 0.75 mm；转 180° 后在上方
+    "phase": dict(src="phase", origin=(8240, 2170.4724), target=(XU4, ROW + 0.75), rot=180,
                   refmap={"U2": "U4", "C1": "C13", "C2": "C14", "C3": "C15", "C4": "C16", "C7": "C17", "C8": "C18",
                           "R1": "R1", "R2": "R2", "R3": "R3", "R4": "R4", "R5": "R5", "R6": "R6",
                           "J5": "J7", "J6": "J12", "J9": "J13", "J7": "J14", "J8": "J15"}),
@@ -138,9 +136,9 @@ def keep_via(b, x, y):
 
 NETMAP = {  # 源网名 → 整合板网名
     "filter": {"NetJ1_5": "RF_IN", "NetU1_3": "BPF_MID", "NetJ2_5": "BPF_TO_LNA", "GND": "GND"},
-    "lna": {"RFIN": "BPF_TO_LNA", "RFOUT": "ISO1_SEND", "VD": "LNA_VD", "VG": "LNA_VG", "GND": "GND"},
-    "pa": {"RFIN": "PHASE_TO_PA", "RFOUT": "ISO2_SEND", "VD": "PA_VD", "VG": "PA_VG", "GND": "GND"},
-    "phase": {"RF_IN": "ISO1_RETURN", "RF_OUT": "PHASE_TO_PA", "GND": "GND",
+    "lna": {"RFIN": "BPF_TO_LNA", "RFOUT": "LNA_TO_PHASE", "VD": "LNA_VD", "VG": "LNA_VG", "GND": "GND"},
+    "pa": {"RFIN": "PHASE_TO_PA", "RFOUT": "RF_OUT", "VD": "PA_VD", "VG": "PA_VG", "GND": "GND"},
+    "phase": {"RF_IN": "LNA_TO_PHASE", "RF_OUT": "PHASE_TO_PA", "GND": "GND",
               "VCC_PS": "PS_VCC", "VEE_PS": "PS_VEE", "P3V3_IN": "PS_P3V3_IN", "N5V_IN": "PS_N5V_IN",
               "D5": "PS_D5", "D6": "PS_D6", "D5_IN": "PS_D5_IN", "D6_IN": "PS_D6_IN", "SER_OUT": "PS_SER_OUT"},
 }
@@ -181,9 +179,7 @@ for b, blk in BLOCKS.items():
             vias.append(dict(block=b, x=X, y=Y, kind="源板", net=NETMAP[b].get(v["Net"], v["Net"])))
 
 # ---------------- 主链 SMA 与块间连线 ----------------
-SMA_DEF = [("J1", XL, ROW1, "RF_IN"), ("J2", XR, ROW1, "ISO1_SEND"),
-           ("J3", XR, ROW2, "ISO1_RETURN"), ("J4", XL, ROW2, "ISO2_SEND"),
-           ("J5", XL, ROW3, "RF_OUT"), ("J6", XR, ROW3, "RF_OUT")]
+SMA_DEF = [("J1", XL, ROW, "RF_IN"), ("J6", XR, ROW, "RF_OUT")]
 for ref, x, y, net in SMA_DEF:
     if ref == "J1":
         continue  # J1 随滤波器块搬入，几何与测试板相同
@@ -203,16 +199,14 @@ vias = [v for v in vias if v not in DROPPED_SRC_VIAS]
 
 # 块间连线：(网名, x 起, x 止, y)；QPA 芯片 ±5 mm 内为测试板核心区（1 mm 地间隙）
 RF_LINKS = [
-    ("BPF_TO_LNA", XU1 + 6.815, XU3 - 2.25, ROW1),
-    ("ISO1_SEND", XU3 + 2.25, XR, ROW1),
-    ("ISO1_RETURN", XU4 + 2.675, XR, ROW2),
-    ("PHASE_TO_PA", XU5 + 2.25, XU4 - 2.675, ROW2),
-    ("ISO2_SEND", XL, XU5 - 2.25, ROW2),
-    ("RF_OUT", XL, XR, ROW3),
+    ("BPF_TO_LNA", XU1 + 6.815, XU3 - 2.25, ROW),
+    ("LNA_TO_PHASE", XU3 + 2.25, XU4 - 2.675, ROW),
+    ("PHASE_TO_PA", XU4 + 2.675, XU5 - 2.25, ROW),
+    ("RF_OUT", XU5 + 2.25, XR, ROW),
 ]
-QPA_CORE = [(XU3, ROW1), (XU5, ROW2)]   # QPA 芯片 ±5 mm 核心区：块间线在此断开，便于按房间设 1 mm 间隙规则
+QPA_CORE = [(XU3, ROW), (XU5, ROW)]   # QPA 芯片 ±5 mm 核心区：块间线在此断开，便于按房间设 1 mm 间隙规则
 # 移相器芯片 ±PHASE_CORE 处同样断开：段内按房间设 0.254 mm 铺铜间距，地间隙形状由源板挖空决定
-CUT_PTS = [(cx + d, cy) for cx, cy in QPA_CORE for d in (-5.0, 5.0)] + [(XU4 + d, ROW2) for d in (-PHASE_CORE, PHASE_CORE)]
+CUT_PTS = [(cx + d, cy) for cx, cy in QPA_CORE for d in (-5.0, 5.0)] + [(XU4 + d, ROW) for d in (-PHASE_CORE, PHASE_CORE)]
 for net, xa, xb, y in RF_LINKS:
     cuts = sorted({xa, xb} | {cx for cx, cy in CUT_PTS if abs(cy - y) < 1e-6 and min(xa, xb) < cx < max(xa, xb)})
     for a, b in zip(cuts[:-1], cuts[1:]):
@@ -222,17 +216,15 @@ for net, xa, xb, y in RF_LINKS:
 GAP_BANDS = []   # (x0, x1, y, 半宽)
 def add_band(x0, x1, y, gap):
     GAP_BANDS.append((min(x0, x1), max(x0, x1), y, RF_W / 2 + gap))
-# 第 1 行：滤波器段（测试板 1.6 mm）、QPA 核心 ±5（1 mm）、其余 1.6
-add_band(XL, XU3 - 5.0, ROW1, GAP); add_band(XU3 - 5.0, XU3 + 5.0, ROW1, 1.0); add_band(XU3 + 5.0, XR, ROW1, GAP)
-add_band(XL, XU5 - 5.0, ROW2, GAP); add_band(XU5 - 5.0, XU5 + 5.0, ROW2, 1.0); add_band(XU5 + 5.0, XU4 - PHASE_CORE, ROW2, GAP)
+# 滤波器段（测试板 1.6 mm）、QPA 核心 ±5（1 mm）、其余 1.6
+add_band(XL, XU3 - 5.0, ROW, GAP); add_band(XU3 - 5.0, XU3 + 5.0, ROW, 1.0); add_band(XU3 + 5.0, XU4 - PHASE_CORE, ROW, GAP)
 # 移相器芯片 ±PHASE_CORE：源板渐变段（半宽由 0.82 渐变到 1.821 mm），按最大半宽记入，但半宽略加 1 µm 以免在此补屏蔽孔
-GAP_BANDS.append((XU4 - PHASE_CORE, XU4 + PHASE_CORE, ROW2, RF_W / 2 + GAP + 0.001))
-add_band(XU4 + PHASE_CORE, XR, ROW2, GAP)
-add_band(XL, XR, ROW3, GAP)
+GAP_BANDS.append((XU4 - PHASE_CORE, XU4 + PHASE_CORE, ROW, RF_W / 2 + GAP + 0.001))
+add_band(XU4 + PHASE_CORE, XU5 - 5.0, ROW, GAP); add_band(XU5 - 5.0, XU5 + 5.0, ROW, 1.0); add_band(XU5 + 5.0, XR, ROW, GAP)
 # 移相器源板过孔压进块间连线的 1.6 mm 地间隙（含开窗）的删去：这些是新版移相器板两端板边接头收窄处的过孔，
 # 整合板上那里是标准连线，它们或只连底层（天线孔），或与开窗形成阻焊细条。共 10 个（11-13 DRC 发现）
 DROPPED_GAP_VIAS = [v for v in vias if v["kind"] == "源板" and v["block"] == "phase" and abs(v["x"] - XU4) > PHASE_CORE
-                    and abs(v["y"] - ROW2) - VIA_PAD / 2 < RF_W / 2 + GAP]
+                    and abs(v["y"] - ROW) - VIA_PAD / 2 < RF_W / 2 + GAP]
 vias = [v for v in vias if v not in DROPPED_GAP_VIAS]
 DROPPED_SRC_VIAS += DROPPED_GAP_VIAS
 
@@ -307,7 +299,7 @@ for x0, x1, y, hw in GAP_BANDS:
                 continue
             vias.append(dict(block="link", x=x, y=yy, kind="屏蔽孔")); new_fence += 1
 
-MH = [("MH1", 3.0, 22.0), ("MH2", W - 3.0, 18.0), ("MH3", 3.0, H - 3.0), ("MH4", W - 3.0, H - 3.0)]
+MH = [("MH1", 3.0, 3.0), ("MH2", W - 3.0, 3.0), ("MH3", 3.0, H - 3.0), ("MH4", W - 3.0, H - 3.0)]
 new_stitch = 0
 gx = 0.9
 while gx < W - 0.6:
@@ -317,8 +309,8 @@ while gx < W - 0.6:
             vias.append(dict(block="grid", x=gx, y=gy, kind="缝合孔")); new_stitch += 1
         gy += 1.5
     gx += 1.5
-# 11-07 建板后人工删去的 7 个网格缝合孔（6 个只连一侧的天线孔，1 个离 J8 偏置焊盘太近），在此同样去掉，使施工数据与板一致
-MANUAL_DROP = [(0.9, 57.9), (0.9, 59.4), (2.4, 57.9), (2.4, 59.4), (3.9, 59.4), (33.9, 77.4), (54.9, 57.9)]
+# 建板后人工删去的网格缝合孔（只连一侧的天线孔等）。主线版的 7 个坐标不适用于条状版，条状版建板后按 DRC 结果补入
+MANUAL_DROP = []
 _n0 = len(vias)
 vias = [v for v in vias if not (v["kind"] == "缝合孔" and any(abs(v["x"] - a) < 1e-6 and abs(v["y"] - b) < 1e-6 for a, b in MANUAL_DROP))]
 new_stitch -= _n0 - len(vias)
@@ -393,8 +385,8 @@ for net, xa, xb, y in RF_LINKS:
     report.append(f"  {net:12s} {abs(xb - xa):6.2f} mm"); tot += abs(xb - xa)
 report.append(f"  合计 {tot:.1f} mm（另：J1→U1 8.0 mm 与滤波器测试板相同）")
 
-summary = dict(params=P, board_mm=[round(W, 3), round(H, 3)], rows=dict(ROW1=ROW1, ROW2=ROW2, ROW3=ROW3),
-               chips=dict(U1=[XU1, ROW1], U3=[XU3, ROW1], U5=[XU5, ROW2], U4=[XU4, ROW2 - 0.75]),
+summary = dict(params=P, board_mm=[round(W, 3), round(H, 3)], rows=dict(ROW=ROW),
+               chips=dict(U1=[XU1, ROW], U3=[XU3, ROW], U4=[XU4, ROW + 0.75], U5=[XU5, ROW]),
                via_counts=dict(源板=sum(v["kind"] == "源板" for v in vias), 屏蔽孔=new_fence, 缝合孔=new_stitch),
                components=[dict(ref=c["ref"], block=c["block"], src=c["src"], x=round(c["x"], 4), y=round(c["y"], 4),
                                 rot=c["rot"], pattern=c["pattern"]) for c in sorted(comps, key=lambda c: c["ref"])],
@@ -405,8 +397,8 @@ json.dump(dict(comps=comps, pads=pads, tracks=tracks, vias=vias, gap_bands=GAP_B
                qpa_core=QPA_CORE, phase_core=PHASE_CORE, board_mm=[W, H]),
           io.open(os.path.join(HERE, "布局几何.json"), "w", encoding="utf-8"), ensure_ascii=False)
 
-print(f"板框 {W:.2f} × {H:.2f} mm；行 y = {ROW1:.2f} / {ROW2:.2f} / {ROW3:.2f}")
-print(f"芯片 U1 {XU1:.2f}  U3 {XU3:.2f}  U5 {XU5:.2f}  U4 {XU4:.2f}；右侧 SMA x = {XR:.2f}")
+print(f"板框 {W:.2f} × {H:.2f} mm；射频轴 y = {ROW:.2f}")
+print(f"芯片 U1 {XU1:.2f}  U3 {XU3:.2f}  U4 {XU4:.2f}  U5 {XU5:.2f}；J6 x = {XR:.2f}")
 print("过孔：", summary["via_counts"])
 print("删去的源板过孔（压 SMA 支脚，或压进连线地间隙）：", [(v["block"], round(v["x"], 3), round(v["y"], 3)) for v in DROPPED_SRC_VIAS])
 print("\n".join(report))
@@ -416,11 +408,11 @@ NET_COLOR = {"GND": "#3f7f5f"}
 def ncol(net):
     if net in ("GND",):
         return "#4e9a73"
-    if net in ("RF_IN", "BPF_MID", "BPF_TO_LNA", "ISO1_SEND", "ISO1_RETURN", "PHASE_TO_PA", "ISO2_SEND", "RF_OUT"):
+    if net in ("RF_IN", "BPF_MID", "BPF_TO_LNA", "LNA_TO_PHASE", "PHASE_TO_PA", "RF_OUT"):
         return "#e0b040"
     return "#7cc4f0"
 
-fig, ax = plt.subplots(figsize=(W / 6.2, H / 6.2), dpi=130)
+fig, ax = plt.subplots(figsize=(W / 6.2, H / 6.2 + 1.0), dpi=130)
 ax.add_patch(Rectangle((0, 0), W, H, fc="#2f6656", ec="#111", lw=1.5, zorder=0))
 for x0, x1, y, hw in GAP_BANDS:
     ax.add_patch(Rectangle((x0, y - hw), x1 - x0, 2 * hw, fc="#173a33", ec="none", zorder=1))
@@ -445,16 +437,15 @@ for p in pads:
 for n, x, y in MH:
     ax.add_patch(Circle((x, y), 2.2, fc="#9fc9b5", ec="#111", lw=0.4, zorder=5))
     ax.add_patch(Circle((x, y), 1.1, fc="#0c1a17", zorder=5))
-    ax.text(x, y - 3.0, n, color="w", fontsize=5, ha="center", zorder=8)
+    ax.text(x, y + (2.7 if y < H / 2 else -3.0), n, color="w", fontsize=5, ha="center", zorder=8)
 
 LABEL = {
-    "J1": ("J1 RF_IN", -1, 4.6), "J2": ("J2 ISO1_SEND", 1, 4.6), "J3": ("J3 ISO1_RETURN", 1, 4.6),
-    "J4": ("J4 ISO2_SEND", -1, 4.6), "J5": ("J5 ISO2_RETURN", -1, 4.6), "J6": ("J6 RF_OUT", 1, 4.6),
-    "U1": ("U1 高通", 0, 2.6), "U2": ("U2 低通", 0, 2.6), "U3": ("U3 QPA2609\nLNA1", 0, -4.8),
-    "U5": ("U5 QPA2609\nPA位置", 0, 4.0), "U4": ("U4 MAPS-010166", 0, 3.6),
-    "J7": ("J7 移相控制 2×10", 0, -2.8), "J8": ("J8 LNA_VD", 0, 1.6), "J9": ("J9 LNA_VG", 0, -2.0),
-    "J10": ("J10 PA_VD", 0, -2.0), "J11": ("J11 PA_VG", 0, 1.6), "J12": ("J12 +3.3V", 0, 2.0),
-    "J13": ("J13 −5V", 0, 2.0), "J14": ("J14 D5 同轴", 0, -4.6), "J15": ("J15 D6 同轴", 0, -4.6),
+    "J1": ("J1 RF_IN", -1, 4.6), "J6": ("J6 RF_OUT", 1, 4.6),
+    "U1": ("U1 高通", 0, -2.6), "U2": ("U2 低通", 0, -2.6), "U3": ("U3 QPA2609\nLNA1", 0, -4.8),
+    "U5": ("U5 QPA2609\nPA位置", 0, -4.8), "U4": ("U4 MAPS-010166", 0, -3.6),
+    "J7": ("J7 电源排针 2×10", 0, 2.8), "J8": ("J8 LNA_VD", 0, 1.6), "J9": ("J9 LNA_VG", 0, -2.0),
+    "J10": ("J10 PA_VD", 0, 1.6), "J11": ("J11 PA_VG", 0, -2.0), "J12": ("J12 +3.3V", 0, -2.0),
+    "J13": ("J13 −5V", 0, -2.0), "J14": ("J14 D5 同轴", 0, 4.6), "J15": ("J15 D6 同轴", 0, 4.6),
 }
 for c in comps:
     if c["ref"] in LABEL:
@@ -466,17 +457,16 @@ for c in comps:
         else:
             cx = c["x"]
         cy = c["y"] + dy
-        if c["ref"] == "J7":   # 排针中心下方空处
-            cy = min(p["y"] for p in comp_pads("J7")) - 1.9
+        if c["ref"] == "J7":   # 排针上方空处
+            cy = max(p["y"] for p in comp_pads("J7")) + 1.9
         ax.text(cx + dx, cy, txt, color="#fff6d0", fontsize=5.2, ha=ha, va="center", zorder=9,
                 bbox=dict(fc="#00000055", ec="none", pad=0.6))
-ax.text(W / 2, ROW3 - 3.4, "J5 → J6  板内 50 Ω 直通", color="#e0b040", fontsize=5.5, ha="center", zorder=9)
 
 ax.set_xlim(-1, W + 1); ax.set_ylim(-1, H + 1); ax.set_aspect("equal")
 ax.set_xlabel("X / mm"); ax.set_ylabel("Y / mm")
 ax.set_xticks(range(0, int(W) + 1, 10)); ax.set_yticks(range(0, int(H) + 1, 10))
 ax.tick_params(labelsize=6)
-ax.set_title(f"整合板布局预览（未建板）{W:.1f} × {H:.1f} mm\n"
+ax.set_title(f"条状支线版布局预览（无隔离器，信号左进右出）{W:.1f} × {H:.1f} mm\n"
              "金=射频  蓝=偏置/控制  绿=地  紫虚线=底层走线  深色带=顶层地间隙  白虚圈=SMA 工具空间 r5",
              fontsize=7)
 fig.tight_layout()

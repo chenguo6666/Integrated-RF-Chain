@@ -36,15 +36,6 @@
 "footprint": "QPA2609TR7_QOR"
 },
 {
-"lib_reference": "132134",
-"library_path": "E:\\project\\AltiumDesigner\\Integrated-RF-Chain\\Altium\\Integrated_PCB\\Libraries\\SMA_132134.SchLib",
-"x": 12500,
-"y": 12400,
-"rotation": 180,
-"designator": "J2",
-"footprint": "SMA-TH_132134_PAD1.9"
-},
-{
 "lib_reference": "Cap",
 "library_path": "E:\\project\\AltiumDesigner\\Integrated-RF-Chain\\Altium\\Integrated_PCB\\Libraries\\Integrated_RF.SchLib",
 "x": 5600,
@@ -117,15 +108,6 @@
 "footprint": "HDR1X2"
 },
 {
-"lib_reference": "132134",
-"library_path": "E:\\project\\AltiumDesigner\\Integrated-RF-Chain\\Altium\\Integrated_PCB\\Libraries\\SMA_132134.SchLib",
-"x": 1500,
-"y": 8500,
-"rotation": 0,
-"designator": "J3",
-"footprint": "SMA-TH_132134_PAD1.9"
-},
-{
 "lib_reference": "MAPS-010166-TR0500",
 "library_path": "E:\\project\\AltiumDesigner\\Integrated-RF-Chain\\Altium\\Integrated_PCB\\Libraries\\MAPS-010166-TR0500.SchLib",
 "x": 3500,
@@ -149,7 +131,7 @@
 "x": 12500,
 "y": 7900,
 "rotation": 180,
-"designator": "J4",
+"designator": "J6",
 "footprint": "SMA-TH_132134_PAD1.9"
 },
 {
@@ -223,24 +205,6 @@
 "rotation": 0,
 "designator": "J10",
 "footprint": "HDR1X2"
-},
-{
-"lib_reference": "132134",
-"library_path": "E:\\project\\AltiumDesigner\\Integrated-RF-Chain\\Altium\\Integrated_PCB\\Libraries\\SMA_132134.SchLib",
-"x": 1500,
-"y": 4000,
-"rotation": 0,
-"designator": "J5",
-"footprint": "SMA-TH_132134_PAD1.9"
-},
-{
-"lib_reference": "132134",
-"library_path": "E:\\project\\AltiumDesigner\\Integrated-RF-Chain\\Altium\\Integrated_PCB\\Libraries\\SMA_132134.SchLib",
-"x": 12500,
-"y": 4000,
-"rotation": 180,
-"designator": "J6",
-"footprint": "SMA-TH_132134_PAD1.9"
 },
 {
 "lib_reference": "Header 10X2",

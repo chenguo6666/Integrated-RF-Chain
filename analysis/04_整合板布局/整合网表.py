@@ -2,6 +2,7 @@
 """
 由三块源板的焊盘网络（AD 读回）生成整合板的元件表与引脚网络表。
 2026-11-13：移相器换成 11.12 新版（源数据在 源板读回_移相器11.12/）。
+2026-12-16（strip-no-isolator 分支）：去掉隔离器接口 J2–J5；U3→U4 合并为 LNA_TO_PHASE，U5 输出并入 RF_OUT。40 个元件，20 个网络。
 输出：整合网表.json  {parts: {ref: {...}}, pins: {ref: {pin: net}}, nets: {net: [ref.pin]}}
 位号、网名映射与 布局预览.py 一致。
 """
@@ -29,9 +30,9 @@ REFMAP = {
 SRCFILE = {"filter": "filter", "lna": "amp", "pa": "amp", "phase": "phase"}
 NETMAP = {
     "filter": {"NetJ1_5": "RF_IN", "NetU1_3": "BPF_MID", "NetJ2_5": "BPF_TO_LNA", "GND": "GND"},
-    "lna": {"RFIN": "BPF_TO_LNA", "RFOUT": "ISO1_SEND", "VD": "LNA_VD", "VG": "LNA_VG", "GND": "GND"},
-    "pa": {"RFIN": "PHASE_TO_PA", "RFOUT": "ISO2_SEND", "VD": "PA_VD", "VG": "PA_VG", "GND": "GND"},
-    "phase": {"RF_IN": "ISO1_RETURN", "RF_OUT": "PHASE_TO_PA", "GND": "GND",
+    "lna": {"RFIN": "BPF_TO_LNA", "RFOUT": "LNA_TO_PHASE", "VD": "LNA_VD", "VG": "LNA_VG", "GND": "GND"},
+    "pa": {"RFIN": "PHASE_TO_PA", "RFOUT": "RF_OUT", "VD": "PA_VD", "VG": "PA_VG", "GND": "GND"},
+    "phase": {"RF_IN": "LNA_TO_PHASE", "RF_OUT": "PHASE_TO_PA", "GND": "GND",
               "VCC_PS": "PS_VCC", "VEE_PS": "PS_VEE", "P3V3_IN": "PS_P3V3_IN", "N5V_IN": "PS_N5V_IN",
               "D5": "PS_D5", "D6": "PS_D6", "D5_IN": "PS_D5_IN", "D6_IN": "PS_D6_IN", "SER_OUT": "PS_SER_OUT"},
 }
@@ -57,7 +58,7 @@ for r in ("R1", "R2"):
     PARTINFO[r] = ("Res2", "Integrated_RF.SchLib", "RES 0603_1608", "10k")
 for r in ("R3", "R4", "R5", "R6"):
     PARTINFO[r] = ("Res2", "Integrated_RF.SchLib", "RES 0603_1608", "0R")
-for r in ("J1", "J2", "J3", "J4", "J5", "J6", "J14", "J15"):
+for r in ("J1", "J6", "J14", "J15"):
     PARTINFO[r] = ("132134", "SMA_132134.SchLib", "SMA-TH_132134_PAD1.9", "Amphenol 132134")
 for r, v in (("J8", "LNA_VD"), ("J9", "LNA_VG"), ("J10", "PA_VD"), ("J11", "PA_VG")):
     PARTINFO[r] = ("Header 2", "Integrated_RF.SchLib", "HDR1X2", v)
@@ -79,8 +80,8 @@ for b, rm in REFMAP.items():
             print("警告：同名焊盘网络不一致", ref, p["Name"], prev, net)
         pins[ref][p["Name"]] = net
 
-# 主链 SMA（J1 已由滤波器块给出）
-for ref, net in (("J2", "ISO1_SEND"), ("J3", "ISO1_RETURN"), ("J4", "ISO2_SEND"), ("J5", "RF_OUT"), ("J6", "RF_OUT")):
+# 主链 SMA（J1 已由滤波器块给出）。条状支线版去掉隔离器接口 J2–J5，U5 输出直接到 J6
+for ref, net in (("J6", "RF_OUT"),):
     pins[ref] = {"1": "GND", "2": "GND", "3": "GND", "4": "GND", "5": net}
 
 nets = {}

@@ -37,7 +37,8 @@ SYM = {
 }
 DIR = {0: (1, 0), 1: (0, 1), 2: (-1, 0), 3: (0, -1)}
 INWARD = {"132134"}       # 该符号引脚画向内侧，向外引线方向取反
-RF = {"RF_IN", "BPF_MID", "BPF_TO_LNA", "ISO1_SEND", "ISO1_RETURN", "PHASE_TO_PA", "ISO2_SEND", "RF_OUT"}
+RF = {"RF_IN", "BPF_MID", "BPF_TO_LNA", "PHASE_TO_PA", "RF_OUT"}
+# 条状支线版：LNA_TO_PHASE（U3.10 → U4.5）跨行，不画长导线，两端各引 200 mil 短线放网络标签（走下面的通用分支）
 
 
 def rot(x, y, r):
@@ -90,6 +91,8 @@ for ref, pm in NET["pins"].items():
             power.append(dict(text="GND", x=x2, y=y2, ori=3))
             continue
         L = 200 if net != "GND" else 100
+        if (ref, pin) == ("U4", "5"):
+            L = 1200   # LNA_TO_PHASE 在 U4 输入端的标签放到原 ISO1_RETURN 标签处（x=2300），避免文字压住 U4 引脚
         x2, y2 = x + ox * L, y + oy * L
         wires.append(dict(x1=x, y1=y, x2=x2, y2=y2))
         if net == "GND":

@@ -2,6 +2,7 @@
 """
 把 布局几何.json（mm）转成 AD 施工数据（mil）：元件放置、走线、过孔、铜区、阻焊开窗、安装孔、房间、铺铜挖空。
 2026-11-13：移相器块换成 11.12 新版（源数据 源板读回_移相器11.12/）。
+2026-12-16（strip-no-isolator 分支）：条状支线版，单行布局，移相器块转 180°，去掉 J2–J5。
 输出到 构建数据/ 目录，每类一个 json，供 MCP 批量调用。
 """
 import json, io, os, sys, math
@@ -40,7 +41,7 @@ def place(b, xm, ym):
 
 
 # 1) 元件（Comment 与原理图一致）
-PORTNAME = {"J1": "RF_IN", "J2": "ISO1_SEND", "J3": "ISO1_RETURN", "J4": "ISO2_SEND", "J5": "ISO2_RETURN", "J6": "RF_OUT",
+PORTNAME = {"J1": "RF_IN", "J6": "RF_OUT",
             "J14": "PS_D5_COAX", "J15": "PS_D6_COAX"}
 pl = []
 for c in G["comps"]:
@@ -49,7 +50,7 @@ for c in G["comps"]:
     pl.append(dict(footprint=p["footprint"], library_path=LIB, x=m(c["x"]), y=m(c["y"]), rotation=c["rot"] % 360,
                    layer="TopLayer", designator=ref, comment=("132134 " + PORTNAME[ref]) if ref in PORTNAME else p["value"], unique_id=UID[ref],
                    pad_nets={k: v for k, v in N["pins"][ref].items() if v}))
-assert len(pl) == 44, len(pl)
+assert len(pl) == 40, len(pl)
 json.dump(pl, io.open(os.path.join(OUT, "01_元件.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=0)
 
 # 2) 走线（源板块内 + 块间线），mil
@@ -85,10 +86,11 @@ json.dump(regions, io.open(os.path.join(OUT, "04_铜区.json"), "w", encoding="u
 
 # 5) 阻焊开窗（顶层），矩形 mm
 W, H = G["board_mm"]
-ROWS = sorted({round(b[2], 4) for b in G["gap_bands"]}, reverse=True)
-ROW1, ROW2, ROW3 = ROWS
+ROWS = sorted({round(b[2], 4) for b in G["gap_bands"]})
+assert len(ROWS) == 1, ROWS
+ROW = ROWS[0]   # 条状版只有一条射频轴
 XU1 = B["filter"]["target"][0]; XU3 = B["lna"]["target"][0]; XU5 = B["pa"]["target"][0]; XU4 = B["phase"]["target"][0]
-XL = 6.0; XR = XU4 + 17.4
+XL = 6.0; XR = max(b[1] for b in G["gap_bands"])   # J6 中心
 HB = 71.6929 * MIL          # 开窗半宽 = 0.221 + 1.6 mm（与滤波器板、移相器板一致）
 op = []
 def rect(x0, x1, yc, h0, h1=None, tag=""):
@@ -105,24 +107,23 @@ for x0, y0, x1, y1 in FILTER_OPEN:
     if bx > ax:
         op.append(dict(tag="滤波器板", x1=m(ax), y1=m(ay), x2=m(bx), y2=m(by)))
 if XU3 - 5.0 > fx_lim:
-    rect(fx_lim, XU3 - 5.0, ROW1, HB, tag="块间")
-rect(XU3 + 5.0, XR, ROW1, HB, tag="块间")
+    rect(fx_lim, XU3 - 5.0, ROW, HB, tag="块间")
 # 移相器板开窗（11.12 新版）：芯片两侧为渐变形（取自新版 GTS 多边形中 |x| ≤ 4.3 mm 的一段），
-# 外侧接全宽矩形（半宽 1.821 mm）；左块截到 U5 核心区外，右块截到 J3 中心
+# 外侧接全宽矩形（半宽 1.821 mm）；左侧截到 U3 核心区外，右侧截到 U5 核心区外（条状版，移相器块转 180°）
 GTS = json.load(io.open(os.path.join(SRC_PHASE, "phase_顶层开窗_GTS.json"), encoding="utf-8"))["polygons"]
 PHO = B["phase"]["origin"]
 PH_POLYS = []   # (方向, 渐变段顶点 mm)
 for poly in GTS:
-    side = 1 if poly[0][0] > PHO[0] else -1
     # GTS 多边形首尾重合；|x| ≤ 4.3 mm 的顶点在原顺序中连续：外侧下角 (±4.3, −1.071) → 芯片侧 → 外侧上角 (±4.3, 2.571)
     seq = [p for p in poly[:-1] if abs((p[0] - PHO[0]) * MIL) <= 4.3 + 1e-6]
-    PH_POLYS.append((side, [place("phase", x, y) for x, y in seq]))
+    pts = [place("phase", x, y) for x, y in seq]
+    side = 1 if pts[0][0] > XU4 else -1   # 按放到整合板后的位置判左右（块可能转 180°）
+    PH_POLYS.append((side, pts))
 for side, pts in PH_POLYS:
     ys = [y for x, y in pts]; y0, y1 = min(ys), max(ys)
-    xclip = XR if side > 0 else XU5 + 5.0
+    xclip = XU5 - 5.0 if side > 0 else XU3 + 5.0
     op.append(dict(tag="移相器板", points=[[m(x), m(y)] for x, y in pts + [(xclip, y1), (xclip, y0)]]))
-rect(XL, XU5 - 5.0, ROW2, HB, tag="块间")
-rect(XL, XR, ROW3, HB, tag="块间")
+rect(XU5 + 5.0, XR, ROW, HB, tag="块间")
 json.dump(op, io.open(os.path.join(OUT, "05_顶层开窗.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=0)
 
 # 6) 底层开窗：QPA 芯片核心区（v4.2 底面整面露铜，这里只开芯片 ±5 × ±4 mm）
@@ -139,11 +140,12 @@ rooms = [dict(name="QPA_U3_CORE" if i == 0 else "QPA_U5_CORE", comp="U3" if i ==
          for i, (cx, cy) in enumerate(G["qpa_core"])]
 # 移相器芯片两侧渐变段房间：段内射频线到铺铜按 0.254 mm（源板规则 RF_to_GND_Pour），形状由挖空决定
 PC = G.get("phase_core", 6.2)
-rooms.append(dict(name="PHASE_U4_CORE", comp="U4", x1=round(m(XU4 - PC - 0.05)), y1=round(m(ROW2 - 1.0)),
-                  x2=round(m(XU4 + PC + 0.05)), y2=round(m(ROW2 + 1.0))))
+rooms.append(dict(name="PHASE_U4_CORE", comp="U4", x1=round(m(XU4 - PC - 0.05)), y1=round(m(ROW - 1.0)),
+                  x2=round(m(XU4 + PC + 0.05)), y2=round(m(ROW + 1.0))))
 # 移相器整块房间：块内线宽规则按源板（最细 0.19 mm）
 bx0, by0 = place("phase", 7452.5979, 1141.2987); bx1, by1 = place("phase", 9027.4021, 2428.78)
-rooms.append(dict(name="PHASE_BLOCK", comp="U4", x1=round(m(bx0)), y1=round(m(by0)), x2=round(m(bx1)), y2=round(m(by1))))
+rooms.append(dict(name="PHASE_BLOCK", comp="U4", x1=round(m(min(bx0, bx1))), y1=round(m(min(by0, by1))),
+                  x2=round(m(max(bx0, bx1))), y2=round(m(max(by0, by1)))))
 json.dump(rooms, io.open(os.path.join(OUT, "08_房间.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=0)
 
 # 9) 顶层铺铜挖空（移相器新版）：渐变段多边形延伸到 ±(PC+0.1) mm 的全宽矩形；芯片下方 21–24 脚处的小矩形挖空
@@ -155,6 +157,7 @@ for side, pts in PH_POLYS:
 for r in PB:
     if r["Layer"] == "TopLayer" and r["Kind"] == "cutout" and float(r["BoundsRight"]) - float(r["BoundsLeft"]) < 200:
         (ax, ay), (bx, by) = place("phase", float(r["BoundsLeft"]), float(r["BoundsBottom"])), place("phase", float(r["BoundsRight"]), float(r["BoundsTop"]))
+        ax, bx = min(ax, bx), max(ax, bx); ay, by = min(ay, by), max(ay, by)
         cut.append(dict(tag="芯片下方", points=[[m(ax), m(ay)], [m(bx), m(ay)], [m(bx), m(by)], [m(ax), m(by)]]))
 json.dump(cut, io.open(os.path.join(OUT, "09_挖空.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=0)
 
