@@ -1,15 +1,88 @@
 {
 "rules": [
 {
-"name": "Clearance_RF",
+"name": "Clearance_SMA_RF",
 "rule_kind": 0,
 "enabled": true,
 "priority": 1,
-"scope_1": "IsTrack And Not WithinRoom('PHASE_U4_CORE') And Not WithinRoom('QPA_U3_CORE') And Not WithinRoom('QPA_U5_CORE') And (InNet('RF_IN') Or InNet('BPF_MID') Or InNet('BPF_TO_LNA') Or InNet('ISO1_SEND') Or InNet('ISO1_RETURN') Or InNet('PHASE_TO_PA') Or InNet('ISO2_SEND') Or InNet('RF_OUT'))",
+"scope_1": "IsPad And (HoleSize > 50) And (InNet('RF_IN') Or InNet('RF_OUT'))",
+"scope_2": "InPolygon And OnLayer('Top Layer')",
+"comment": "SMA 中心焊盘到顶层铺铜 = 线中心 1.821 mm − 焊盘半径 0.95 mm，与地间隙带边缘对齐",
+"descriptor": "Clearance Constraint (Gap=34.291mil) (IsPad And (HoleSize > 50) And (InNet('RF_IN') Or InNet('RF_OUT'))),(InPolygon And OnLayer('Top Layer'))",
+"gap_mm": 0.87099902
+},
+{
+"name": "SMA_Antipad",
+"rule_kind": 0,
+"enabled": true,
+"priority": 2,
+"scope_1": "IsPad And (HoleSize > 50) And (InNet('RF_IN') Or InNet('RF_OUT') Or InNet('PS_D5_IN') Or InNet('PS_D6_IN'))",
+"scope_2": "OnLayer('Bottom Layer')",
+"comment": "滤波器板 HFSS 定稿：SMA 中心焊盘 Ø1.9，底层反焊盘 16 mil（Ø2.713）",
+"descriptor": "Clearance Constraint (Gap=16mil) (IsPad And (HoleSize > 50) And (InNet('RF_IN') Or InNet('RF_OUT') Or InNet('PS_D5_IN') Or InNet('PS_D6_IN'))),(OnLayer('Bottom Layer'))",
+"gap_mm": 0.4064
+},
+{
+"name": "Clearance_RF_QPA",
+"rule_kind": 0,
+"enabled": true,
+"priority": 3,
+"scope_1": "IsTrack And (WithinRoom('QPA_U3_CORE') Or WithinRoom('QPA_U5_CORE')) And (InNet('BPF_TO_LNA') Or InNet('LNA_TO_PHASE') Or InNet('PHASE_TO_PA') Or InNet('RF_OUT'))",
+"scope_2": "InPolygon And OnLayer('Top Layer')",
+"comment": "QPA v4.2 原规则：芯片 ±5 mm 核心区射频线到铺铜 1 mm",
+"descriptor": "Clearance Constraint (Gap=39.37mil) (IsTrack And (WithinRoom('QPA_U3_CORE') Or WithinRoom('QPA_U5_CORE')) And (InNet('BPF_TO_LNA') Or InNet('LNA_TO_PHASE') Or InNet('PHASE_TO_PA') Or InNet('RF_OUT'))),(InPolygon And OnLayer('Top Layer'))",
+"gap_mm": 1.00000054
+},
+{
+"name": "Clearance_RF",
+"rule_kind": 0,
+"enabled": true,
+"priority": 4,
+"scope_1": "IsTrack And Not WithinRoom('PHASE_U4_CORE') And Not WithinRoom('QPA_U3_CORE') And Not WithinRoom('QPA_U5_CORE') And (InNet('RF_IN') Or InNet('BPF_MID') Or InNet('BPF_TO_LNA') Or InNet('LNA_TO_PHASE') Or InNet('PHASE_TO_PA') Or InNet('RF_OUT'))",
 "scope_2": "InPolygon And OnLayer('Top Layer')",
 "comment": "与 Clearance_RF_QPA、Clearance_Phase 的范围互斥（规则优先级脚本改不了，11-13 新建房间后被重排）",
-"descriptor": "Clearance Constraint (Gap=62.992mil) (IsTrack And Not WithinRoom('PHASE_U4_CORE') And Not WithinRoom('QPA_U3_CORE') And Not WithinRoom('QPA_U5_CORE') And (InNet('RF_IN') Or InNet('BPF_MID') Or InNet('BPF_TO_LNA') Or InNet('ISO1_SEND') Or InNet('ISO1_RETURN') Or InNet('PHASE_TO_PA') Or InNet('ISO2_SEND') Or InNet('RF_OUT'))),(InPolygon And OnLayer('Top Layer'))",
+"descriptor": "Clearance Constraint (Gap=62.992mil) (IsTrack And Not WithinRoom('PHASE_U4_CORE') And Not WithinRoom('QPA_U3_CORE') And Not WithinRoom('QPA_U5_CORE') And (InNet('RF_IN') Or InNet('BPF_MID') Or InNet('BPF_TO_LNA') Or InNet('LNA_TO_PHASE') Or InNet('PHASE_TO_PA') Or InNet('RF_OUT'))),(InPolygon And OnLayer('Top Layer'))",
 "gap_mm": 1.59999934
+},
+{
+"name": "PHASE_BLOCK",
+"rule_kind": 22,
+"enabled": true,
+"priority": 1,
+"scope_1": "False",
+"scope_2": "False",
+"comment": "Room: PHASE_BLOCK",
+"descriptor": "Room PHASE_BLOCK (Bounding Region = (1457mil, 555mil, 3031mil, 1842mil) (False)"
+},
+{
+"name": "PHASE_U4_CORE",
+"rule_kind": 22,
+"enabled": true,
+"priority": 2,
+"scope_1": "False",
+"scope_2": "False",
+"comment": "Room: PHASE_U4_CORE",
+"descriptor": "Room PHASE_U4_CORE (Bounding Region = (1998mil, 744mil, 2490mil, 823mil) (False)"
+},
+{
+"name": "QPA_U5_CORE",
+"rule_kind": 22,
+"enabled": true,
+"priority": 3,
+"scope_1": "InComponent('U5')",
+"scope_2": "False",
+"comment": "Room: QPA_U5_CORE",
+"descriptor": "Room QPA_U5_CORE (Bounding Region = (3031mil, 626mil, 3425mil, 941mil) (InComponent('U5'))"
+},
+{
+"name": "QPA_U3_CORE",
+"rule_kind": 22,
+"enabled": true,
+"priority": 4,
+"scope_1": "InComponent('U3')",
+"scope_2": "False",
+"comment": "Room: QPA_U3_CORE",
+"descriptor": "Room QPA_U3_CORE (Bounding Region = (866mil, 626mil, 1260mil, 941mil) (InComponent('U3'))"
 },
 {
 "name": "Width_Phase",
@@ -32,17 +105,6 @@
 "descriptor": "Width Constraint (Min=9mil) (Max=18mil) (Preferred=9.843mil) (Not WithinRoom('PHASE_BLOCK'))"
 },
 {
-"name": "SMA_Antipad",
-"rule_kind": 0,
-"enabled": true,
-"priority": 2,
-"scope_1": "IsPad And (HoleSize > 50) And (InNet('RF_IN') Or InNet('ISO1_SEND') Or InNet('ISO1_RETURN') Or InNet('ISO2_SEND') Or InNet('RF_OUT') Or InNet('PS_D5_IN') Or InNet('PS_D6_IN'))",
-"scope_2": "OnLayer('Bottom Layer')",
-"comment": "滤波器板 HFSS 定稿：SMA 中心焊盘 Ø1.9，底层反焊盘 16 mil（Ø2.713）",
-"descriptor": "Clearance Constraint (Gap=16mil) (IsPad And (HoleSize > 50) And (InNet('RF_IN') Or InNet('ISO1_SEND') Or InNet('ISO1_RETURN') Or InNet('ISO2_SEND') Or InNet('RF_OUT') Or InNet('PS_D5_IN') Or InNet('PS_D6_IN'))),(OnLayer('Bottom Layer'))",
-"gap_mm": 0.4064
-},
-{
 "name": "PolygonConnect_PhaseRelief",
 "rule_kind": 20,
 "enabled": true,
@@ -56,32 +118,12 @@
 "name": "Clearance_Phase",
 "rule_kind": 0,
 "enabled": true,
-"priority": 3,
+"priority": 5,
 "scope_1": "InComponent('U4') Or InNet('PS_VCC') Or InNet('PS_VEE') Or InNet('PS_P3V3_IN') Or InNet('PS_N5V_IN') Or InNet('PS_D5') Or InNet('PS_D6') Or InNet('PS_D5_IN') Or InNet('PS_D6_IN') Or InNet('PS_SER_OUT') Or (IsTrack And WithinRoom('PHASE_U4_CORE'))",
 "scope_2": "InPolygon",
 "comment": "移相器板原规则：铺铜到移相器器件与控制/电源网 0.254 mm",
 "descriptor": "Clearance Constraint (Gap=10mil) (InComponent('U4') Or InNet('PS_VCC') Or InNet('PS_VEE') Or InNet('PS_P3V3_IN') Or InNet('PS_N5V_IN') Or InNet('PS_D5') Or InNet('PS_D6') Or InNet('PS_D5_IN') Or InNet('PS_D6_IN') Or InNet('PS_SER_OUT') Or (IsTrack And WithinRoom('PHASE_U4_CORE'))),(InPolygon)",
 "gap_mm": 0.254
-},
-{
-"name": "PHASE_BLOCK",
-"rule_kind": 22,
-"enabled": true,
-"priority": 1,
-"scope_1": "False",
-"scope_2": "False",
-"comment": "移相器整块（仅作区域，不约束元件），供 Width / Width_Phase 引用",
-"descriptor": "Room PHASE_BLOCK (Bounding Region = (654mil, 300mil, 2228mil, 1587mil) (False)"
-},
-{
-"name": "PHASE_U4_CORE",
-"rule_kind": 22,
-"enabled": true,
-"priority": 2,
-"scope_1": "False",
-"scope_2": "False",
-"comment": "移相器芯片两侧渐变地间隙段（仅作区域，不约束元件），供 Clearance_RF / Clearance_Phase 引用",
-"descriptor": "Room PHASE_U4_CORE (Bounding Region = (1195mil, 1319mil, 1687mil, 1398mil) (False)"
 },
 {
 "name": "Tent_Vias",
@@ -92,38 +134,6 @@
 "scope_2": "All",
 "comment": "",
 "descriptor": "Solder Mask Expansion (Expansion =-5mil) (IsVia)"
-},
-{
-"name": "QPA_U5_CORE",
-"rule_kind": 22,
-"enabled": true,
-"priority": 3,
-"scope_1": "InComponent('U5')",
-"scope_2": "False",
-"comment": "Room: QPA_U5_CORE",
-"descriptor": "Room QPA_U5_CORE (Bounding Region = (385mil, 1201mil, 781mil, 1516mil) (InComponent('U5'))"
-},
-{
-"name": "Clearance_RF_QPA",
-"rule_kind": 0,
-"enabled": true,
-"priority": 4,
-"scope_1": "IsTrack And (WithinRoom('QPA_U3_CORE') Or WithinRoom('QPA_U5_CORE')) And (InNet('BPF_TO_LNA') Or InNet('ISO1_SEND') Or InNet('PHASE_TO_PA') Or InNet('ISO2_SEND'))",
-"scope_2": "InPolygon And OnLayer('Top Layer')",
-"comment": "QPA v4.2 原规则：芯片 ±5 mm 核心区射频线到铺铜 1 mm",
-"descriptor": "Clearance Constraint (Gap=39.37mil) (IsTrack And (WithinRoom('QPA_U3_CORE') Or WithinRoom('QPA_U5_CORE')) And (InNet('BPF_TO_LNA') Or InNet('ISO1_SEND') Or InNet('PHASE_TO_PA') Or InNet('ISO2_SEND'))),(InPolygon And OnLayer('Top Layer'))",
-"gap_mm": 1.00000054
-},
-{
-"name": "Clearance_SMA_RF",
-"rule_kind": 0,
-"enabled": true,
-"priority": 5,
-"scope_1": "IsPad And (HoleSize > 50) And (InNet('RF_IN') Or InNet('ISO1_SEND') Or InNet('ISO1_RETURN') Or InNet('ISO2_SEND') Or InNet('RF_OUT'))",
-"scope_2": "InPolygon And OnLayer('Top Layer')",
-"comment": "SMA 中心焊盘到顶层铺铜 = 线中心 1.821 mm − 焊盘半径 0.95 mm，与地间隙带边缘对齐",
-"descriptor": "Clearance Constraint (Gap=34.291mil) (IsPad And (HoleSize > 50) And (InNet('RF_IN') Or InNet('ISO1_SEND') Or InNet('ISO1_RETURN') Or InNet('ISO2_SEND') Or InNet('RF_OUT'))),(InPolygon And OnLayer('Top Layer'))",
-"gap_mm": 0.87099902
 },
 {
 "name": "Clearance_Bias",
@@ -197,16 +207,6 @@
 "comment": "全板默认 6 mil（QPA v4.2 芯片区最小值）",
 "descriptor": "Clearance Constraint (Gap=6mil) (All),(All)",
 "gap_mm": 0.1524
-},
-{
-"name": "QPA_U3_CORE",
-"rule_kind": 22,
-"enabled": true,
-"priority": 4,
-"scope_1": "InComponent('U3')",
-"scope_2": "False",
-"comment": "Room: QPA_U3_CORE",
-"descriptor": "Room QPA_U3_CORE (Bounding Region = (866mil, 2165mil, 1260mil, 2480mil) (InComponent('U3'))"
 },
 {
 "name": "UnpouredPolygon",

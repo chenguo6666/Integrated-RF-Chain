@@ -1,5 +1,7 @@
 # Integrated-RF-Chain：8–12 GHz 主射频链路整合板
 
+> **当前分支 `strip-no-isolator`：条状无隔离器支线版。** 去掉两个隔离器，所有器件从左到右排成一行，板子 100 × 46.8 mm。依据、影响分析和核验见 [analysis/设计变更记录_2026-12-16_条状无隔离器支线.md](analysis/设计变更记录_2026-12-16_条状无隔离器支线.md)，板级说明见 [Altium/Integrated_PCB/README.md](Altium/Integrated_PCB/README.md)。下文"当前状态"及以下描述的是 main 分支上的主线版，供对照。
+
 把课题组三块已完成的测试板整合到一块 PCB 上，组成主射频链路：滤波器级联（HT-HFCW-6600+ 高通、HT-LFCN-1282+ 低通）、QPA2609 放大器 v4.2（两颗）、MAPS-010166 移相器。两个隔离器不上板，在板外用 SMA 线缆接入。范围见 [docs/设计思路.png](docs/设计思路.png) 中的蓝色实线部分。
 
 ```
@@ -27,6 +29,7 @@ J1 RF_IN → 高通 → 低通 → QPA2609(U3) → J2 ⇢ 隔离器 1 ⇢ J3 →
 | `Altium/Integrated_PCB/` | AD 23 工程：`Integrated_PCB.PrjPcb`、原理图、PCB、`Libraries/` 工程库（按相对路径引用，不要移动或改名）、BOM |
 | `analysis/设计变更记录_2026-11-07_主射频链路整合板.md` | 设计依据：决策、布局、与源板不同的地方、核验结果 |
 | `analysis/设计变更记录_2026-11-13_移相器换11.12版.md` | 移相器块换成 11.12 版的做法与核验；隔离器板评估 |
+| `analysis/设计变更记录_2026-12-16_条状无隔离器支线.md` | 条状无隔离器支线版（本分支）：需求、影响分析、布局、偏差与核验 |
 | `analysis/04_整合板布局/` | 布局计算、网表、施工数据、AD 读回和源板一致性核对脚本，见目录内的 README |
 | `analysis/05_铜厚阻抗/` | HFSS 截面扫描：1 oz 成品铜厚、线宽公差、Dk、阻焊对阻抗的影响 |
 | `tools/mcpcall.py` | 通过 altium MCP 服务批量操作 AD 的调用脚本（需要 eda-agent 服务，仓库中没有） |

@@ -309,8 +309,10 @@ while gx < W - 0.6:
             vias.append(dict(block="grid", x=gx, y=gy, kind="缝合孔")); new_stitch += 1
         gy += 1.5
     gx += 1.5
-# 建板后人工删去的网格缝合孔（只连一侧的天线孔等）。主线版的 7 个坐标不适用于条状版，条状版建板后按 DRC 结果补入
-MANUAL_DROP = []
+# 建板后按 DRC 删去的网格缝合孔（条状版，2026-12-16）：
+#   7 个只连底层的天线孔：J1 左侧滤波器带内（板边到 J1 之间没有顶层铺铜）6 个，J6 右侧射频线端部间隙内 1 个；
+#   1 个离 J8 偏置焊盘太近（Clearance）。与主线版 11-07 人工删的 7 个是同一类位置
+MANUAL_DROP = [(0.9, 18.9), (0.9, 20.4), (2.4, 18.9), (2.4, 20.4), (3.9, 18.9), (3.9, 20.4), (95.4, 20.4), (33.9, 38.4)]
 _n0 = len(vias)
 vias = [v for v in vias if not (v["kind"] == "缝合孔" and any(abs(v["x"] - a) < 1e-6 and abs(v["y"] - b) < 1e-6 for a, b in MANUAL_DROP))]
 new_stitch -= _n0 - len(vias)
